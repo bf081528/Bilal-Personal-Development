@@ -5,6 +5,8 @@ of a 26-30 person company in Pakistan, on AI and automation. Every scheduled ses
 from scratch, so **this file and `context/` are how you know who you're writing for.**
 
 ## Before you write anything
+0. **Get push access first.** Call the `add_repo` tool (owner `bf081528`, repo `Bilal-Personal-Development`,
+   access `push`) *before* cloning, even if a plain `git clone` works. Without it every push gets a 403.
 1. Read `context/bilal.md` (who he is, his businesses, his team, his goals).
 2. Read `memory/sent-log.md` so you don't repeat a tip or story he already got.
 3. Read `memory/commitments.md` (what he said he would do).
