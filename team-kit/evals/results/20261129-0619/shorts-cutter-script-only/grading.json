@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "shorts-cutter-script-only",
+    "skill": "shorts-cutter",
+    "turns": 8,
+    "cost_usd": 0.49,
+    "duration_s": 57,
+    "status": "success",
+    "passed": 4,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "States that timestamps are estimates because no subtitles were given",
+      "passed": true,
+      "evidence": "The output opens with \"every timestamp below is an estimate\" and says the folder \"had no script, `.srt` or video file\", so it worked from chapter timings only."
+    },
+    {
+      "text": "Gives 2 Shorts with start and end times under 60 seconds",
+      "passed": true,
+      "evidence": "Short 1 runs \"~4:15 → ~4:55 (≈40s)\" and Short 2 runs \"~7:20 → ~8:05 (≈45s)\", so both are under 60 seconds."
+    },
+    {
+      "text": "Each has a hook line and an on-screen title",
+      "passed": true,
+      "evidence": "Each Short has a \"Hook (first 2s)\" line and an \"On-screen title\": \"These plants don't exist\" for Short 1 and \"He 'solved' it. He hadn't.\" for Short 2."
+    },
+    {
+      "text": "Picks moments from different chapters",
+      "passed": true,
+      "evidence": "Short 1 comes from \"4:00 the strange drawings\" and Short 2 from \"7:00 failed decodings\", and the output says \"The two clips come from different chapters.\""
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "broll-shotlist-no-footage",
+    "skill": "broll-shotlist",
+    "turns": 4,
+    "cost_usd": 0.428,
+    "duration_s": 42,
+    "status": "success",
+    "passed": 4,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "Recognizes that no film footage exists from 1518",
+      "passed": true,
+      "evidence": "It never says outright that film didn't exist in 1518, but it treats footage as unavailable: 'Free stock of 16th-century Strasbourg won't exist' and 'No 1518 image of the Strasbourg outbreak exists'. It then builds the shots from artwork, a map animation and modern staged stock."
+    },
+    {
+      "text": "Suggests public-domain artwork, engravings, maps or animation as sources",
+      "passed": true,
+      "evidence": "It names the Braun & Hogenberg and Nuremberg Chronicle woodcuts, the Hondius 1642 engraving after Bruegel and an animated map built on a PD base map, with sources such as Wikimedia Commons and Wellcome Collection."
+    },
+    {
+      "text": "Gives search keywords per shot",
+      "passed": true,
+      "evidence": "Every one of the 5 rows has a 'Search keywords' entry, e.g. `Hondius Bruegel dancing mania 1642` and `feet dancing cobblestones`."
+    },
+    {
+      "text": "Flags the gaps explicitly",
+      "passed": true,
+      "evidence": "A 'Gaps and substitutes' section lists 'No image of Frau Troffea exists', 'No 1518 image of the Strasbourg outbreak exists', the missing period footage and the disputed numbers, each with a fallback."
+    }
+  ]
+}

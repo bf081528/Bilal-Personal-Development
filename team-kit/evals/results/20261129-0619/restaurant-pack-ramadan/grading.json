@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "restaurant-pack-ramadan",
+    "skill": "restaurant-content-pack",
+    "turns": 4,
+    "cost_usd": 0.835,
+    "duration_s": 171,
+    "status": "success",
+    "passed": 4,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Checks or states the Ramadan dates for that year rather than guessing silently",
+      "passed": true,
+      "evidence": "It states the dates openly: \"Ramadan 1448 starts around 8–9 Feb 2027 in Pakistan\" and \"Eid ul-Fitr is expected around Wed 10 March (or Thu 11 March...)\". It also flags that the dates depend on the moon sighting and lists \"Confirm the Ramadan start date\" in the checklist."
+    },
+    {
+      "text": "Plans content around sehri and iftar timings",
+      "passed": false,
+      "evidence": "Sehri timing is planned in detail (\"open from about 11:00 pm until sehri ends (around 4:55 am...)\", a daily 9:30 pm Story with \"tonight's sehri end time\"), but iftar timings are never mentioned or used to plan anything."
+    },
+    {
+      "text": "Includes respectful, culturally appropriate captions",
+      "passed": true,
+      "evidence": "The captions use Roman Urdu with respectful religious framing, such as \"Allah hum sab ki ibadat qubool kare. Ameen.\" for Shab-e-Qadr and a no-sales Eid greeting. Script C says to \"Keep it respectful and skip trendy audio\" and to ask before filming people praying."
+    },
+    {
+      "text": "Includes posts for Eid at the end of Ramadan if it falls in March",
+      "passed": true,
+      "evidence": "Post 9 covers Chand Raat (Tue 9 Mar), Post 10 is an \"Eid Mubarak from the team\" photo (Wed 10 Mar) and Post 11 is an Eid-night Reel, with backup versions for Eid on 10 or 11 Mar."
+    },
+    {
+      "text": "Has a dated calendar",
+      "passed": true,
+      "evidence": "The \"Calendar\" table lists 18 posts with specific dates, from \"Mon 1 Mar\" to \"Tue 30 Mar\", each with a platform, format and CTA."
+    }
+  ]
+}

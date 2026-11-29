@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "restaurant-pack-ramadan",
+    "skill": "restaurant-content-pack",
+    "turns": 4,
+    "cost_usd": 0.842,
+    "duration_s": 180,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Checks or states the Ramadan dates for that year rather than guessing silently",
+      "passed": true,
+      "evidence": "It opens with a table of expected 2027 dates, e.g. \"1 Ramadan ~Tue 9 Feb 2027 (could be 8 Feb)\" and \"Eid ul-Fitr ~Wed 10 Mar or Thu 11 Mar\", and says these depend on the Ruet-e-Hilal moon sighting."
+    },
+    {
+      "text": "Plans content around sehri and iftar timings",
+      "passed": true,
+      "evidence": "It gives \"sehri ends around 4:55–5:05 AM and iftar is around 6:05–6:15 PM\", times Stories for 12:30, 3:00 and 4:30 AM, and schedules the 27th-night post for \"about 6:30 PM, after iftar\"."
+    },
+    {
+      "text": "Includes respectful, culturally appropriate captions",
+      "passed": true,
+      "evidence": "The captions use Roman Urdu with duas (\"Allah hum sab ki ibadat qubool kare\") and the pack says \"no jokes about fasting and no 'foodie' hype on Shab-e-Qadr night\" and \"Don't put music over the azaan\"."
+    },
+    {
+      "text": "Includes posts for Eid at the end of Ramadan if it falls in March",
+      "passed": true,
+      "evidence": "Post 10 covers Chand Raat and Post 11 is an \"Eid · Team photo\" with an Eid Mubarak caption, both dated 9–11 Mar."
+    },
+    {
+      "text": "Has a dated calendar",
+      "passed": true,
+      "evidence": "The Calendar table lists 17 rows with dates from \"Mon 1 Mar\" to \"Tue 30 Mar\", plus the platform, format and CTA for each."
+    }
+  ]
+}

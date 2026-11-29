@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "weekly-ops-report-messy",
+    "skill": "weekly-ops-report",
+    "turns": 4,
+    "cost_usd": 0.387,
+    "duration_s": 27,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Has a numbers table comparing this week vs last week",
+      "passed": true,
+      "evidence": "The '## Numbers' table has 'This week | Last week | Δ' columns, e.g. 'Videos uploaded | 9 | 11 | −2 (−18%)'. Most last-week cells are 'n/a' because that data wasn't given."
+    },
+    {
+      "text": "Mentions the 2 limited-ads videos as a risk",
+      "passed": true,
+      "evidence": "Under 'Blocked / at risk': 'Urdu channel: 2 videos got limited ads... if more videos get flagged the channel's revenue suffers.'"
+    },
+    {
+      "text": "Has an 'AI adoption' section mentioning the script skill time saved",
+      "passed": true,
+      "evidence": "The '## AI adoption' section says 'the new script-writing skill, which saved about 3 hours this week (estimate)'."
+    },
+    {
+      "text": "Ends with one clear decision about a second translator vs dropping Spanish, with a recommendation",
+      "passed": true,
+      "evidence": "The report ends with 'Decision needed from you: Should we hire a 2nd translator or drop Spanish?' and 'Recommendation: Option A, but as a freelance translator on a 4-week trial'."
+    },
+    {
+      "text": "Does not invent metrics that weren't provided (or lists them as missing)",
+      "passed": true,
+      "evidence": "Unknown values are marked 'n/a', and a '## Missing data' section lists absolute views, revenue/RPM, Spanish performance and translator cost. The only new number is the −18%, which is calculated from 9 vs 11. Some non-metric details were assumed ('We have one translator', 'Owner: Urdu channel lead, by Wednesday')."
+    }
+  ]
+}

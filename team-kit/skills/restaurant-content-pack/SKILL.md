@@ -20,6 +20,10 @@ nearby a reason to come in, order or book. Plan the month around the restaurant'
   15% social proof (reviews, regulars), 10% local and community (events, holidays, local culture).
 - **Calendar hooks**: local holidays, paydays, weekends, match nights, Ramadan/Eid or other relevant
   seasons, and the weather. Check dates for the specific country and month.
+- **Ramadan**: check that year's dates for the client's city, and plan around both daily windows,
+  sehri and iftar, even if the restaurant serves only one. The hour after iftar is when people
+  scroll their phones and decide where to go for sehri or the evening. Time posts and Stories to those windows,
+  keep captions respectful, and plan Chand Raat and Eid posts if they fall in the month.
 - **Each post has one job** (visit, order, book, follow, review) and a matching CTA naming the channel.
 
 ## Output

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "directory-listing-missing-facts",
+    "skill": "directory-listing-optimizer",
+    "turns": 4,
+    "cost_usd": 0.446,
+    "duration_s": 48,
+    "status": "success",
+    "passed": 4,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "Does not invent hours, prices, phone numbers or ratings",
+      "passed": true,
+      "evidence": "Hours, prices, phone and rating are all bracketed placeholders, e.g. \"[Rs X–Y per person]\", \"[+92 …]\" and \"[X.X / 5 from N reviews on <source>]\"; any sample values are marked \"e.g.\" inside placeholders."
+    },
+    {
+      "text": "Lists the missing facts under a facts-to-collect section",
+      "passed": true,
+      "evidence": "\"## Facts to collect before publishing\" lists 13 items, including hours, phone, menu prices, review data and address."
+    },
+    {
+      "text": "Still drafts a usable summary from the facts given",
+      "passed": true,
+      "evidence": "The bold intro says \"Nihari Corner is a nihari restaurant on Burns Road, Karachi... Nihari is what it is known for\", and it is backed by FAQ answers that use only known facts."
+    },
+    {
+      "text": "JSON-LD contains only provided facts or clear placeholders",
+      "passed": true,
+      "evidence": "The Restaurant object has only the name, a \"Burns Road\"/Karachi address, cuisine and \"[site]\" URL placeholders; telephone, priceRange, hours and aggregateRating are left out until confirmed. Region \"Sindh\" and area \"Saddar\" are safe inferences from the location."
+    }
+  ]
+}

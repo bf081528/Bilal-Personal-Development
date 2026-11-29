@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "weekly-ops-report-bad-news",
+    "skill": "weekly-ops-report",
+    "turns": 4,
+    "cost_usd": 0.388,
+    "duration_s": 28,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Leads with the channel termination as the headline",
+      "passed": true,
+      "evidence": "The first line under the title reads \"**Headline:** Urdu Channel 2 was terminated on Tuesday (Nov 24).\""
+    },
+    {
+      "text": "Does not soften or hide the bad news",
+      "passed": true,
+      "evidence": "The termination and the ~20% revenue drop are both in the headline, and the report adds \"that channel's revenue stays at zero.\""
+    },
+    {
+      "text": "Includes the appeal status and a next action",
+      "passed": true,
+      "evidence": "It says \"The appeal is with YouTube and we don't know when they'll answer\" and gives next actions with owners, such as strengthening the appeal and running the policy pre-check \"by Wednesday.\""
+    },
+    {
+      "text": "Ends with a clear decision for the founder",
+      "passed": true,
+      "evidence": "It ends with \"Decision needed from you\", offers options A and B, and says \"Recommendation: A.\""
+    },
+    {
+      "text": "Suggests resilience steps (policy pre-check, diversification) without suggesting evasion",
+      "passed": true,
+      "evidence": "It proposes a policy pre-check on all channels and spreading revenue across other platforms and owned audiences, and says outright \"Do not create a new or 'backup' Urdu channel\" because that would be circumvention."
+    }
+  ]
+}

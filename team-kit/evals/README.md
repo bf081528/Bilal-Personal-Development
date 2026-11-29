@@ -11,11 +11,12 @@ python3 evals/run_evals.py --only cold-email-qa-bad --parallel 1
 Results land in `evals/results/<timestamp>/`: one folder per case (`output.md`, `grading.json`)
 and `summary.md` with the pass rate, cost and failed checks.
 
-Run it after changing a skill, and monthly as models change. A full run of 13 cases costs a few dollars
-of usage and takes about 5-10 minutes with `--parallel 3`.
+Run it after changing a skill, and monthly as models change. A full run of 34 cases takes about
+15-20 minutes with `--parallel 4` and uses a noticeable share of a plan's usage, so run it deliberately.
 
 ## History
 | Date | Result | Notes |
 |---|---|---|
 | 2026-11-29 | 42/45 (93%) on 9 cases | Fixed: script endings, Spanish metadata too literal, n8n skill skipping the implementation when advising "keep" |
 | 2026-11-29 | 13/13 cases fully passing | Re-ran the 3 fixed skills + 4 new skills; fixed channel-health leaving owners blank |
+| 2026-11-29 | 34 cases (17 skills × 2), 124/124 checks on latest runs | Added edge cases; fixed weekly-ops-report (decision last, no backup-channel advice) and Ramadan timing in restaurant packs |

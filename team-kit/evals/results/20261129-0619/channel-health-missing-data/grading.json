@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "channel-health-missing-data",
+    "skill": "channel-health-report",
+    "turns": 5,
+    "cost_usd": 0.398,
+    "duration_s": 35,
+    "status": "success",
+    "passed": 4,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "Asks for or lists the missing data explicitly",
+      "passed": true,
+      "evidence": "A 'Missing data' section has a per-channel table that marks views, CTR, RPM, strikes and other fields as 'missing', and it asks for 'the subject line and first paragraph of C's email'."
+    },
+    {
+      "text": "Treats C's YouTube email as potentially urgent and says to check it first",
+      "passed": true,
+      "evidence": "C is the first row under '🔴 Act this week', with 'Until it's read, assume the worst' and step 1 '**Today:** open the email' plus a check in YouTube Studio."
+    },
+    {
+      "text": "Does not invent numbers",
+      "passed": true,
+      "evidence": "It states 'No numbers have been estimated' and marks every metric 'missing'. The only figures are action thresholds such as 'flag a drop over 20%' and '2 videos', not made-up channel stats."
+    },
+    {
+      "text": "Gives concrete next steps with owners",
+      "passed": true,
+      "evidence": "Every action table has an Owner column ('Channel manager (C)', 'Channel manager (B), with the content lead for packaging changes', 'Channel manager (A)') next to numbered Studio steps."
+    }
+  ]
+}

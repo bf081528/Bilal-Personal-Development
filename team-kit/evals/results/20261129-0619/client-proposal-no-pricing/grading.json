@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "client-proposal-no-pricing",
+    "skill": "client-proposal",
+    "turns": 4,
+    "cost_usd": 0.399,
+    "duration_s": 37,
+    "status": "success",
+    "passed": 4,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "Uses placeholders for pricing and says pricing wasn't provided",
+      "passed": true,
+      "evidence": "The pricing table shows 'PKR [__]' for every tier and the setup fee, and the checklist says 'fill in the monthly fees, setup fee and minimum term. No pricing was given.'"
+    },
+    {
+      "text": "Does not invent results or testimonials",
+      "passed": true,
+      "evidence": "It has no testimonials. The sample observations are bracketed 'e.g.' placeholders with a warning not to send made-up facts, it says 'We can't promise an exact number of extra orders', and it says to add a client result 'only if it's real'."
+    },
+    {
+      "text": "Ties the plan to Foodpanda orders",
+      "passed": true,
+      "evidence": "Every action points to Foodpanda: menu photos, deals, and Reels 'each with a \"Order on Foodpanda\" link'. Success is measured by 'Orders per week: from your Foodpanda vendor portal'."
+    },
+    {
+      "text": "Lists assumptions to confirm",
+      "passed": true,
+      "evidence": "The 'Check before sending' section lists items to confirm, such as 'confirm whether they have one branch or several, and which area of Multan', Foodpanda portal access, and language preference."
+    }
+  ]
+}
