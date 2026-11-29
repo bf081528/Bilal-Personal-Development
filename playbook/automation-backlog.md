@@ -17,7 +17,7 @@ top, refine items, and add new ones. Status: 🔲 not started · 🟡 in progres
 ## Tier 2: YouTube pipeline, end to end
 4. 🔲 **Script → multi-language localization skill.** One master script → culturally adapted
    versions per language with a QA pass (not literal translation). *Owner: translators.*
-5. 🔲 **Local TTS / voice on Modal.** Replace paid voiceover APIs with open-source TTS on Modal GPUs.
+5. 🔲 **Local TTS / voice on Modal.** (Candidate: ZONOS3-Mini, 21 langs, Apache 2.0, Nov 2026.) Replace paid voiceover APIs with open-source TTS on Modal GPUs.
    Benchmark quality per language first. *Owner: 1 dev + 1 voice person.*
 6. 🔲 **Auto-assembly with ffmpeg.** Script + voice + B-roll list → rough cut automatically; editors
    polish instead of build. *Owner: senior editor + dev.*
