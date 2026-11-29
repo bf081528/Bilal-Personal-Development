@@ -1,0 +1,26 @@
+[
+ {
+  "query": "check this email before I send it to 200 restaurants: Subject: FREE MARKETING!!!",
+  "should_trigger": true
+ },
+ {
+  "query": "why is nobody replying to our outreach? here's the email",
+  "should_trigger": true
+ },
+ {
+  "query": "better subject line for this cold email to cafes?",
+  "should_trigger": true
+ },
+ {
+  "query": "our emails land in spam, here's the template",
+  "should_trigger": true
+ },
+ {
+  "query": "write a proposal for a restaurant lead",
+  "should_trigger": false
+ },
+ {
+  "query": "reply to these google reviews",
+  "should_trigger": false
+ }
+]

@@ -1,6 +1,6 @@
 ---
 name: localize-script
-description: Adapt a finished video script or caption set into another language for a local audience: cultural adaptation, natural spoken phrasing, local references and units, plus a QA report. Use whenever someone wants a script, voiceover, subtitles or YouTube video translated, localized, dubbed or "made for the <language> channel", including Urdu, Hindi, Arabic, Spanish, Portuguese, Indonesian, Turkish and others, even if they only say "translate this".
+description: The team's standard workflow for turning a video script, narration, voiceover or subtitles into another language: cultural adaptation instead of literal translation, facts locked, spoken length kept, VISUAL/[PAUSE] cues preserved, plus a QA report. Load this instead of translating directly whenever anyone asks to translate, localize, adapt, dub or subtitle a script or video for another language or channel (Urdu, Hindi, Arabic, Spanish, Portuguese, Indonesian, Turkish or any other), including requests like "is script ko urdu channel ke liye bana do".
 ---
 
 # Localize Script

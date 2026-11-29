@@ -1,6 +1,6 @@
 ---
 name: client-proposal
-description: Write a short, persuasive one-page proposal for a local business lead (e.g. a restaurant) for content, social media, local SEO or automation services, built from what you know about the lead and focused on their outcomes (covers, orders, bookings), with options, pricing structure and next step. Use whenever someone needs a proposal, pitch, quote, offer document or follow-up after a sales call with a restaurant or small business, even if they just say "send them something".
+description: The agency's one-page proposal for a local business lead: specific observations about their business, the plan tied to their goal, monthly deliverables, 2-3 tiers with a recommendation, how results are measured, one next step, plus a WhatsApp version, in the client's language and without invented results. Load this whenever anyone needs a proposal, pitch, quote or offer for a restaurant or small business, or something to send a lead after a call.
 ---
 
 # Client Proposal

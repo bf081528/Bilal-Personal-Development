@@ -1,6 +1,6 @@
 ---
 name: channel-health-report
-description: Build a weekly health report across one or many YouTube channels from exported analytics or pasted stats (views/watch time trends, CTR, retention, revenue/RPM, upload cadence, policy warnings, limited-ads videos, copyright claims) and rank what needs action this week. Use whenever someone manages several channels, pastes YouTube Studio numbers, asks which channel is in trouble, wants early warning of demonetization or strikes, or needs a channel portfolio review, even if they just say "how are the channels doing".
+description: The team's weekly check across one or many YouTube channels: policy status first (strikes, YPP reviews, limited ads), then each channel against its own baseline (views, watch time, CTR, retention, RPM, cadence), cross-channel patterns, and concrete actions with owners. Load this instead of eyeballing numbers whenever anyone shares channel stats or YouTube Studio exports, asks how the channels are doing, which channel is in trouble, or why views or revenue dropped.
 ---
 
 # Channel Health Report

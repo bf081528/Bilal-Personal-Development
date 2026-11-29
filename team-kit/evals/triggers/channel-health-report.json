@@ -1,0 +1,26 @@
+[
+ {
+  "query": "how are the channels doing this week? A: 410k views vs 520k avg, B: 2 limited ads, C: YPP review email",
+  "should_trigger": true
+ },
+ {
+  "query": "which of our 5 channels is in trouble? stats pasted: ...views down 30% on channel B",
+  "should_trigger": true
+ },
+ {
+  "query": "views dropped on the urdu channel and RPM fell, here are the numbers: 7d 190k vs 260k, RPM 0.9 vs 1.3",
+  "should_trigger": true
+ },
+ {
+  "query": "weekly channel check, here's the YouTube Studio export summary for 4 channels",
+  "should_trigger": true
+ },
+ {
+  "query": "write the weekly report for the boss from these notes",
+  "should_trigger": false
+ },
+ {
+  "query": "can I upload this video?",
+  "should_trigger": false
+ }
+]

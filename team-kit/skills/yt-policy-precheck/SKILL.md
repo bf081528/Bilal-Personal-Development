@@ -1,6 +1,6 @@
 ---
 name: yt-policy-precheck
-description: Review a YouTube video's script, title, description and thumbnail idea for monetization and policy risk before upload (inauthentic/repetitive content, reused content, misleading metadata, AI-disclosure, sensitive topics, copyright) and return fixes. Use whenever someone is about to upload, asks "is this safe to monetize", worries about demonetization, limited ads, strikes or channel termination, or wants a pre-upload checklist, even if they only paste a script and ask for a review.
+description: The team's pre-upload YouTube risk review: checks a video's title, thumbnail, script, footage sources, tags and AI use against monetization and policy rules (inauthentic and reused content, misleading metadata, synthetic-content disclosure, advertiser-friendly guidelines, copyright) and returns a Go / Fix first / Don't upload verdict with exact fixes. Load this instead of answering from memory whenever anyone asks if a video is safe to upload or monetize, worries about demonetization, limited ads, strikes, reused content or terminations, asks whether to tick the AI disclosure box, or wants a check before uploading.
 ---
 
 # YouTube Policy Pre-check

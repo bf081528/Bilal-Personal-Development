@@ -1,0 +1,26 @@
+[
+ {
+  "query": "write the directory page for Nihari Corner, Burns Road Karachi",
+  "should_trigger": true
+ },
+ {
+  "query": "how do we get our restaurant listings to show up in ChatGPT answers?",
+  "should_trigger": true
+ },
+ {
+  "query": "JSON-LD for a restaurant listing page",
+  "should_trigger": true
+ },
+ {
+  "query": "improve this listing page on our food directory site",
+  "should_trigger": true
+ },
+ {
+  "query": "audit this restaurant's google business profile",
+  "should_trigger": false
+ },
+ {
+  "query": "write instagram posts for a restaurant",
+  "should_trigger": false
+ }
+]

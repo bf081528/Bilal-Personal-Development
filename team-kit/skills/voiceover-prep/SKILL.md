@@ -1,6 +1,6 @@
 ---
 name: voiceover-prep
-description: Prepare a narration script for text-to-speech or a voice actor (clean read-aloud text, pronunciation guide for names and foreign terms, numbers spelled the way they should be spoken, pauses, emphasis, SSML where supported) and split it into TTS-sized chunks. Use whenever someone is about to record or generate a voiceover, uses ElevenLabs/open-source TTS/voice cloning, gets mispronounced names in AI voice, or asks to make a script "TTS-ready", even if they just paste a script.
+description: The team's way to make a script ready for text-to-speech or a voice actor: strip non-spoken cues, write numbers and dates as spoken, a pronunciation guide for names, pauses and emphasis, SSML when supported, and chunks sized for the engine. Load this whenever anyone is about to generate or record a voiceover, uses ElevenLabs or another TTS or voice clone, complains about mispronounced names, or asks to make a script "TTS-ready", in any language.
 ---
 
 # Voiceover Prep

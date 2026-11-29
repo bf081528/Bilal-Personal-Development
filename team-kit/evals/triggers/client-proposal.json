@@ -1,0 +1,26 @@
+[
+ {
+  "query": "write a proposal for 'Lahori Tikka House', they want more Foodpanda orders",
+  "should_trigger": true
+ },
+ {
+  "query": "what should we send the pizza place we called yesterday?",
+  "should_trigger": true
+ },
+ {
+  "query": "quote for a cafe: they want instagram + google posts",
+  "should_trigger": true
+ },
+ {
+  "query": "pitch for a restaurant lead, owner prefers whatsapp",
+  "should_trigger": true
+ },
+ {
+  "query": "write a month of posts for a restaurant",
+  "should_trigger": false
+ },
+ {
+  "query": "check this cold email",
+  "should_trigger": false
+ }
+]

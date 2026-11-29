@@ -1,0 +1,26 @@
+[
+ {
+  "query": "audit our client's google business profile: name 'Chai Khana Best Cafe Cheap', no description",
+  "should_trigger": true
+ },
+ {
+  "query": "how do we get more calls from google maps for this restaurant?",
+  "should_trigger": true
+ },
+ {
+  "query": "our GMB listing has 6 old photos and no posts, what should we fix?",
+  "should_trigger": true
+ },
+ {
+  "query": "how do we get more google reviews for our client?",
+  "should_trigger": true
+ },
+ {
+  "query": "write the directory page for a restaurant",
+  "should_trigger": false
+ },
+ {
+  "query": "write a cold email to restaurants",
+  "should_trigger": false
+ }
+]

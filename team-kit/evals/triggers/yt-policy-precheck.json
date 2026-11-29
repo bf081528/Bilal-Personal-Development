@@ -1,0 +1,42 @@
+[
+ {
+  "query": "can I upload this? title: THE TRUTH THEY HID ABOUT THE PYRAMIDS, uses clips from a netflix doc",
+  "should_trigger": true
+ },
+ {
+  "query": "will this video get demonetized? AI voice over stock footage about ancient aliens",
+  "should_trigger": true
+ },
+ {
+  "query": "is this safe to monetize before we upload tonight? script attached",
+  "should_trigger": true
+ },
+ {
+  "query": "we keep getting limited ads on the urdu channel, check this next video before upload",
+  "should_trigger": true
+ },
+ {
+  "query": "do I need to tick the AI disclosure box for this video? it has AI generated reconstructions of a real battle",
+  "should_trigger": true
+ },
+ {
+  "query": "our channel got a strike for reused content, review this compilation before we post the next one",
+  "should_trigger": true
+ },
+ {
+  "query": "write a description and tags for this video",
+  "should_trigger": false
+ },
+ {
+  "query": "our channel got terminated, write an appeal email",
+  "should_trigger": false
+ },
+ {
+  "query": "check this cold email for spam words",
+  "should_trigger": false
+ },
+ {
+  "query": "how do I enable monetization on a new channel",
+  "should_trigger": false
+ }
+]

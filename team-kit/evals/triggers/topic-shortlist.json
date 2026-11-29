@@ -1,0 +1,42 @@
+[
+ {
+  "query": "bhai next week ke liye 10 video ideas do humare mystery channel ke liye, urdu aur english dono",
+  "should_trigger": true
+ },
+ {
+  "query": "what should we upload this week? our channel does lost civilizations and our last hits were about Göbekli Tepe and the Bermuda triangle",
+  "should_trigger": true
+ },
+ {
+  "query": "I'm tired of picking topics every morning. can you give the content lead a ranked list of documentary topics for the hindi channel",
+  "should_trigger": true
+ },
+ {
+  "query": "find outlier videos in the ancient history niche from the last month and turn them into topic ideas for us",
+  "should_trigger": true
+ },
+ {
+  "query": "plan our december content calendar for the spanish history channel, 12 videos",
+  "should_trigger": true
+ },
+ {
+  "query": "which of these 5 topics should we make first: Tunguska, Voynich, Dyatlov Pass, Nazca lines, Baghdad battery?",
+  "should_trigger": true
+ },
+ {
+  "query": "write the script for the Dyatlov Pass video",
+  "should_trigger": false
+ },
+ {
+  "query": "give me 10 instagram post ideas for a cafe in lahore",
+  "should_trigger": false
+ },
+ {
+  "query": "translate this topic list into urdu: 1. The Voynich manuscript 2. Tunguska",
+  "should_trigger": false
+ },
+ {
+  "query": "why did our views drop 30% on the english channel this week?",
+  "should_trigger": false
+ }
+]

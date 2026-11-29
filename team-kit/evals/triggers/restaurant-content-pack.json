@@ -1,0 +1,42 @@
+[
+ {
+  "query": "new client, a bbq place in DHA karachi, make their december instagram and tiktok content",
+  "should_trigger": true
+ },
+ {
+  "query": "menu attached, plan a month of posts for this cafe, slow mornings are the problem",
+  "should_trigger": true
+ },
+ {
+  "query": "bhai is restaurant ke liye ramadan content plan bana do, sehri aur iftar dono",
+  "should_trigger": true
+ },
+ {
+  "query": "need reels ideas and captions for a burger joint, they sell on foodpanda",
+  "should_trigger": true
+ },
+ {
+  "query": "plan january social media for a desi dhaba near the university, they want more students",
+  "should_trigger": true
+ },
+ {
+  "query": "our pizza client wants content for the whole month plus a few offers for tuesday nights",
+  "should_trigger": true
+ },
+ {
+  "query": "write replies to these 10 google reviews for our restaurant client",
+  "should_trigger": false
+ },
+ {
+  "query": "audit this restaurant's google business profile",
+  "should_trigger": false
+ },
+ {
+  "query": "write a proposal for a restaurant lead we met yesterday",
+  "should_trigger": false
+ },
+ {
+  "query": "write a cold email to restaurants offering our content service",
+  "should_trigger": false
+ }
+]

@@ -1,6 +1,6 @@
 ---
 name: topic-shortlist
-description: Produce a scored, ready-to-approve shortlist of video topics for a faceless documentary / explainer YouTube channel, per language or market. Use this whenever someone asks what videos to make next, wants topic ideas, a content calendar, "what should we upload this week", trend or outlier research for a channel, or needs to replace a daily manual topic-picking routine, even if they don't say "shortlist".
+description: The team's standard way to choose YouTube video topics: research outliers and demand, score every idea on a 25-point rubric (curiosity, demand, channel fit, production ease, originality) and return an approve-ready shortlist per language. Load this instead of brainstorming freehand whenever anyone asks what videos to make, wants video ideas or topics ("video ideas do", "what should we upload"), asks which topic to make first, wants a content calendar or upload plan for a channel, or mentions outlier/trend research for a documentary, mystery, history or explainer channel, in any language.
 ---
 
 # Topic Shortlist

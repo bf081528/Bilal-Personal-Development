@@ -1,0 +1,26 @@
+[
+ {
+  "query": "what footage do I need for this narration: In 1908 a fireball flattened 80 million trees in Siberia.",
+  "should_trigger": true
+ },
+ {
+  "query": "make a shot list for the Dyatlov Pass script",
+  "should_trigger": true
+ },
+ {
+  "query": "b-roll keywords for each line of this script: The Nazca lines stretch across 50 miles of desert.",
+  "should_trigger": true
+ },
+ {
+  "query": "help the editor plan visuals for this voiceover about the Antikythera mechanism",
+  "should_trigger": true
+ },
+ {
+  "query": "write the narration about the Dyatlov Pass",
+  "should_trigger": false
+ },
+ {
+  "query": "cut 3 shorts from this video",
+  "should_trigger": false
+ }
+]

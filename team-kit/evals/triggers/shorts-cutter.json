@@ -1,0 +1,26 @@
+[
+ {
+  "query": "make 3 shorts from our 12 minute Tunguska video, subtitles below: 1 00:00:00,000 --> 00:00:04,000 On June 30th 1908...",
+  "should_trigger": true
+ },
+ {
+  "query": "what can we clip from this podcast for reels?",
+  "should_trigger": true
+ },
+ {
+  "query": "shorts banao is video se, transcript neeche hai",
+  "should_trigger": true
+ },
+ {
+  "query": "pick the best 30 second moments from this documentary for TikTok",
+  "should_trigger": true
+ },
+ {
+  "query": "write titles for this video",
+  "should_trigger": false
+ },
+ {
+  "query": "make a thumbnail for this video",
+  "should_trigger": false
+ }
+]

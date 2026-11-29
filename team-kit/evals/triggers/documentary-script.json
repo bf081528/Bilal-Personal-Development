@@ -1,0 +1,42 @@
+[
+ {
+  "query": "write a 10 minute narration about the Dyatlov Pass incident, mysterious tone, with visual cues for our editor",
+  "should_trigger": true
+ },
+ {
+  "query": "turn this wikipedia summary of the Antikythera mechanism into a youtube script: The Antikythera mechanism is an ancient Greek hand-powered orrery...",
+  "should_trigger": true
+ },
+ {
+  "query": "script chahiye Nazca lines par, 6 minute, faceless channel ke liye",
+  "should_trigger": true
+ },
+ {
+  "query": "can you make a voiceover script about the lost city of Ubar? keep people watching till the end",
+  "should_trigger": true
+ },
+ {
+  "query": "rewrite the first 30 seconds of my script so it hooks harder: In 1908, something exploded over Siberia. Scientists still argue about it.",
+  "should_trigger": true
+ },
+ {
+  "query": "we need a 3 min explainer video script on why the Library of Alexandria burned",
+  "should_trigger": true
+ },
+ {
+  "query": "translate this script into Arabic for our Arabic channel",
+  "should_trigger": false
+ },
+ {
+  "query": "give me titles and tags for the Nazca lines video",
+  "should_trigger": false
+ },
+ {
+  "query": "write a blog post about the Nazca lines for our website",
+  "should_trigger": false
+ },
+ {
+  "query": "make the script TTS ready for elevenlabs, it keeps mispronouncing names",
+  "should_trigger": false
+ }
+]

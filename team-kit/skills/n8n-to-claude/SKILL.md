@@ -1,6 +1,6 @@
 ---
 name: n8n-to-claude
-description: Convert an n8n (or Make/Zapier) workflow into a Claude Code script, skill or scheduled headless job, to cut per-call LLM API costs and simplify maintenance. Includes a cost comparison and a migration plan. Use whenever someone shares an n8n workflow JSON export, describes an automation that calls OpenAI/Anthropic/Gemini APIs on every run, asks how to reduce API spend, or wants to move automations into Claude Code, even if they don't say "migrate".
+description: The team's playbook for moving LLM-heavy automations (n8n, Make, Zapier) to Claude Code to cut per-call API costs: node-by-node keep/move decisions, working scripts with claude -p, a cost comparison, side-by-side testing and rollback. Load this whenever anyone shares an n8n workflow or export, describes an automation that calls OpenAI, Anthropic or Gemini APIs, asks how to reduce API spend, or asks whether to move an automation into Claude Code.
 ---
 
 # n8n → Claude Code

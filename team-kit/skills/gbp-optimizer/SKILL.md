@@ -1,6 +1,6 @@
 ---
 name: gbp-optimizer
-description: Audit and improve a local business's Google Business Profile (categories, description, attributes, hours, photos plan, products/menu, Q&A, posts, review replies) to win more map-pack visibility, calls and direction requests. Use whenever someone mentions Google Business Profile, Google Maps listing, GMB, "showing up on maps", local SEO for a restaurant or shop, or wants more calls or visits from Google, even if they only paste a business name and details.
+description: The agency's Google Business Profile audit and fix-up: scores categories, name, description, hours, attributes, photos, menu, posts, reviews and Q&A, then gives a rewritten description, posts, review-reply templates and a 30-day plan, within Google's guidelines (no keyword-stuffed names, no fake or paid reviews). Load this whenever anyone mentions a Google Business Profile, Google Maps listing or GMB, wants more calls, directions or map visibility for a local business, or asks how to get more reviews.
 ---
 
 # Google Business Profile Optimizer

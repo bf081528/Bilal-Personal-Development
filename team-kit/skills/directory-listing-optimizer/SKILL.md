@@ -1,6 +1,6 @@
 ---
 name: directory-listing-optimizer
-description: Write or improve a local business's page on a directory website (e.g. a restaurant listing) so it ranks in Google and gets cited by AI assistants like ChatGPT, Perplexity and Gemini (AEO/GEO): factual summary, structured facts, FAQ, schema.org JSON-LD, internal links. Use whenever someone is building or improving directory or listing pages, asks about AEO, GEO or "showing up in ChatGPT answers", wants restaurant/business pages optimized, or needs JSON-LD for a LocalBusiness or Restaurant, even if they only paste a business's details.
+description: The agency's standard for local business listing pages on a directory site, written to rank in Google and be quoted by AI assistants (AEO/GEO): answer-first summary, key facts, signature items, honest review themes, FAQ, internal links and matching Restaurant/LocalBusiness and FAQPage JSON-LD, inventing nothing. Load this whenever anyone builds or improves a directory or listing page, asks about AEO, GEO or showing up in ChatGPT, Perplexity or Gemini answers, or needs LocalBusiness or Restaurant schema.
 ---
 
 # Directory Listing Optimizer

@@ -1,6 +1,6 @@
 ---
 name: restaurant-content-pack
-description: Create a ready-to-post month of social media content for a restaurant, cafe or food business from its menu, location, photos and vibe (post calendar, captions, Reels/TikTok scripts, story ideas, Google Business Profile posts, offers). Use whenever someone needs content for a restaurant or food brand, a client content calendar, captions for dishes, food Reels ideas, or is onboarding a new restaurant client, even if they only paste a menu.
+description: The agency's standard monthly content pack for a restaurant, cafe, dhaba or any food business: a dated calendar built around the client's slow days and order channels (walk-in, WhatsApp, Foodpanda), captions, Reels/TikTok scripts with shot lists, Google Business Profile posts and slow-night offers. Load this instead of writing posts freehand whenever anyone asks for social media content, a content plan or calendar, posts, captions, Reels or TikTok ideas for a restaurant or food client, onboards a new food client, or plans Ramadan, Eid or holiday content for one ("is restaurant ke liye content plan bana do").
 ---
 
 # Restaurant Content Pack

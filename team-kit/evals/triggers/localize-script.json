@@ -1,0 +1,42 @@
+[
+ {
+  "query": "adapt this english script for our urdu channel, don't do word for word translation",
+  "should_trigger": true
+ },
+ {
+  "query": "translate the voiceover into hindi for the india channel, make it sound natural",
+  "should_trigger": true
+ },
+ {
+  "query": "is script ko spanish channel ke liye bana do, latin america audience",
+  "should_trigger": true
+ },
+ {
+  "query": "our indonesian translator quit, can you localize these 3 scripts for indonesia?",
+  "should_trigger": true
+ },
+ {
+  "query": "make the arabic version of this video narration, keep the visual cues",
+  "should_trigger": true
+ },
+ {
+  "query": "we need subtitles in portuguese for this script, brazilian audience",
+  "should_trigger": true
+ },
+ {
+  "query": "translate this client contract from urdu to english",
+  "should_trigger": false
+ },
+ {
+  "query": "write urdu titles and tags for this video",
+  "should_trigger": false
+ },
+ {
+  "query": "write a new script about the Voynich manuscript in english",
+  "should_trigger": false
+ },
+ {
+  "query": "check my urdu email to a restaurant before sending",
+  "should_trigger": false
+ }
+]

@@ -1,6 +1,6 @@
 ---
 name: metadata-pack
-description: Generate a complete YouTube upload package from a script or video summary (title options, description with chapters/timestamps, tags, pinned comment, thumbnail text) and repeat it per language for multilingual channels. Use whenever someone asks for YouTube titles, descriptions, tags, SEO, chapters, timestamps, thumbnail text or "the upload details", or is preparing a video for a channel in another language, even if they only ask for "a title".
+description: The team's upload metadata package for YouTube: 5 title options, thumbnail text, a description with chapters from 0:00, tags and a pinned comment, written natively per language rather than translated. Load this instead of improvising whenever anyone asks for titles, a description, tags, chapters, timestamps, SEO or "upload details" for a video, in any language or for several language channels.
 ---
 
 # Metadata Pack

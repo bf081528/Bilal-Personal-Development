@@ -1,6 +1,6 @@
 ---
 name: broll-shotlist
-description: Turn a narration script into a timed B-roll shot list and an ffmpeg-friendly assembly plan (each line → shot type, source, search keywords, duration, license), so editors build rough cuts fast. Use whenever someone has a script and needs footage, an edit plan, a shot list, stock footage search terms, wants to automate a rough cut, or asks "what visuals do I need", even if they don't say B-roll.
+description: The team's footage plan for a narration script: a timed shot list (shot, type, search keywords, source, duration, license), gaps flagged with substitutes such as maps or animation, and an optional ffmpeg rough-cut plan. Load this instead of listing visuals freehand whenever anyone has a script and asks what footage, visuals or B-roll they need, wants a shot list or edit plan, or wants to speed up or automate a rough cut.
 ---
 
 # B-roll Shot List

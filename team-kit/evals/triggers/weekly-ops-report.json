@@ -1,0 +1,26 @@
+[
+ {
+  "query": "make this into the weekly report for the boss: uploaded 9 vids, 2 limited ads, need a translator",
+  "should_trigger": true
+ },
+ {
+  "query": "weekly update for leadership from these notes: ...",
+  "should_trigger": true
+ },
+ {
+  "query": "summarize this week's team chat into a status report",
+  "should_trigger": true
+ },
+ {
+  "query": "boss ke liye weekly report banao: 12 uploads, views up 8%",
+  "should_trigger": true
+ },
+ {
+  "query": "how are the channels doing? here are the stats",
+  "should_trigger": false
+ },
+ {
+  "query": "write a client report for our restaurant client",
+  "should_trigger": false
+ }
+]

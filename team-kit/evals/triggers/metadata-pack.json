@@ -1,0 +1,26 @@
+[
+ {
+  "query": "titles and tags chahiye hain is video ke liye: The Voynich Manuscript, 9 minutes",
+  "should_trigger": true
+ },
+ {
+  "query": "write the youtube description with chapters for our Tunguska video, English and Spanish",
+  "should_trigger": true
+ },
+ {
+  "query": "give me 5 title options for a video about the Dyatlov Pass incident",
+  "should_trigger": true
+ },
+ {
+  "query": "SEO for our upload tonight: video is about the Nazca lines, Hindi channel",
+  "should_trigger": true
+ },
+ {
+  "query": "write the script for the Voynich manuscript video",
+  "should_trigger": false
+ },
+ {
+  "query": "translate this script into urdu",
+  "should_trigger": false
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "query": "our n8n workflow calls OpenAI 200 times a day, should we move it to claude code?",
+  "should_trigger": true
+ },
+ {
+  "query": "how do we cut our API bill? we run 6 n8n automations with GPT",
+  "should_trigger": true
+ },
+ {
+  "query": "here's our n8n export json, can claude code replace it?",
+  "should_trigger": true
+ },
+ {
+  "query": "move our Make.com scenario that writes lead first lines into Claude",
+  "should_trigger": true
+ },
+ {
+  "query": "how do I install Claude Code?",
+  "should_trigger": false
+ },
+ {
+  "query": "write a cold email",
+  "should_trigger": false
+ }
+]

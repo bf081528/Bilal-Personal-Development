@@ -1,6 +1,6 @@
 ---
 name: cold-email-qa
-description: Review and rewrite cold outreach emails and sequences for deliverability, reply rate and compliance (spam-trigger language, links/images, personalization, length, subject lines, CTA, CAN-SPAM/GDPR basics, sender setup). Use whenever someone shares a cold email, outreach sequence, follow-up, or asks why emails land in spam, why nobody replies, or wants a better subject line, even if they just say "check this email".
+description: The team's cold-email review: scores deliverability, relevance, value, ask, subject line and compliance, rewrites the email in the sender's voice, adds two follow-ups and a sender checklist (SPF, DKIM, DMARC, warm-up, volume). Load this instead of giving general advice whenever anyone shares a cold or outreach email or sequence, asks why emails land in spam or get no replies, or wants a better subject line or follow-up.
 ---
 
 # Cold Email QA

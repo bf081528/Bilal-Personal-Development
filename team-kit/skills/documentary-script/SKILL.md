@@ -1,6 +1,6 @@
 ---
 name: documentary-script
-description: Write a retention-focused narration script for a faceless documentary, mystery, history or explainer YouTube video, with sourced facts and visual cues for the editor. Use whenever someone asks for a video script, narration, voiceover text, a "curious mind" or "secrets of" style story, or wants to turn a topic, article or outline into a YouTube script, even if they just say "write the video for X".
+description: The team's standard way to write or rewrite narration for faceless documentary, mystery, history and explainer YouTube videos: cold open, stakes, re-hooks every ~90 seconds, an honest resolution, sourced facts with [VERIFY] markers, and VISUAL/[PAUSE] cues for editors and TTS. Load this instead of writing freehand whenever anyone asks for a video script, narration or voiceover text, wants an article, Wikipedia summary or outline turned into a script, or wants part of a script rewritten ("make the first 30 seconds hook harder", "script chahiye ... par").
 ---
 
 # Documentary Script

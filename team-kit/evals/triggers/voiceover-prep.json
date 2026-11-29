@@ -1,0 +1,26 @@
+[
+ {
+  "query": "elevenlabs keeps saying Göbekli Tepe wrong, fix the script",
+  "should_trigger": true
+ },
+ {
+  "query": "make this script TTS ready: Built c. 9500 BCE, ~6,000 yrs before Stonehenge.",
+  "should_trigger": true
+ },
+ {
+  "query": "prep this narration for our voice actor, lots of foreign names",
+  "should_trigger": true
+ },
+ {
+  "query": "urdu TTS ke liye script tayyar karo: Mohenjo-daro 2500 BCE mein abaad tha",
+  "should_trigger": true
+ },
+ {
+  "query": "write a script about Mohenjo-daro",
+  "should_trigger": false
+ },
+ {
+  "query": "translate this narration into hindi",
+  "should_trigger": false
+ }
+]

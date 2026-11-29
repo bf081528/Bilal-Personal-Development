@@ -1,6 +1,6 @@
 ---
 name: shorts-cutter
-description: Pick the best 30-60 second moments from a long video's script, transcript or subtitles and turn them into ready-to-cut YouTube Shorts / Reels / TikToks (exact timestamps, hook line, on-screen title, crop advice, Short title and description), plus the commands to cut them. Use whenever someone wants Shorts, Reels or clips from a long video, asks "what can we cut from this", wants to repurpose a documentary or podcast, or has an .srt/transcript and wants vertical clips, even if they don't say "Shorts".
+description: The team's way to cut YouTube Shorts, Reels or TikToks from a long video: picks self-contained 30-60 second moments from subtitles, a transcript or script, with exact timestamps on sentence boundaries, a hook, an on-screen title, crop advice and a ready-to-run cut command. Load this whenever anyone wants Shorts, Reels, clips or vertical videos from a long video, or asks what can be clipped from one.
 ---
 
 # Shorts Cutter

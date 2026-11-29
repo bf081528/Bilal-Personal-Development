@@ -1,0 +1,26 @@
+[
+ {
+  "query": "thumbnail idea for our video on the lost city of Ubar",
+  "should_trigger": true
+ },
+ {
+  "query": "our CTR is 3%, what should the thumbnail be for the Tunguska video?",
+  "should_trigger": true
+ },
+ {
+  "query": "brief for our designer: thumbnail for the Voynich manuscript video",
+  "should_trigger": true
+ },
+ {
+  "query": "what text should go on the thumbnail for 'Why the Library of Alexandria Burned'?",
+  "should_trigger": true
+ },
+ {
+  "query": "write titles and tags for this video",
+  "should_trigger": false
+ },
+ {
+  "query": "make an instagram post image for a cafe",
+  "should_trigger": false
+ }
+]

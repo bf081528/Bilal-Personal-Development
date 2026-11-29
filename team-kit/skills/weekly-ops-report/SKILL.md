@@ -1,6 +1,6 @@
 ---
 name: weekly-ops-report
-description: Turn a team lead's raw weekly notes, numbers, chat exports or spreadsheets into a short weekly operations report for the founder/CEO, covering what shipped, the metrics vs last week, blockers, AI adoption, and one decision needed. Use whenever someone needs a weekly update, status report, team summary or "what happened this week" for leadership, or pastes messy notes and metrics to summarize, even if they don't say "report".
+description: The team's one-page weekly report format for the founder: headline, numbers vs last week, what shipped, blockers, AI adoption, missing data, and one decision with a recommendation as the last section. Load this instead of summarizing freehand whenever anyone pastes messy weekly notes, numbers or chat exports and wants a weekly update, status report or summary for the boss or leadership.
 ---
 
 # Weekly Ops Report

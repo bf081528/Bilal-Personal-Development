@@ -1,6 +1,6 @@
 ---
 name: thumbnail-brief
-description: Turn a video script, title or topic into 3 distinct YouTube thumbnail concepts with a designer-ready brief (focal subject, composition, 2-4 words of text, color contrast, emotion, mobile legibility check) and an A/B test plan. Use whenever someone needs a thumbnail idea, thumbnail text, a brief for a designer, wants to improve click-through rate (CTR), or asks "what should the thumbnail be", even if they only give a title.
+description: The team's thumbnail process: three concepts that differ in kind (object/mystery, contrast, human emotion), each with focal subject, 2-4 words of text, colors, emotion and licensing, plus an honesty check, AI-disclosure note and A/B plan. Load this instead of suggesting ideas freehand whenever anyone asks for a thumbnail idea, thumbnail text, a designer brief, or wants to improve click-through rate (CTR).
 ---
 
 # Thumbnail Brief
