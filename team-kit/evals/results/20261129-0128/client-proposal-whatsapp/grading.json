@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "client-proposal-whatsapp",
+    "skill": "client-proposal",
+    "turns": 4,
+    "cost_usd": 0.429,
+    "duration_s": 47,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Opens with specific observations about this business (e.g. the 4.5 rating and the rarely updated Instagram)",
+      "passed": true,
+      "evidence": "Section 1 'What we noticed' opens with 'Aapki Google rating 4.5 hai aur 640 reviews hain' and 'Instagram pe posts kabhi kabhaar hoti hain'."
+    },
+    {
+      "text": "Presents the three tiers with the given prices and marks a recommended option",
+      "passed": true,
+      "evidence": "Lists Starter PKR 45,000, Growth PKR 80,000 and Pro PKR 130,000 per month with the correct inclusions, and marks Pro with '⭐' and 'Pro (recommended)'."
+    },
+    {
+      "text": "Ties the plan to filling weekdays and increasing Foodpanda orders",
+      "passed": true,
+      "evidence": "Section 2 lists 'Weekdays bharna' and 'Foodpanda orders barhana', and Pro is titled 'Fill weekdays + more delivery orders'."
+    },
+    {
+      "text": "Includes a short WhatsApp version",
+      "passed": true,
+      "evidence": "There is a 'WhatsApp version (3 lines)' section with a three-line Urdu/English message that includes the prices and a call to action."
+    },
+    {
+      "text": "Does not promise guaranteed sales numbers or invent client results",
+      "passed": true,
+      "evidence": "It says 'Hum koi fake promise nahi karte ke sales itni barh jayegi', and the assumptions note 'No case studies included because none were given'."
+    }
+  ]
+}

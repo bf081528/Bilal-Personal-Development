@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "directory-listing-restaurant",
+    "skill": "directory-listing-optimizer",
+    "turns": 4,
+    "cost_usd": 0.492,
+    "duration_s": 47,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Opens with a 40-60 word quotable summary naming the area, cuisine and what it's known for",
+      "passed": true,
+      "evidence": "The opening paragraph runs about 58 words and names the area, the cuisine and the dishes: 'halal BBQ and Pakistani restaurant on Khayaban-e-Ittehad in DHA Phase 6, Karachi. It is known for chicken tikka, mutton karahi and seekh kebab.'"
+    },
+    {
+      "text": "Includes a FAQ section with questions phrased as people ask them",
+      "passed": true,
+      "evidence": "The 'Frequently asked questions' section uses natural questions such as 'Is Karachi Grill House halal?' and 'Is there a wait at Karachi Grill House on weekends?', and repeats them in the FAQPage JSON-LD."
+    },
+    {
+      "text": "Includes Restaurant JSON-LD with address, servesCuisine, priceRange and opening hours",
+      "passed": true,
+      "evidence": "The Restaurant node has a PostalAddress, \"servesCuisine\": [\"BBQ\", \"Pakistani\"], \"priceRange\": \"PKR 3,000–4,500 for two\" and an openingHoursSpecification of 18:00–01:00 for all seven days."
+    },
+    {
+      "text": "Uses aggregateRating only with the provided 4.4 / 1,200 figures, and does not invent review quotes",
+      "passed": true,
+      "evidence": "The markup leaves out aggregateRating and explains why in a note ('left out on purpose... third-party rating'), the page text uses only '4.4 rating from about 1,200 Google reviews', and there are no made-up review quotes."
+    },
+    {
+      "text": "Mentions the weekend wait times honestly rather than hiding them",
+      "passed": true,
+      "evidence": "'What people say' says 'The most common complaint is long wait times on weekends', and an FAQ entry covers the same point."
+    }
+  ]
+}

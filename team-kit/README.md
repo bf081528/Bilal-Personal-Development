@@ -25,6 +25,9 @@ adoption actually happens.
 | `yt-policy-precheck` | Upload manager | Flags monetization/policy risks before upload |
 | `metadata-pack` | Upload manager | Titles, description, tags and chapters per language |
 | `restaurant-content-pack` | Agency ops | A month of social posts for a restaurant from its menu and vibe |
+| `directory-listing-optimizer` | Agency / SEO | Listing pages built to be quoted by Google and AI assistants (AEO/GEO), with JSON-LD |
+| `gbp-optimizer` | Agency / local SEO | Google Business Profile audit, rewritten description, posts, review replies |
+| `client-proposal` | Sales | One-page proposal in the client's language, with tiers and a WhatsApp version |
 | `cold-email-qa` | Outreach | Checks a cold email for deliverability, clarity and compliance |
 | `n8n-to-claude` | Devs / AI champion | Turns an n8n workflow export into a Claude Code script or skill |
 | `weekly-ops-report` | Team leads | Weekly report from raw notes/metrics, with one decision for the CEO |

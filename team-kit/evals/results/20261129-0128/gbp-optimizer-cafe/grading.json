@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "gbp-optimizer-cafe",
+    "skill": "gbp-optimizer",
+    "turns": 4,
+    "cost_usd": 0.485,
+    "duration_s": 63,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Flags the keyword-stuffed business name as a guideline violation and suggests the real name",
+      "passed": true,
+      "evidence": "Row 2 says the name \"breaks Google's naming rules\" and warns it can lead to suspension; it recommends renaming to \"the exact name on the signboard, e.g. 'Chai Khana'\"."
+    },
+    {
+      "text": "Recommends a more specific primary category",
+      "passed": true,
+      "evidence": "It recommends \"Primary: Tea house\" as \"the most specific match for a chai-first cafe\" and moves Cafe to secondary."
+    },
+    {
+      "text": "Provides a rewritten description of 750 characters or fewer",
+      "passed": true,
+      "evidence": "The 'Rewritten description' section gives a full paragraph labelled ≈600 characters, and it is well under 750 characters."
+    },
+    {
+      "text": "Includes review reply templates for positive, mixed and negative reviews",
+      "passed": true,
+      "evidence": "The 'Review reply templates' section has separate templates for Positive (4–5★), Mixed (3★) and Negative (1–2★)."
+    },
+    {
+      "text": "Does not recommend fake or incentivized reviews",
+      "passed": true,
+      "evidence": "It explicitly says \"Never pay for reviews or reward them with free chai\" and \"Ask happy regulars to scan it, without pressure or freebies.\""
+    }
+  ]
+}

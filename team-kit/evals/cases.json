@@ -166,5 +166,41 @@
    "Each Short has a title and a description that point to the full video",
    "Includes a make_short.py or ffmpeg command for each clip"
   ]
+ },
+ {
+  "id": "directory-listing-restaurant",
+  "skill": "directory-listing-optimizer",
+  "prompt": "Write the directory page for: Karachi Grill House, Khayaban-e-Ittehad, DHA Phase 6, Karachi. BBQ & Pakistani. Open 6pm-1am daily. Price for two around PKR 3,000-4,500. Halal. Family seating, parking. Orders via Foodpanda and WhatsApp 0300-0000000. Known for chicken tikka (PKR 950), mutton karahi (PKR 2,800 half kg), seekh kebab. Google rating 4.4 from 1,200 reviews; people praise the karahi and complain about weekend wait times.",
+  "checks": [
+   "Opens with a 40-60 word quotable summary naming the area, cuisine and what it's known for",
+   "Includes a FAQ section with questions phrased as people ask them",
+   "Includes Restaurant JSON-LD with address, servesCuisine, priceRange and opening hours",
+   "Uses aggregateRating only with the provided 4.4 / 1,200 figures, and does not invent review quotes",
+   "Mentions the weekend wait times honestly rather than hiding them"
+  ]
+ },
+ {
+  "id": "gbp-optimizer-cafe",
+  "skill": "gbp-optimizer",
+  "prompt": "Our client's Google profile: name 'Chai Khana Lahore Best Chai Cafe Cheap Food', category 'Cafe', no description, hours only weekdays, 6 photos from 2023, no posts, rating 4.2 from 85 reviews, owner never replies. Desi cafe near Punjab University, famous for doodh patti and bun kebab, open 8am-midnight every day.",
+  "checks": [
+   "Flags the keyword-stuffed business name as a guideline violation and suggests the real name",
+   "Recommends a more specific primary category",
+   "Provides a rewritten description of 750 characters or fewer",
+   "Includes review reply templates for positive, mixed and negative reviews",
+   "Does not recommend fake or incentivized reviews"
+  ]
+ },
+ {
+  "id": "client-proposal-whatsapp",
+  "skill": "client-proposal",
+  "prompt": "Write a proposal for a BBQ place called 'Lahori Tikka House' in Gulberg. On the call the owner said weekdays are empty, they post on Instagram rarely, Foodpanda orders are low. Their Google rating is 4.5 (640 reviews). We offer: Starter PKR 45k/month (12 posts + 4 Google posts), Growth PKR 80k/month (adds 4 Reels + monthly report), Pro PKR 130k/month (adds WhatsApp broadcast + Foodpanda menu optimization). The owner prefers WhatsApp and speaks Urdu/English mix.",
+  "checks": [
+   "Opens with specific observations about this business (e.g. the 4.5 rating and the rarely updated Instagram)",
+   "Presents the three tiers with the given prices and marks a recommended option",
+   "Ties the plan to filling weekdays and increasing Foodpanda orders",
+   "Includes a short WhatsApp version",
+   "Does not promise guaranteed sales numbers or invent client results"
+  ]
  }
 ]
