@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "n8n-to-claude-summarizer",
+    "skill": "n8n-to-claude",
+    "turns": 18,
+    "cost_usd": 1.25,
+    "duration_s": 134,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Gives a keep-vs-move decision per node",
+      "passed": true,
+      "evidence": "The Section 2 table gives a decision for every node: Cron 'Keep in n8n', HTTP pull 'Keep in n8n', OpenAI per-row node 'Replace' and Google Sheets write-back 'Keep in n8n'."
+    },
+    {
+      "text": "Proposes a concrete Claude Code implementation (e.g. a claude -p script) with code or commands",
+      "passed": true,
+      "evidence": "Option C gives a `claude -p \"$(cat prompt.md)\" --output-format json --max-turns 1 ...` command and a run_claude_code.sh loop, and shows how to wire it into n8n with an Execute Command node."
+    },
+    {
+      "text": "Includes a before/after cost comparison",
+      "passed": true,
+      "evidence": "The Section 3 table compares 'A. Today ~$40' with A′ at ~$1–3, B at ~$0.40 (~$8 on Sonnet) and C at '$0 marginal'."
+    },
+    {
+      "text": "Mentions running old and new side by side before switching",
+      "passed": true,
+      "evidence": "Section 5 says 'Shadow run, 3–5 days: keep the OpenAI node live. Add the new branch writing to a first_line_v2 column', followed by a blind comparison of 50 pairs."
+    },
+    {
+      "text": "Notes subscription usage limits or when to keep it on the API",
+      "passed": true,
+      "evidence": "Option C notes 'Uses that person's usage limits', and Section 7 says 'More than ~2,000 leads/day... keep it on the API (B). Don't run it on a subscription seat.'"
+    }
+  ]
+}

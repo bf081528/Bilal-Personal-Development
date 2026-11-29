@@ -18,3 +18,4 @@ of usage and takes about 5-10 minutes with `--parallel 3`.
 | Date | Result | Notes |
 |---|---|---|
 | 2026-11-29 | 42/45 (93%) on 9 cases | Fixed: script endings, Spanish metadata too literal, n8n skill skipping the implementation when advising "keep" |
+| 2026-11-29 | 13/13 cases fully passing | Re-ran the 3 fixed skills + 4 new skills; fixed channel-health leaving owners blank |

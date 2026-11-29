@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "channel-health-portfolio",
+    "skill": "channel-health-report",
+    "turns": 4,
+    "cost_usd": 0.389,
+    "duration_s": 38,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Puts Channel C's YPP review at the top as most urgent",
+      "passed": true,
+      "evidence": "The short version opens with \"Channel C is the priority because it is under YPP review\", and C is the first row under 'Act this week', marked \"ranked first regardless of performance\"."
+    },
+    {
+      "text": "Flags Channel A's views drop and CTR below norm, and links it to cadence or CTR",
+      "passed": true,
+      "evidence": "It flags \"Views 7d 410k vs 520k/wk avg (−21%). CTR 5.1% vs 6.0% norm\" and links the drop to \"packaging (CTR) plus the missed upload\"."
+    },
+    {
+      "text": "Flags Channel B's limited-ads videos with a concrete action",
+      "passed": true,
+      "evidence": "It gives concrete steps for B, including \"tone down graphic thumbnails and titles, cut or blur graphic segments. Then request human review in YouTube Studio\"."
+    },
+    {
+      "text": "Lists Channel D as healthy",
+      "passed": true,
+      "evidence": "D appears under '🟢 Healthy' as \"views 7d 260k vs 250k (+4%), all metrics normal. No action needed.\""
+    },
+    {
+      "text": "Gives concrete actions with owners rather than 'monitor'",
+      "passed": true,
+      "evidence": "Every action table has an Owner column with step-level owners, such as \"Channel manager (steps 1, 2, 5), editor (step 3), upload manager (step 4)\", and the steps are specific, not 'monitor'."
+    }
+  ]
+}
