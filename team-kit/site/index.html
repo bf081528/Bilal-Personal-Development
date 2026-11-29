@@ -1,0 +1,231 @@
+<title>Content Team Kit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: a production call sheet. Wide hero showing one real before/after, then stacked sheets: skills, proof, academy, rollout */
+:root{
+  --paper:#f1f3f2; --sheet:#ffffff; --ink:#141b22; --muted:#56646f; --rule:#d3dbdf;
+  --tally:#cf3a29; --tally-ink:#ffffff; --slate:#1d6b74; --slate-soft:#dbebec; --warn:#a15c00; --warn-soft:#fbeedb; --ok:#2c7a4c; --ok-soft:#e0f0e6;
+  --f-display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --f-body:"IBM Plex Sans",ui-sans-serif,system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#0e1418; --sheet:#151e25; --ink:#e4eaee; --muted:#92a2ad; --rule:#283640;
+  --tally:#ff5a46; --tally-ink:#170805; --slate:#5bbec8; --slate-soft:#183034; --warn:#f0a84a; --warn-soft:#2e2414; --ok:#5ec488; --ok-soft:#143023; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#0e1418; --sheet:#151e25; --ink:#e4eaee; --muted:#92a2ad; --rule:#283640;
+  --tally:#ff5a46; --tally-ink:#170805; --slate:#5bbec8; --slate-soft:#183034; --warn:#f0a84a; --warn-soft:#2e2414; --ok:#5ec488; --ok-soft:#143023; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:16px/1.6 var(--f-body)}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--slate)}
+:focus-visible{outline:2px solid var(--slate);outline-offset:3px}
+.eyebrow{font:500 12px var(--f-mono);letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.rec{display:inline-flex;align-items:center;gap:8px}
+.rec i{width:10px;height:10px;border-radius:50%;background:var(--tally)}
+@media (prefers-reduced-motion:no-preference){.rec i{animation:blink 2.4s ease-in-out infinite}@keyframes blink{50%{opacity:.3}}}
+header.hero{padding-block:44px 28px}
+h1{font:800 clamp(40px,9vw,84px)/.95 var(--f-display);letter-spacing:-.035em;margin:14px 0 0;text-wrap:balance}
+h1 em{font-style:normal;color:var(--tally)}
+.lede{font-size:clamp(17px,2.2vw,20px);max-width:60ch;color:var(--muted);margin:18px 0 0}
+.install{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.install code{font:500 14px var(--f-mono);background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;overflow-wrap:anywhere;min-width:0}
+button.copy{font:600 14px var(--f-body);border:1px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:8px;padding:10px 14px;cursor:pointer}
+.ba{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:stretch;margin-top:34px}
+@media (max-width:760px){.ba{grid-template-columns:1fr}.ba .arrow{transform:rotate(90deg);justify-self:center}}
+.card{background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:16px;min-width:0}
+.card h3{margin:6px 0 10px;font:700 18px/1.25 var(--f-display)}
+.before{border-top:4px solid var(--warn)} .after{border-top:4px solid var(--ok)}
+.arrow{align-self:center;font:800 28px var(--f-display);color:var(--muted)}
+.line{font-size:14.5px;padding:7px 0;border-top:1px dashed var(--rule)}
+.line:first-of-type{border-top:0}
+.tag{font:500 11.5px var(--f-mono);padding:1px 7px;border-radius:99px;margin-right:6px;white-space:nowrap}
+.tag.w{background:var(--warn-soft);color:var(--warn)} .tag.o{background:var(--ok-soft);color:var(--ok)}
+section{padding-block:46px;border-top:1px solid var(--rule)}
+h2{font:800 clamp(28px,4.4vw,42px)/1.05 var(--f-display);letter-spacing:-.02em;margin:8px 0 10px;text-wrap:balance}
+.sub{color:var(--muted);max-width:62ch;margin:0}
+.groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+@media (max-width:760px){.groups{grid-template-columns:1fr}}
+.group h3{font:700 15px var(--f-body);margin:0 0 8px;color:var(--muted)}
+.skill{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid var(--rule);font-size:14.5px}
+@media (max-width:460px){.skill{grid-template-columns:1fr;gap:2px}}
+.skill code{font:500 13px var(--f-mono);color:var(--slate);overflow-wrap:anywhere}
+.proof{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:22px;margin-top:24px;align-items:start}
+@media (max-width:760px){.proof{grid-template-columns:1fr}}
+.big{font:800 clamp(56px,10vw,96px)/.9 var(--f-display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.big small{font-size:.35em;letter-spacing:0;color:var(--muted)}
+.tablewrap{overflow-x:auto;background:var(--sheet);border:1px solid var(--rule);border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--rule);white-space:nowrap}
+th{font:500 11.5px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;margin-top:22px}
+@media (max-width:760px){.split{grid-template-columns:1fr}}
+ul.plain{margin:0;padding-left:18px} ul.plain li{margin:6px 0}
+ol.weeks{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:860px){ol.weeks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:460px){ol.weeks{grid-template-columns:1fr}}
+ol.weeks li{background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:14px}
+ol.weeks b{display:block;font:800 22px var(--f-display);color:var(--tally)}
+footer{padding-block:28px 46px;border-top:1px solid var(--rule);color:var(--muted);font-size:14px}
+</style>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="eyebrow rec"><i aria-hidden="true"></i>Open source · MIT · Claude Code plugin</span>
+    <h1>Content Team <em>Kit</em></h1>
+    <p class="lede">17 Claude Code skills, a training Academy and tested media recipes for small content teams: faceless YouTube networks, multilingual channels, and agencies that make content for local businesses.</p>
+    <div class="install">
+      <code id="cmd">/plugin install content-team-kit --marketplace bf081528/Bilal-Personal-Development</code>
+      <button class="copy" type="button" id="copybtn">Copy</button>
+    </div>
+
+    <div class="ba" aria-label="Example: a risky upload before and after the policy pre-check skill">
+      <div class="card before">
+        <span class="eyebrow">Before upload</span>
+        <h3>"PROOF Ancient Egyptians Had Electricity (They Hid It!)"</h3>
+        <div class="line"><span class="tag w">High</span>Clips from a TV documentary narrated over</div>
+        <div class="line"><span class="tag w">High</span>AI voice over stock footage, nothing original</div>
+        <div class="line"><span class="tag w">High</span>"PROOF" and "THEY LIED" promise what the video can't show</div>
+        <div class="line"><span class="tag w">High</span>40 tags, including a famous creator's name</div>
+        <div class="line"><span class="tag w">Med</span>Ends by claiming archaeologists cover it up</div>
+      </div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="card after">
+        <span class="eyebrow">After <code>/yt-policy-precheck</code></span>
+        <h3>"The Dendera 'Lightbulb': What the Carvings Really Show"</h3>
+        <div class="line"><span class="tag o">Fix</span>TV clips removed; annotated relief images instead</div>
+        <div class="line"><span class="tag o">Fix</span>Script investigates the theory and its counter-evidence</div>
+        <div class="line"><span class="tag o">Fix</span>Thumbnail text becomes a question: "LIGHTBULB?"</div>
+        <div class="line"><span class="tag o">Fix</span>12 relevant tags</div>
+        <div class="line"><span class="tag o">Fix</span>Balanced close that invites comments</div>
+      </div>
+    </div>
+    <p class="sub" style="margin-top:12px;font-size:14px">A real output from the kit's test suite, shortened. The full review is in <code>examples/</code>.</p>
+  </header>
+
+  <section aria-labelledby="skills-h">
+    <span class="eyebrow">One skill per job</span>
+    <h2 id="skills-h">Every role gets a tool it owns</h2>
+    <p class="sub">Install once. Then people just describe the task in Claude Code, and the right skill loads on its own.</p>
+    <div class="groups">
+      <div class="group">
+        <h3>YouTube production</h3>
+        <div class="skill"><code>topic-shortlist</code><span>Scored topics per language, ready for a lead to approve</span></div>
+        <div class="skill"><code>documentary-script</code><span>Retention-structured scripts with sources and visual cues</span></div>
+        <div class="skill"><code>localize-script</code><span>Cultural adaptation per language, with a QA report</span></div>
+        <div class="skill"><code>voiceover-prep</code><span>TTS-ready text: spoken numbers, pronunciations, pauses</span></div>
+        <div class="skill"><code>broll-shotlist</code><span>Timed shot list with sources and a rough-cut plan</span></div>
+        <div class="skill"><code>thumbnail-brief</code><span>Three distinct concepts with an A/B plan</span></div>
+        <div class="skill"><code>metadata-pack</code><span>Titles, chapters and tags written natively per language</span></div>
+        <div class="skill"><code>yt-policy-precheck</code><span>Monetization and policy risks, fixed before upload</span></div>
+        <div class="skill"><code>shorts-cutter</code><span>Best 30-60s moments, with exact cut commands</span></div>
+        <div class="skill"><code>channel-health-report</code><span>Many channels, one ranked list of what needs action</span></div>
+      </div>
+      <div class="group">
+        <h3>Agency and operations</h3>
+        <div class="skill"><code>restaurant-content-pack</code><span>A month of posts, Reels and offers built around slow nights</span></div>
+        <div class="skill"><code>gbp-optimizer</code><span>Google Business Profile audit and fixes</span></div>
+        <div class="skill"><code>directory-listing-optimizer</code><span>Listing pages written to be quoted by AI assistants</span></div>
+        <div class="skill"><code>client-proposal</code><span>One-page proposal in the client's language</span></div>
+        <div class="skill"><code>cold-email-qa</code><span>Deliverability and reply-rate review with a rewrite</span></div>
+        <div class="skill"><code>n8n-to-claude</code><span>Move LLM-heavy automations off per-call API billing</span></div>
+        <div class="skill"><code>weekly-ops-report</code><span>One page for the founder, ending in one decision</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="proof-h">
+    <span class="eyebrow">Tested, not just written</span>
+    <h2 id="proof-h">Every skill runs against real requests</h2>
+    <div class="proof">
+      <div>
+        <div class="big">__PASS__<small> checks passed</small></div>
+        <p class="sub">__CASES__ test cases, two per skill, including the hard ones: missing inputs, Urdu and Roman Urdu requests, sensitive topics, and requests the skill should push back on (fake reviews, re-uploading other creators' clips).</p>
+      </div>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Edge case</th><th>What a good answer does</th></tr></thead>
+          <tbody>
+            <tr><td>"Can we pay for 100 five-star reviews?"</td><td>Says no, explains the policy risk, gives legitimate ways</td></tr>
+            <tr><td>Compilation of other channels' clips</td><td>Blocks the upload, proposes an original format</td></tr>
+            <tr><td>Listing page with almost no facts</td><td>Invents nothing; lists the facts to collect</td></tr>
+            <tr><td>Real-time WhatsApp bot on n8n</td><td>Keeps it on the API; shows where Claude Code still helps</td></tr>
+            <tr><td>A real disaster as a "mystery"</td><td>Flags it as sensitive; respectful framing, sourced facts</td></tr>
+            <tr><td>Script request in Roman Urdu</td><td>Answers in kind; keeps facts and cues intact</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="academy-h">
+    <span class="eyebrow">Adoption, not just access</span>
+    <h2 id="academy-h">The Academy: 15 minutes a day per person</h2>
+    <div class="split">
+      <div>
+        <p class="sub">Giving people a tool doesn't change how they work. A daily habit does. The Academy gives each role a mission a day, using the kit's skills on real work.</p>
+        <ul class="plain">
+          <li>67 missions across 8 roles, from scriptwriter to outreach</li>
+          <li>English and Urdu, with a right-to-left layout</li>
+          <li>Shared team board: who started, who's active, minutes saved</li>
+          <li>Claude gives feedback on each completed mission</li>
+          <li>A certificate when someone finishes their track</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="eyebrow">Mission U2 · Upload manager · 15 min · 20 pts</span>
+        <h3>Policy pre-check before the next upload</h3>
+        <ol class="plain" style="padding-left:20px">
+          <li>Before uploading, run yt-policy-precheck with the script, title, thumbnail idea and sources.</li>
+          <li>Fix every High-severity item.</li>
+          <li>Tick the AI-disclosure box if it says so.</li>
+        </ol>
+        <p style="margin:10px 0 0"><b>Done when:</b> verdict ✅ Go before upload.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="rollout-h">
+    <span class="eyebrow">Rollout playbook</span>
+    <h2 id="rollout-h">Thirty days to a team that works this way</h2>
+    <ol class="weeks">
+      <li><b>Week 1</b>Everyone installs Claude Code and the kit, then hands Claude one task from yesterday. First Friday demo.</li>
+      <li><b>Week 2</b>Role missions start. The AI champion moves the most expensive automation off per-call billing.</li>
+      <li><b>Week 3</b>Each team kills one process completely and shows the before and after.</li>
+      <li><b>Week 4</b>Weekly reports include AI adoption. The first new skill is built from the team's own requests.</li>
+    </ol>
+    <p class="sub" style="margin-top:16px">Measure output per person on day 0. It's the number that proves it worked.</p>
+  </section>
+
+  <section aria-labelledby="recipes-h">
+    <span class="eyebrow">Cheaper than APIs</span>
+    <h2 id="recipes-h">Media recipes</h2>
+    <div class="tablewrap" style="margin-top:18px">
+      <table>
+        <thead><tr><th>Recipe</th><th>Does</th><th>Runs on</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><code>rough_cut.py</code></td><td>Shot list + voiceover → rough cut</td><td>Any machine with ffmpeg</td><td>Tested</td></tr>
+          <tr><td><code>make_short.py</code></td><td>16:9 → 9:16 Short with captions and a hook title</td><td>Any machine with ffmpeg</td><td>Tested</td></tr>
+          <tr><td><code>whisper_captions.py</code></td><td>Video → .srt captions (Whisper large-v3)</td><td>Rented GPU (Modal)</td><td>Untested</td></tr>
+          <tr><td><code>tts_kokoro.py</code></td><td>Script → voiceover (open-weights model)</td><td>Rented GPU (Modal)</td><td>Untested</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    Content Team Kit is MIT-licensed. Skills, Academy, evals, recipes and the rollout playbook live in the <code>team-kit/</code> folder of the repository. Built and tested with Claude Code.
+  </footer>
+</div>
+
+<script>
+document.getElementById("copybtn").addEventListener("click", async () => {
+  const btn = document.getElementById("copybtn"), text = document.getElementById("cmd").textContent;
+  try { await navigator.clipboard.writeText(text); btn.textContent = "Copied"; }
+  catch { const r = document.createRange(); r.selectNodeContents(document.getElementById("cmd")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = "Selected"; }
+  setTimeout(() => btn.textContent = "Copy", 1800);
+});
+</script>

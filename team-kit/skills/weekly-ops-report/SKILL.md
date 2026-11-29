@@ -31,10 +31,21 @@ report if available (for comparisons). Don't invent numbers. If a metric is miss
 ## AI adoption
 - which automations/skills the team used, hours saved (estimate), and one thing to automate next
 
+## Missing data
+
 ## Decision needed from you
 One clear question with options and a recommendation, e.g. "Approve moving 2 editors to the
 restaurant content team? Recommend yes, because ..."
-
-## Missing data
 ```
+The decision is always the **last** section, so it's the last thing the founder reads.
+If the notes already frame a choice ("hire a 2nd translator or drop Spanish?"), recommend one of
+those options. You may note a better alternative, but still say which of the named options you'd pick
+and why. A founder who asked an either-or question needs an answer.
+
+## When a channel is terminated or struck
+Lead with it. Recommend the appeal (with what to include), fixing the cause (run a policy pre-check
+on recent uploads, find the pattern), and diversifying revenue (other channels already in good
+standing, other platforms, owned audiences, client work). Never suggest creating a new or "backup"
+channel to replace a terminated one: YouTube treats that as circumventing the termination, and it
+puts the remaining channels at risk.
 Write plainly. Flag bad news early and clearly, because it's cheaper this week than next.
