@@ -9,3 +9,5 @@ Format: `- [ ] YYYY-MM-DD: <action> · owner: <role>`. Mark done as `- [x]` + do
 - [ ] 2026-11-29: Localized vs YouTube auto-dub comparison on 1 video · owner: best translator
 - [ ] 2026-11-29: yt-policy-precheck on last 5 uploads of last-terminated channel → 1 team rule · owner: upload manager
 - [ ] 2026-11-29: Install content-team-kit plugin on 2 machines + run documentary-script once · owner: AI champion
+- [ ] 2026-11-29: Name the AI champion (reply to any brief) · owner: Bilal
+- [ ] 2026-11-29: Topic shortlist on a daily schedule on an office PC; 3 mornings approved without Bilal · owner: AI champion + content lead

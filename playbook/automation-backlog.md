@@ -6,7 +6,7 @@ top, refine items, and add new ones. Status: 🔲 not started · 🟡 in progres
 1. 🔲 **Audit n8n + API spend → move to Claude Code.** List every n8n workflow and its monthly API
    cost. Rebuild the top 3 most expensive as Claude Code scripts/skills run headless (`claude -p`)
    or as scheduled tasks. *Owner: AI champion + 1 dev.*
-2. 🔲 **Daily topic finalization → automated topic shortlist.** Bilal said he was "finalizing topics
+2. 🟡 **Daily topic finalization → automated topic shortlist.** Bilal said he was "finalizing topics
    every single day." A scheduled Claude job produces a scored shortlist per language each morning
    (search trends, competitor outliers, past performance). A team lead approves; Bilal never touches it.
    *Owner: content lead.*
