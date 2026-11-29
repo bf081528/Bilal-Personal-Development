@@ -1,12 +1,9 @@
 # Bilal's AI Briefing System: Operating Rules
 
-This repo is the memory for a set of scheduled Claude sessions that brief Bilal, the founder/CEO
-of a 26-30 person company in Pakistan, on AI and automation. Every scheduled session runs
-from scratch, so **this file and `context/` are how you know who you're writing for.**
+This repo is the memory for scheduled briefings (they fire into Bilal's main Claude session) that brief Bilal, the founder/CEO
+of a 26-30 person company in Pakistan, on AI and automation. Re-read these files at every slot, because the conversation may have been compacted, so **this file and `context/` are how you know who you're writing for.**
 
 ## Before you write anything
-0. **Get push access first.** Call the `add_repo` tool (owner `bf081528`, repo `Bilal-Personal-Development`,
-   access `push`) *before* cloning, even if a plain `git clone` works. Without it every push gets a 403.
 1. Read `context/bilal.md` (who he is, his businesses, his team, his goals).
 2. Read `memory/sent-log.md` so you don't repeat a tip or story he already got.
 3. Read `memory/commitments.md` (what he said he would do).
@@ -42,16 +39,31 @@ employees works within 30 days?"* If not, leave it out, however big the headline
   diversifying revenue (Social Loom, owned audiences, other platforms), and faster/cheaper production.
 - Don't recommend paid tools when a Claude Code or local workflow does the job, unless the ROI is obvious.
 
-## After you write the brief (required)
-1. Save the full brief to `briefs/YYYY-MM-DD-<slot>.md` (Asia/Karachi date).
-2. Append one line per item to `memory/sent-log.md`: `YYYY-MM-DD | <slot> | <topic in 8 words> | <url>`.
-3. If you proposed a new automation idea, add it to `playbook/automation-backlog.md` (no duplicates).
-4. If the action you assigned is a commitment, append it to `memory/commitments.md` as `- [ ] YYYY-MM-DD: ...`.
-5. Commit with message `brief: <date> <slot>` and push to branch `claude/ai-updates-automation-p5g225`
-   of `bf081528/Bilal-Personal-Development`. **Bilal has explicitly authorized scheduled sessions to
-   push to this branch.** If the push is rejected, `git pull --rebase` and push again (these are
-   append-only files, so conflicts are trivial).
-6. Your final message = the brief itself (hook line first). That is what reaches his phone.
+## Always-on platform watch (every slot)
+Every run does a quick WebSearch for changes in the last 7 days to: **Anthropic/Claude plans, usage
+limits, rate limits, pricing, model launches/deprecations, Claude Code releases**
+(code.claude.com/docs/en/changelog); OpenAI/Google/open-model price or capability changes; YouTube
+monetization and AI-content policy. If Anthropic changed limits, pricing or plans, **lead the brief
+with it** (⚠️ Platform alert) and explain what it means for his team's Claude Code usage and cost.
+Check `memory/sent-log.md` first so an alert is reported once, not every run.
+
+## Delivery (required, in this order)
+Briefs run inside Bilal's main Claude session, which has Gmail and push access to this repo.
+0. **One brief per slot per day.** If `briefs/<today>-<slot>.md` already exists, send nothing and
+   reply with one line saying it was already sent.
+1. **Email it.** Gmail `send_message` to Bilal's own Gmail address (the account owner), subject
+   `[AI Brief] <Slot> · <YYYY-MM-DD> · <hook>`, `htmlBody` with simple phone-friendly HTML. Add a
+   footer: "Reply 'done', 'skip', or tell me anything new; the next brief reads your reply."
+   Before writing, search Gmail for `subject:"[AI Brief]" newer_than:3d` and read any replies from Bilal
+   (treat them as in "If Bilal replies" below).
+2. **Archive + memory.** Save to `briefs/YYYY-MM-DD-<slot>.md` (Asia/Karachi date). Append one line per item to
+   `memory/sent-log.md` (`YYYY-MM-DD | <slot> | <topic in 8 words> | <url>`). Add new automation ideas to
+   `playbook/automation-backlog.md` and new commitments to `memory/commitments.md`
+   (`- [ ] YYYY-MM-DD: ... · owner: <role>`). Commit `brief: <date> <slot>` and push to
+   `claude/ai-updates-automation-p5g225` (authorized by Bilal).
+3. **Push notification.** Call `PushNotification` with the hook line.
+4. Your final message: the hook line, then the brief.
+If Gmail is unavailable, still do steps 2-4 and say "email failed" on the last line.
 
 ## If Bilal replies in the session
 - "done" / "did it" → tick the commitment in `memory/commitments.md`, commit and push.

@@ -4,7 +4,9 @@
 ~24h that matter **to his businesses**, and one thing to do today.
 
 ## Research (use WebSearch; check at least 6 queries in parallel)
-- Anthropic / Claude: new models, Claude Code releases (code.claude.com changelog), Agent SDK, pricing.
+- **Anthropic / Claude, thoroughly**: usage-limit or rate-limit changes on Pro/Max/Team plans, pricing,
+  new models and deprecations, Claude Code releases (code.claude.com changelog), Agent SDK, outages
+  or policy changes. These lead the brief as a ⚠️ Platform alert when they happen.
 - OpenAI, Google (Gemini, Veo), Meta, xAI, DeepSeek/Qwen/Mistral: launches that change cost or capability.
 - **Open-source / local**: TTS & voice cloning, video generation, translation/dubbing, image models
   (anything runnable on Modal or a local GPU that replaces a paid API).
