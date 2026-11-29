@@ -25,3 +25,7 @@ Run it after changing a skill, and monthly as models change. A full run of 34 ca
 `python3 evals/run_triggers.py [skill ...]` checks whether each skill actually *loads* for realistic requests
 (all skills installed together, as with the plugin). Prompts live in `evals/triggers/<skill>.json`.
 Latest: 74/80 should-trigger hits, 41/42 near-misses correctly skipped (see `evals/triggers/results.md`).
+
+| Date | Result | Notes |
+|---|---|---|
+| 2026-11-29 (v0.2.0) | Full single run: 155/157 (99%) on 34 cases | Fixed thumbnail word-count and GBP primary-category guidance; both re-run 5/5 |

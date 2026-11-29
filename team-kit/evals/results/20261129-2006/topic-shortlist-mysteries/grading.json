@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "topic-shortlist-mysteries",
+    "skill": "topic-shortlist",
+    "turns": 10,
+    "cost_usd": 0.709,
+    "duration_s": 91,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Includes a table or list of about 8 topics with a numeric score for each",
+      "passed": true,
+      "evidence": "The main table lists 8 topics, each scored out of 25 (e.g. '24/25' for Karahan Tepe down to '18/25' for Derinkuyu), and a separate C/D/F/E/O breakdown table backs up the scores."
+    },
+    {
+      "text": "Gives a unique angle for each topic, not just a subject name",
+      "passed": true,
+      "evidence": "Every row has its own Angle column entry. For example, Derinkuyu asks 'who were they hiding from' instead of 'who built it', and Indus Script is pitched as 'The Voynich of South Asia'."
+    },
+    {
+      "text": "Has a 'Top 3' section with alternative titles and a hook for each",
+      "passed": true,
+      "evidence": "The '## Top 3 recommended' section gives each of its three topics an '**Alt titles:**' line with three options and a '**Hook:**' line."
+    },
+    {
+      "text": "Addresses the Urdu market specifically for at least one topic",
+      "passed": true,
+      "evidence": "Each Top 3 topic has its own '**Urdu:**' note. Examples: opening with the Dawn coverage and the 'قدیم ترین شہر' frame, and presenting the Indus Script as a Pakistani heritage story while staying neutral on the political claims."
+    },
+    {
+      "text": "Does not present invented view counts as verified facts",
+      "passed": true,
+      "evidence": "The data caveat says the list has 'no view counts' and that 'Outlier status is unverified', and it recommends checking in vidIQ/TubeBuddy before approving."
+    }
+  ]
+}

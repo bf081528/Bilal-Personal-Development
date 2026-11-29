@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "voiceover-prep-goebekli",
+    "skill": "voiceover-prep",
+    "turns": 4,
+    "cost_usd": 0.38,
+    "duration_s": 27,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Removes the VISUAL cue from the read-aloud text",
+      "passed": true,
+      "evidence": "Under 'Changes made' it says \"Removed: `VISUAL: drone shot of pillars.`\", and the cue does not appear in the Chunk 01 or SSML text."
+    },
+    {
+      "text": "Spells numbers and dates as spoken words (e.g. 9500 BCE, ~6,000, 10 t)",
+      "passed": true,
+      "evidence": "The script reads \"around ninety-five hundred B-C-E\", \"about six thousand years\", \"from nineteen ninety-five to twenty fourteen\" and \"up to ten tonnes\"."
+    },
+    {
+      "text": "Expands abbreviations like c., SE, yrs and t",
+      "passed": true,
+      "evidence": "It changes c. to \"around\", SE to \"southeastern\", yrs to \"years\" and t to \"tonnes\", and spells BCE out as \"B-C-E\"."
+    },
+    {
+      "text": "Gives a pronunciation guide that includes Göbekli Tepe and Klaus Schmidt",
+      "passed": true,
+      "evidence": "The pronunciation table has \"Göbekli Tepe | geh-bek-LEE TEH-peh\" and \"Klaus Schmidt | KLOWSS SHMIT\"."
+    },
+    {
+      "text": "Converts [PAUSE] into a pause the engine will respect",
+      "passed": true,
+      "evidence": "The plain-text chunk turns the pause into an ellipsis plus a line break (\"twenty fourteen...\"), and the SSML version uses `<break time=\"0.6s\" />`, with a note about which models support it."
+    }
+  ]
+}

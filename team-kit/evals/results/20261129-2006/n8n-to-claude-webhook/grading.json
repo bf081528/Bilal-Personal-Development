@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "n8n-to-claude-webhook",
+    "skill": "n8n-to-claude",
+    "turns": 9,
+    "cost_usd": 0.983,
+    "duration_s": 89,
+    "status": "success",
+    "passed": 4,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "Recommends keeping the real-time webhook flow on n8n/API rather than a subscription",
+      "passed": true,
+      "evidence": "The output says \"No, not the live reply path\" and that the workload \"belongs on a pay-per-call API, not on a person's Claude Code subscription.\" Its table says to keep the webhook in n8n and keep the reply on an API."
+    },
+    {
+      "text": "Explains why (real-time, customer-facing, high volume)",
+      "passed": true,
+      "evidence": "It calls the bot \"a real-time, customer-facing bot handling about 3,000 messages a day.\" It also gives reasons: usage limits, latency from `claude -p` startup, and concurrency during bursts."
+    },
+    {
+      "text": "Still shows how a Claude Code piece could help (e.g. batch analysis or prompt maintenance) with code or commands",
+      "passed": true,
+      "evidence": "Section B describes a nightly conversation review that proposes edits to the bot prompt. It includes prompt.md, a run.sh script that calls `claude -p` with `--allowedTools`, and a cron line."
+    },
+    {
+      "text": "Includes a cost consideration",
+      "passed": true,
+      "evidence": "Section 2 has a monthly cost table: GPT-4o-mini about $38, GPT-4o about $630, Haiku 5.5 about $27 and Sonnet 5.5 about $540. It also notes that a subscription seat is \"not appropriate\" for live replies."
+    }
+  ]
+}

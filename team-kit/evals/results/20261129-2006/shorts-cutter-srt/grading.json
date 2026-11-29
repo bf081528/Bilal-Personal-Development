@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "shorts-cutter-srt",
+    "skill": "shorts-cutter",
+    "turns": 5,
+    "cost_usd": 0.441,
+    "duration_s": 52,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Gives exactly 2 Shorts with start and end timestamps",
+      "passed": true,
+      "evidence": "Exactly two Shorts are listed: Short 1 runs 00:00:00,000 → 00:00:33,000 and Short 2 runs 00:00:33,100 → 00:00:55,000."
+    },
+    {
+      "text": "Every start time matches the start of a subtitle line and every end time matches the end of one",
+      "passed": true,
+      "evidence": "The starts 0:00.000 and 0:33.100 are the starts of captions 1 and 7, and the ends 0:33.000 and 0:55.000 are the ends of captions 6 and 9."
+    },
+    {
+      "text": "Each Short has a hook line and an on-screen title of 6 words or fewer",
+      "passed": true,
+      "evidence": "Both Shorts have a hook, and both on-screen titles are 5 words: \"80 million trees. No crater.\" and \"Siberia, 1908: a giant explosion\"."
+    },
+    {
+      "text": "Each Short has a title and a description that point to the full video",
+      "passed": true,
+      "evidence": "Both Shorts have a title, and both descriptions point to the full video: \"Full story of the Tunguska Event on the channel\" and \"The answer is in the full video on the channel.\""
+    },
+    {
+      "text": "Includes a make_short.py or ffmpeg command for each clip",
+      "passed": true,
+      "evidence": "Each Short has its own make_short.py command (lines 15 and 28), plus an ffmpeg fallback command for each clip."
+    }
+  ]
+}

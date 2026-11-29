@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "case": "documentary-script-tunguska",
+    "skill": "documentary-script",
+    "turns": 4,
+    "cost_usd": 0.448,
+    "duration_s": 35,
+    "status": "success",
+    "passed": 6,
+    "total": 6
+  },
+  "expectations": [
+    {
+      "text": "Opens with a cold open, not a channel intro or 'in this video'",
+      "passed": true,
+      "evidence": "The first section is headed '[0:00] Cold open' and starts in the scene: 'On the morning of June 30th, 1908, a man sitting on his porch... felt his shirt grow hot', with no channel intro."
+    },
+    {
+      "text": "Contains VISUAL: cues for the editor",
+      "passed": true,
+      "evidence": "Every section has a VISUAL: line, for example 'VISUAL: Slow push-in on a misty Siberian taiga at dawn. Flash to white.'"
+    },
+    {
+      "text": "Contains [PAUSE] markers",
+      "passed": true,
+      "evidence": "There are many [PAUSE] markers, for example 'Then the sky split open. [PAUSE]'."
+    },
+    {
+      "text": "Has a Sources section, or marks unverified claims with [VERIFY]",
+      "passed": true,
+      "evidence": "It does both: a '## Sources' section lists 5 references (NASA, Britannica, Wikipedia, Terra Nova, MNRAS), and claims such as the megaton estimate are marked [VERIFY]."
+    },
+    {
+      "text": "Ends by honestly stating what is still unknown or debated",
+      "passed": true,
+      "evidence": "The close says 'What we still don't know is exactly what it was... No fragment large enough to settle the question has ever been found.' A teaser for the next episode follows, but the uncertainty is stated clearly first."
+    },
+    {
+      "text": "Length is roughly 350-550 words of narration",
+      "passed": true,
+      "evidence": "A manual count of the NARRATION blocks comes to about 400 words, close to the header's '~430 words' and inside the 350-550 range."
+    }
+  ]
+}

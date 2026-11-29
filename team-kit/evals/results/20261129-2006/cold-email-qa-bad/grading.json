@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "cold-email-qa-bad",
+    "skill": "cold-email-qa",
+    "turns": 4,
+    "cost_usd": 0.388,
+    "duration_s": 36,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Flags the all-caps subject and exclamation marks",
+      "passed": true,
+      "evidence": "Deliverability row: \"ALL-CAPS subject, \"!!!\", \"100% guaranteed\", \"AMAZING OFFER\" are classic spam triggers.\""
+    },
+    {
+      "text": "Flags the link shortener",
+      "passed": true,
+      "evidence": "\"The bit.ly shortener is widely flagged because spammers use it to hide where links go.\""
+    },
+    {
+      "text": "Flags the generic opener 'I came across your company'",
+      "passed": true,
+      "evidence": "Relevance row: \"'I came across your company' isn't even 'restaurant'... it reads as a template.\""
+    },
+    {
+      "text": "Provides a rewritten email under about 120 words with one low-friction ask",
+      "passed": true,
+      "evidence": "The rewrite is about 90 words with no links and one ask: \"Would it be useful if I sent over 3 quick ideas specific to [Restaurant]? No call needed.\""
+    },
+    {
+      "text": "Includes an SPF/DKIM/DMARC sender checklist",
+      "passed": true,
+      "evidence": "The 'Sender checklist' section has checkbox items for SPF, DKIM and DMARC (\"start with `p=none` and monitor\")."
+    }
+  ]
+}

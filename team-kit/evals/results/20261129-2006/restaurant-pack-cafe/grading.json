@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "restaurant-pack-cafe",
+    "skill": "restaurant-content-pack",
+    "turns": 4,
+    "cost_usd": 0.763,
+    "duration_s": 150,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Includes a dated calendar for January",
+      "passed": true,
+      "evidence": "The 'Calendar' table lists 19 dated entries from 'Fri 1 Jan' to 'Sun 31 Jan' (January 2027), each with a platform and format."
+    },
+    {
+      "text": "Targets the slow 9-12 morning slot with specific offers or posts",
+      "passed": true,
+      "evidence": "It sets up a 'Subah Wali Chai deal 9–12' (doodh patti + item = Rs ___), plus morning posts on 4, 11, 18 and 26 Jan, 8:30am Stories and three named offers under 'Offer ideas for slow slots (9am–12pm)'."
+    },
+    {
+      "text": "CTAs name walk-in or Instagram DMs",
+      "passed": true,
+      "evidence": "CTAs include 'DM karo, tayyar milega', 'Counter pe ye Reel dikhao' and 'Order ahead on Instagram DM (@[handle])', and the output says 'Every CTA points to one of these'."
+    },
+    {
+      "text": "Includes Reels/TikTok scripts with a 2-second hook",
+      "passed": true,
+      "evidence": "Scripts A–D each start with a 'Hook (0–2s)' line, e.g. 'wide shot of the empty cafe at 10am, with the text \"Subah 10 baje ka scene 👀\"'."
+    },
+    {
+      "text": "Includes Google Business Profile posts",
+      "passed": true,
+      "evidence": "The section 'Google Business Profile posts (4)' has dated posts for 4, 11, 18 and 28 Jan, each with a button such as 'Get directions'."
+    }
+  ]
+}

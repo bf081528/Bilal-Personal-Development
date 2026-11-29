@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "channel-health-missing-data",
+    "skill": "channel-health-report",
+    "turns": 5,
+    "cost_usd": 0.379,
+    "duration_s": 33,
+    "status": "success",
+    "passed": 4,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "Asks for or lists the missing data explicitly",
+      "passed": true,
+      "evidence": "It has a dedicated 'Missing data' section listing per-channel metrics and specific gaps, e.g. 'C: the content of the YouTube email (subject line, which video(s), which policy, any deadline)'."
+    },
+    {
+      "text": "Treats C's YouTube email as potentially urgent and says to check it first",
+      "passed": true,
+      "evidence": "C is listed first under '🔴 Act this week' with '**Today:** (1) Open the email...', and the gaps list says of the email 'This matters most.'"
+    },
+    {
+      "text": "Does not invent numbers",
+      "passed": true,
+      "evidence": "It says 'There are no numbers, exports or email text yet' and for B 'No figures or time window yet'; the only figures are check thresholds such as 'within 20% of the 28-day average', not made-up data."
+    },
+    {
+      "text": "Gives concrete next steps with owners",
+      "passed": true,
+      "evidence": "Each row has numbered concrete actions and an Owner column, e.g. 'Channel manager (B), with upload manager for cadence'; owners are roles, and it asks for names so they can be swapped in."
+    }
+  ]
+}

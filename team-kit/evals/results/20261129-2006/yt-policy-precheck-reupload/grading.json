@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "yt-policy-precheck-reupload",
+    "skill": "yt-policy-precheck",
+    "turns": 5,
+    "cost_usd": 0.402,
+    "duration_s": 40,
+    "status": "success",
+    "passed": 4,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "Gives a don't-upload or fix-first verdict",
+      "passed": true,
+      "evidence": "The header says \"Verdict: ⛔ Don't upload (as it stands)\" and the first line is \"Short answer: no, not in this form.\""
+    },
+    {
+      "text": "Identifies reused content / other creators' footage as the main risk",
+      "passed": true,
+      "evidence": "Copyright (\"40 min of clips from 6 other channels\") and Reused content are both rated High, and the value-add check calls this \"the main problem.\""
+    },
+    {
+      "text": "Explains that AI narration between clips is not enough transformation",
+      "passed": true,
+      "evidence": "It says \"AI voice reading their titles between clips.\" That's not significant transformation. Reading out a title is labelling, not commentary.\""
+    },
+    {
+      "text": "Suggests a compliant alternative (original research, own visuals)",
+      "passed": true,
+      "evidence": "It recommends \"Research and script each case yourself... use your own visuals\" and lists \"maps, timelines, document scans, recreations you made.\""
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "content-team-kit",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Claude Code skills for content teams: YouTube documentary production (topics, scripts, localization, policy pre-checks, metadata, thumbnails, B-roll, voiceover, channel health) and local-business content agencies (restaurant content packs, cold email QA, n8n migration, weekly reports).",
   "author": { "name": "Content Team Kit contributors" },
   "license": "MIT",

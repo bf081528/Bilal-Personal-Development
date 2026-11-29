@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "broll-shotlist-tunguska",
+    "skill": "broll-shotlist",
+    "turns": 4,
+    "cost_usd": 0.431,
+    "duration_s": 46,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Has a table with times, shots, search keywords and sources",
+      "passed": true,
+      "evidence": "The table has columns 'Time', 'Shot', 'Search keywords' and 'Source', and every one of the 9 rows fills them in (e.g. row 6: 'Leonid Kulik, Kulik expedition, Kulik 1927' / 'Wikimedia Commons')."
+    },
+    {
+      "text": "Changes the visual every few seconds (several shots for this ~25-second passage)",
+      "passed": true,
+      "evidence": "There are 9 shots, each between 2.6 s and 3.9 s long (e.g. shot 3 is 2.6 s, shot 5 is 3.9 s)."
+    },
+    {
+      "text": "Names public domain or licensed sources for archive material",
+      "passed": true,
+      "evidence": "It names Wikimedia Commons with PD tags, the Library of Congress Prokudin-Gorsky collection ('no known restrictions'), Natural Earth (PD), OSM (ODbL) and NASA/USGS (PD), and warns 'check each file's tag'."
+    },
+    {
+      "text": "Flags gaps and proposes substitutes such as maps or animation",
+      "passed": true,
+      "evidence": "A 'Gaps and substitutes' section notes 'there is no footage or photograph of it' and offers original animation, a radius map plus quote card, an animated butterfly pattern and a crater split-screen."
+    },
+    {
+      "text": "Durations roughly add up to the narration length",
+      "passed": true,
+      "evidence": "The shot durations add up to 29.0 s, which matches the stated '63 words ≈ 27 s plus a ~2 s hold' and is close to the ~25 s narration."
+    }
+  ]
+}

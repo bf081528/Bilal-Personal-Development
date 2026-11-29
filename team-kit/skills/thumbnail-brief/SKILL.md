@@ -21,7 +21,7 @@ assets available (archive photos, maps, generated art, presenter shots).
 ## For each concept, specify
 - **Focal subject** and where it sits (rule of thirds, large: 40%+ of the frame)
 - **Background**: simple, darkened or blurred so the subject pops
-- **Text**: 2-4 words, a different idea from the title, readable at 120 px wide
+- **Text**: 2-4 words (count them; "NO ONE CAN READ IT" is 5 and too long), a different idea from the title, readable at 120 px wide
 - **Colors**: one dominant contrast pair (e.g. warm subject on cool background)
 - **Emotion** the viewer should feel in 0.5 seconds
 - **Source** of each visual element and its license status (public domain, licensed stock, original, AI-generated)

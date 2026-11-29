@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "shorts-cutter-script-only",
+    "skill": "shorts-cutter",
+    "turns": 5,
+    "cost_usd": 0.448,
+    "duration_s": 52,
+    "status": "success",
+    "passed": 4,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "States that timestamps are estimates because no subtitles were given",
+      "passed": true,
+      "evidence": "Line 3 reads \"Timestamps are estimates. No script text or `.srt` was in the folder, so every window below comes from the chapter timings only.\""
+    },
+    {
+      "text": "Gives 2 Shorts with start and end times under 60 seconds",
+      "passed": true,
+      "evidence": "Short 1 runs \"4:00 → 4:42 (42s)\" and Short 2 runs \"7:00 → 7:45 (45s)\", so both are under 60 seconds."
+    },
+    {
+      "text": "Each has a hook line and an on-screen title",
+      "passed": true,
+      "evidence": "Short 1 has the hook \"This book is full of plants that no botanist has ever been able to identify\" and the title \"These plants don't exist\"; Short 2 has the Friedman hook and the title \"Even the best codebreakers failed\"."
+    },
+    {
+      "text": "Picks moments from different chapters",
+      "passed": true,
+      "evidence": "Line 5 says \"Picks are from two different chapters (4:00 drawings, 7:00 failed decodings).\""
+    }
+  ]
+}

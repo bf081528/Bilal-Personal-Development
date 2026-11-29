@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "restaurant-pack-ramadan",
+    "skill": "restaurant-content-pack",
+    "turns": 6,
+    "cost_usd": 0.917,
+    "duration_s": 186,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Checks or states the Ramadan dates for that year rather than guessing silently",
+      "passed": true,
+      "evidence": "It says \"Ramadan 1448 is expected to start in Pakistan on Tue 9 Feb 2027\" with Eid on \"Wed 10 or Thu 11 March\", flags these as projections pending Ruet-e-Hilal, and cites sources such as Daily Pakistan and ARY News."
+    },
+    {
+      "text": "Plans content around sehri and iftar timings",
+      "passed": true,
+      "evidence": "Its 'Timing rule' sets posts for 6:30–7:30 PM because \"Iftar in Rawalpindi is around 6:10 PM\", adds an 11:30 PM–12:30 AM reminder, and notes \"Sehri ends around 5:05 AM\"."
+    },
+    {
+      "text": "Includes respectful, culturally appropriate captions",
+      "passed": true,
+      "evidence": "The Shab-e-Qadr caption opens \"Aaj ki raat ibadat ki raat hai. Allah sab ki duaein qubool farmaye\", the note says \"no discounts in the caption and no music\", and the tone guide bans \"crazy deals\" language."
+    },
+    {
+      "text": "Includes posts for Eid at the end of Ramadan if it falls in March",
+      "passed": true,
+      "evidence": "Rows 9–11 cover the moon watch, Chand Raat, and an \"Eid Mubarak, Pindi!\" post for Eid day 1 (10 or 11 Mar), each with a full caption."
+    },
+    {
+      "text": "Has a dated calendar",
+      "passed": true,
+      "evidence": "The Calendar table has 18 rows with specific dates, from \"Mon 1 Mar (≈21 Ramazan)\" to \"Tue 30 Mar\", and gives platform, format and CTA for each."
+    }
+  ]
+}

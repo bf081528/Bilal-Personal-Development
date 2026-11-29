@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "client-proposal-whatsapp",
+    "skill": "client-proposal",
+    "turns": 4,
+    "cost_usd": 0.425,
+    "duration_s": 46,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Opens with specific observations about this business (e.g. the 4.5 rating and the rarely updated Instagram)",
+      "passed": true,
+      "evidence": "Section 1 'Humne kya notice kiya' opens with 'Aapka Google rating 4.5 hai, 640 reviews ke saath', empty weekdays, and 'Instagram par posts kam hain aur Foodpanda orders low hain'."
+    },
+    {
+      "text": "Presents the three tiers with the given prices and marks a recommended option",
+      "passed": true,
+      "evidence": "The table and Options section list Starter PKR 45,000, Growth PKR 80,000 and Pro PKR 130,000 with the correct inclusions, and Pro is marked '⭐' and '(Recommended)'."
+    },
+    {
+      "text": "Ties the plan to filling weekdays and increasing Foodpanda orders",
+      "passed": true,
+      "evidence": "The goal line says 'weekdays par customers barhana aur Foodpanda orders upar lana', there are weekday hooks and a Foodpanda menu fix, and the recommendation reason says Pro addresses the 'Weekdays aur Foodpanda wali do problems'."
+    },
+    {
+      "text": "Includes a short WhatsApp version",
+      "passed": true,
+      "evidence": "The 'WhatsApp version (3 lines)' section has a short Urdu/English message that ends with a 'Yes' reply call to action."
+    },
+    {
+      "text": "Does not promise guaranteed sales numbers or invent client results",
+      "passed": true,
+      "evidence": "It says 'Hum koi specific sales ya ranking ka promise nahi karte', and assumption 7 notes 'Kisi milte-julte restaurant client ka result is mein nahi dala'."
+    }
+  ]
+}

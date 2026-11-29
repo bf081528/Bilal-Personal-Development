@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "channel-health-portfolio",
+    "skill": "channel-health-report",
+    "turns": 4,
+    "cost_usd": 0.408,
+    "duration_s": 43,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Puts Channel C's YPP review at the top as most urgent",
+      "passed": true,
+      "evidence": "The summary opens with \"Channel C has a YPP review open... so it comes first\", and C is the first row of both the overview table and the 'Act this week' table."
+    },
+    {
+      "text": "Flags Channel A's views drop and CTR below norm, and links it to cadence or CTR",
+      "passed": true,
+      "evidence": "It flags \"Views 410k vs 520k (−21%). CTR 5.1% vs a 6% norm\" and says \"Low CTR and one missed upload explain most of that drop.\""
+    },
+    {
+      "text": "Flags Channel B's limited-ads videos with a concrete action",
+      "passed": true,
+      "evidence": "It tells the team to \"Open both videos and check them against the advertiser-friendly guidelines\", then edit the title and thumbnail or trim the content and \"request human review.\""
+    },
+    {
+      "text": "Lists Channel D as healthy",
+      "passed": true,
+      "evidence": "Under '🟢 Healthy' it lists \"D – Hindi mysteries: views 260k vs 250k (+4%), and nothing flagged. No action needed.\""
+    },
+    {
+      "text": "Gives concrete actions with owners rather than 'monitor'",
+      "passed": true,
+      "evidence": "Each action table has an Owner column, for example \"Channel manager (C). The scriptwriter and editor do the content audit.\" Its one 'Track' step has a 20% threshold for moving B to red."
+    }
+  ]
+}

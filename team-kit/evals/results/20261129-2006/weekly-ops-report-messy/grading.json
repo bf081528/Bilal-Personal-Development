@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "weekly-ops-report-messy",
+    "skill": "weekly-ops-report",
+    "turns": 4,
+    "cost_usd": 0.366,
+    "duration_s": 33,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Has a numbers table comparing this week vs last week",
+      "passed": true,
+      "evidence": "The 'Numbers' table has 'This week | Last week | Δ' columns, e.g. 'Videos uploaded | 9 | 11 | −2 (−18%)'."
+    },
+    {
+      "text": "Mentions the 2 limited-ads videos as a risk",
+      "passed": true,
+      "evidence": "Under 'Blocked / at risk': 'Urdu channel: 2 videos have limited ads. This cuts revenue on those videos...'"
+    },
+    {
+      "text": "Has an 'AI adoption' section mentioning the script skill time saved",
+      "passed": true,
+      "evidence": "The '## AI adoption' section says the script-writing skill 'saved about 3 hours (a rough estimate, not tracked)'."
+    },
+    {
+      "text": "Ends with one clear decision about a second translator vs dropping Spanish, with a recommendation",
+      "passed": true,
+      "evidence": "The last section, 'Decision needed from you', asks 'Hire a 2nd translator, or drop Spanish?' and answers 'I recommend hiring a 2nd translator' on a 4–6 week freelance trial."
+    },
+    {
+      "text": "Does not invent metrics that weren't provided (or lists them as missing)",
+      "passed": true,
+      "evidence": "Unknown values are shown as '—' (views shows only '+8%'), and a 'Missing data' section lists total views, revenue/RPM and Spanish performance; the only additions are details that aren't metrics, such as 'Owner: Urdu channel lead'."
+    }
+  ]
+}

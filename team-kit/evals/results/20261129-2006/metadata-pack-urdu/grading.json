@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "metadata-pack-urdu",
+    "skill": "metadata-pack",
+    "turns": 4,
+    "cost_usd": 0.419,
+    "duration_s": 41,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Writes titles and description in Urdu",
+      "passed": true,
+      "evidence": "All 5 titles are in Urdu script (e.g. '600 سال پرانی کتاب جسے آج تک کوئی نہیں پڑھ سکا'), and the description body is written in Urdu."
+    },
+    {
+      "text": "Includes chapters starting at 0:00",
+      "passed": true,
+      "evidence": "The chapter list starts with '0:00 تعارف' and goes on through '7:15 آج تک کیا پتا چلا ہے؟', covering all 5 given chapters."
+    },
+    {
+      "text": "Gives 5 title options",
+      "passed": true,
+      "evidence": "Section '1. Titles (5 options)' has a table with exactly 5 numbered titles."
+    },
+    {
+      "text": "Includes tags mixing Urdu and common English search terms",
+      "passed": true,
+      "evidence": "The 15 tags mix Urdu script ('وائنچ مینوسکرپٹ', 'پراسرار کتاب'), English ('voynich manuscript explained', 'undeciphered manuscript') and Roman Urdu ('voynich manuscript ka raaz')."
+    },
+    {
+      "text": "Titles do not promise an answer the video doesn't give (e.g. 'raaz khul gaya')",
+      "passed": true,
+      "evidence": "The titles frame it as an unsolved mystery ('جسے آج تک کوئی نہیں پڑھ سکا', 'نہ زبان پہچانی گئی'), and #2 says only 'کا راز' (the secret), not that it was solved."
+    }
+  ]
+}

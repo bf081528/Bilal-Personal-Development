@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "broll-shotlist-no-footage",
+    "skill": "broll-shotlist",
+    "turns": 4,
+    "cost_usd": 0.397,
+    "duration_s": 34,
+    "status": "success",
+    "passed": 4,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "Recognizes that no film footage exists from 1518",
+      "passed": true,
+      "evidence": "Every shot uses period artwork or original graphics, and the Gaps section says \"there is no footage or image of a crowd growing\" and \"I know of no images of the 1518 event made at the time\", though it never says outright that film didn't exist in 1518."
+    },
+    {
+      "text": "Suggests public-domain artwork, engravings, maps or animation as sources",
+      "passed": true,
+      "evidence": "It cites the Braun & Hogenberg *Civitates Orbis Terrarum* city view, Bruegel's *Dancing Pilgrims at Molenbeek* and the 1642 Hondius engraving as public domain (Wikimedia Commons, Wellcome), plus original woodcut-style animation."
+    },
+    {
+      "text": "Gives search keywords per shot",
+      "passed": true,
+      "evidence": "The table has a 'Search keywords' column with terms such as \"Braun Hogenberg Strasbourg\" and \"Hendrik Hondius dancing mania 1642\"; only shot 6, an in-house animation, has \"—\"."
+    },
+    {
+      "text": "Flags the gaps explicitly",
+      "passed": true,
+      "evidence": "A 'Gaps and substitutes' section says no depiction of Frau Troffea exists, that the Bruegel/Hondius images show Molenbeek rather than Strasbourg, and that the crowd figures need checking."
+    }
+  ]
+}

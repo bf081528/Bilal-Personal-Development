@@ -8,7 +8,7 @@ Built to be useful to any small content team, not just Bilal's.
 unchecked milestone, builds it, checks it off, commits and pushes. When everything is checked, the
 loop disables itself and emails Bilal a "kit complete" summary.
 
-**Status:** Phase 1 (M1-M10) shipped on 2026-11-29. The loop now works through Phase 2.
+**Status:** Phase 1 (M1-M10) and Phase 2 (M11-M18) shipped on 2026-11-29 as v0.2.0. The build loop is off.
 
 Rules for each wake:
 - Work on ONE milestone per wake (two if small). Commit after each.
@@ -37,5 +37,5 @@ Rules for each wake:
 - [x] M15 Trigger tuning: description eval sets for the 5 most-used skills; improve descriptions where triggering is weak
 - [x] M16 Academy v3: "Friday demo" presentation mode for the team board, weekly team challenge, missions for the new skills (English + Urdu)
 - [x] M17 Kit landing page (published: https://claude.ai/artifact/BuzLT8XrMRTY7vMLbJoTAh)
-- [ ] M18 Phase 2 wrap-up: changelog 0.2.0, full eval run, summary email to Bilal, then disable the loop
+- [x] M18 Phase 2 wrap-up: changelog 0.2.0, full eval run, summary email to Bilal, then disable the loop
 

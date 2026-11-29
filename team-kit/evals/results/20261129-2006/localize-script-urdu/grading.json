@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "localize-script-urdu",
+    "skill": "localize-script",
+    "turns": 5,
+    "cost_usd": 0.431,
+    "duration_s": 40,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Narration is written in Urdu script",
+      "passed": true,
+      "evidence": "Both NARRATION lines are in Urdu script, e.g. \"1908 میں، ایک آگ کے گولے نے سائبیریا کے جنگل میں...\""
+    },
+    {
+      "text": "Keeps the facts: 1908, 80 million trees, 2,150 square kilometers, 60 kilometers",
+      "passed": true,
+      "evidence": "Narration has \"1908\", \"آٹھ کروڑ درخت\" (80 million), \"2,150 مربع کلومیٹر\" and \"ساٹھ کلومیٹر\" (60 km)."
+    },
+    {
+      "text": "Replaces or adapts the London comparison with something familiar to a Pakistani audience, or explains why it kept it",
+      "passed": true,
+      "evidence": "Replaced with \"پورے لاہور سے بھی بڑا ہے\" (bigger than all of Lahore), with a note citing Lahore District at ~1,772 km² and explaining why Karachi wouldn't work."
+    },
+    {
+      "text": "Keeps the VISUAL and [PAUSE] cues",
+      "passed": true,
+      "evidence": "Both VISUAL lines are kept in English in their original positions, and [PAUSE] stays between the two narration blocks."
+    },
+    {
+      "text": "Includes localization notes and a QA report",
+      "passed": true,
+      "evidence": "The output has a \"## Localization notes\" section and a \"## QA report\" section that covers facts, read-aloud, hooks, sensitivity and length."
+    }
+  ]
+}

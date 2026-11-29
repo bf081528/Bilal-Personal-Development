@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "thumbnail-brief-voynich",
+    "skill": "thumbnail-brief",
+    "turns": 4,
+    "cost_usd": 0.482,
+    "duration_s": 65,
+    "status": "success",
+    "passed": 4,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Gives 3 concepts that differ in kind (not just color variants)",
+      "passed": true,
+      "evidence": "The three concepts are different kinds: A is an object/mystery crop ('The Unreadable Page'), B is a split-frame contrast ('Myth vs. Evidence') and C is a presenter with a loupe ('The Loupe')."
+    },
+    {
+      "text": "Each concept has 2-4 words of thumbnail text that differ from the title",
+      "passed": false,
+      "evidence": "Concept A's main text 'NO ONE CAN READ IT' is 5 words but labelled '(4 words, short enough)'. B ('MYTH vs. EVIDENCE') and C ('WHAT'S REAL?') fit, and A's backup 'STILL UNREAD' fits, but the lead option breaks the limit and is miscounted."
+    },
+    {
+      "text": "Specifies a focal subject, colors and emotion per concept",
+      "passed": true,
+      "evidence": "Each concept has its own 'Focal subject', 'Colors' and 'Emotion in 0.5 s' entries, for example A: 'curiosity', B: 'intrigue plus satisfaction', C: 'shared curiosity'."
+    },
+    {
+      "text": "Notes the license/source of the visual elements",
+      "passed": true,
+      "evidence": "Each concept has a 'Sources and licenses' list, for example 'Manuscript scan: public domain, Yale Beinecke MS 408', 'Stamp, labels and split design: original' and 'Loupe: a real prop photographed (original) or licensed stock'."
+    },
+    {
+      "text": "Includes a recommendation and an A/B test plan",
+      "passed": true,
+      "evidence": "The 'Recommendation + A/B plan' section says to test B against A in YouTube's Test & Compare and to judge on watch-time share and CTR, with round-2 changes and 'Change one variable per round'."
+    }
+  ]
+}

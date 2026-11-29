@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "metadata-pack-two-languages",
+    "skill": "metadata-pack",
+    "turns": 4,
+    "cost_usd": 0.432,
+    "duration_s": 48,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Gives 5 title options per language",
+      "passed": true,
+      "evidence": "The English section has 'Titles (5 options)' numbered 1–5, and the Spanish section has 'Títulos (5 opciones)' numbered 1–5."
+    },
+    {
+      "text": "Description includes chapters starting at 0:00",
+      "passed": true,
+      "evidence": "Both descriptions have a chapter list that starts at '0:00 Cold open' (EN) and '0:00 Introducción' (ES), with all six chapters listed."
+    },
+    {
+      "text": "Spanish metadata reads as natively written, not word-for-word translated (e.g. different title constructions)",
+      "passed": true,
+      "evidence": "The Spanish titles are built differently from the English ones, e.g. 'Tunguska, el día que el cielo de Siberia ardió' and '¿Qué cayó en Siberia en 1908?'. The pinned comment also adds local references ('Madrid, Ciudad de México o Buenos Aires')."
+    },
+    {
+      "text": "Includes tags and a pinned comment for each language",
+      "passed": true,
+      "evidence": "English has 'Tags' and 'Pinned Comment' sections, and Spanish has 'Etiquetas' and 'Comentario fijado' sections."
+    },
+    {
+      "text": "Thumbnail text options are 2-4 words",
+      "passed": true,
+      "evidence": "Every option is 2–3 words: 'NO CRATER.', 'SIBERIA, 7:14 A.M.', 'WHAT DID THIS?', '¿Y EL CRÁTER?', 'SIBERIA, 1908', 'NADIE LO EXPLICA'."
+    }
+  ]
+}

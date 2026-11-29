@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "directory-listing-restaurant",
+    "skill": "directory-listing-optimizer",
+    "turns": 4,
+    "cost_usd": 0.514,
+    "duration_s": 57,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Opens with a 40-60 word quotable summary naming the area, cuisine and what it's known for",
+      "passed": true,
+      "evidence": "The opening paragraph is about 52 words. It names \"halal BBQ and Pakistani restaurant on Khayaban-e-Ittehad in DHA Phase 6, Karachi\" and says it is \"known for mutton karahi, chicken tikka and seekh kebab.\""
+    },
+    {
+      "text": "Includes a FAQ section with questions phrased as people ask them",
+      "passed": true,
+      "evidence": "The 'Frequently asked questions' section has natural questions like \"Does Karachi Grill House deliver?\" and \"Is there a wait at Karachi Grill House on weekends?\", and they are mirrored in the FAQPage schema."
+    },
+    {
+      "text": "Includes Restaurant JSON-LD with address, servesCuisine, priceRange and opening hours",
+      "passed": true,
+      "evidence": "The Restaurant node has a PostalAddress, \"servesCuisine\": [\"BBQ\", \"Pakistani\"], \"priceRange\": \"PKR 3,000–4,500 for two\", and openingHoursSpecification set to 18:00–01:00 every day."
+    },
+    {
+      "text": "Uses aggregateRating only with the provided 4.4 / 1,200 figures, and does not invent review quotes",
+      "passed": true,
+      "evidence": "It does not invent a rating: aggregateRating is left out on purpose to follow Google's rules, and the visible copy uses only the given 4.4 from about 1,200 reviews. It also states \"This summary is based on review themes, not individual quotes.\""
+    },
+    {
+      "text": "Mentions the weekend wait times honestly rather than hiding them",
+      "passed": true,
+      "evidence": "The 'What people say' section states \"The most common complaint is long waits on weekends\", and a dedicated FAQ also covers weekend waits."
+    }
+  ]
+}

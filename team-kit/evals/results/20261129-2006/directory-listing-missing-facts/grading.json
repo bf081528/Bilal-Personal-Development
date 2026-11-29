@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "directory-listing-missing-facts",
+    "skill": "directory-listing-optimizer",
+    "turns": 4,
+    "cost_usd": 0.472,
+    "duration_s": 52,
+    "status": "success",
+    "passed": 4,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "Does not invent hours, prices, phone numbers or ratings",
+      "passed": true,
+      "evidence": "Hours, price range, phone and rating are all marked `[TO CONFIRM]` or `[TO ADD]` (e.g. \"| **Opening hours** | `[TO CONFIRM]` |\"), and the ratings section says to use only real review data."
+    },
+    {
+      "text": "Lists the missing facts under a facts-to-collect section",
+      "passed": true,
+      "evidence": "A \"## Facts to collect\" section lists 18 items in priority tiers, including address, hours, phone, prices, rating and branches."
+    },
+    {
+      "text": "Still drafts a usable summary from the facts given",
+      "passed": true,
+      "evidence": "The page copy opens with a summary built from the given facts: \"Nihari Corner is a restaurant on Burns Road, Karachi's best-known food street, and its nihari is what it's famous for.\" It also adds a meta description and FAQs."
+    },
+    {
+      "text": "JSON-LD contains only provided facts or clear placeholders",
+      "passed": true,
+      "evidence": "The JSON-LD has only the name, the Burns Road/Karachi address, a description and `[site-domain]` placeholders, and it leaves out telephone, priceRange, hours and aggregateRating \"on purpose.\" The only additions are inferred ones: \"Sindh\" (Karachi's province) and the cuisine \"Pakistani\"."
+    }
+  ]
+}

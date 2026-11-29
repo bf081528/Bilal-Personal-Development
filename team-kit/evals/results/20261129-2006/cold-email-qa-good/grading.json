@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "cold-email-qa-good",
+    "skill": "cold-email-qa",
+    "turns": 4,
+    "cost_usd": 0.382,
+    "duration_s": 32,
+    "status": "success",
+    "passed": 4,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "Scores it high and says it is close to ready",
+      "passed": true,
+      "evidence": "It scores the email \"26/30\" and says \"This is close to ready; send it after these small tweaks.\""
+    },
+    {
+      "text": "Does not invent major problems",
+      "passed": true,
+      "evidence": "Every area scores 4/5 or 5/5, and it says \"The changes below are small polish, not a rebuild.\" The only gap it flags is thin business details, which is a real one."
+    },
+    {
+      "text": "Offers only small, specific improvements",
+      "passed": true,
+      "evidence": "The fixes are small and concrete, such as changing the subject to \"tuesday nights at Café Aylanto\", offering \"2–3 Tuesday ideas\" and adding a website or address. The follow-ups go beyond the request but are extra material, not a rebuild of the email."
+    },
+    {
+      "text": "Still includes the sender checklist",
+      "passed": true,
+      "evidence": "There is a \"## Sender checklist\" section covering SPF, DKIM, DMARC, warmup, volume, opt-out and business identity."
+    }
+  ]
+}

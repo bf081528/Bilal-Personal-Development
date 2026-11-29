@@ -16,7 +16,9 @@ list what to check in the profile.
 
 ## Audit checklist (score each 0-2, explain briefly)
 1. **Primary category**: the most specific accurate one (e.g. "Barbecue restaurant" rather than "Restaurant").
-   It's the strongest relevance signal. Add secondary categories only if they're true.
+   It's the strongest relevance signal. If the business is known for one thing, choose the category for that
+   thing as primary (a chai-focused cafe → "Tea house"; a karahi place → "Pakistani restaurant") and keep the
+   generic one as secondary. Add secondary categories only if they're true.
 2. **Business name**: the real-world name only. Stuffing keywords into the name violates Google's guidelines and risks suspension.
 3. **Description (≤750 chars)**: what they serve, the area, what's distinctive, written for people. No links, no all-caps.
 4. **Hours**: regular plus holiday/special hours (Ramadan timings, Eid, public holidays).

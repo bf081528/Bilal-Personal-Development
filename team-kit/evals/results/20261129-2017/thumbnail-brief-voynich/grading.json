@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "thumbnail-brief-voynich",
+    "skill": "thumbnail-brief",
+    "turns": 4,
+    "cost_usd": 0.45,
+    "duration_s": 60,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Gives 3 concepts that differ in kind (not just color variants)",
+      "passed": true,
+      "evidence": "The three concepts are different kinds of image: A is an object/mystery shot ('The impossible plant'), B is a contrast split frame ('Dated, not decoded'), and C is human/emotion ('Who made this?')."
+    },
+    {
+      "text": "Each concept has 2-4 words of thumbnail text that differ from the title",
+      "passed": true,
+      "evidence": "The text options are 'NO PLANT MATCHES', 'DATED. NOT DECODED.' and 'WHO WROTE THIS?', and the output says 'None of the text below uses \"Voynich\", \"manuscript\" or \"know\".'"
+    },
+    {
+      "text": "Specifies a focal subject, colors and emotion per concept",
+      "passed": true,
+      "evidence": "A and B each list 'Focal subject', 'Colors' and 'Emotion in 0.5 s', and C names its emotion inside the focal subject ('genuine, concentrated curiosity'), but C2 has no explicit emotion line."
+    },
+    {
+      "text": "Notes the license/source of the visual elements",
+      "passed": true,
+      "evidence": "Each concept has a Sources/licenses line, such as 'all come from the Yale Beinecke MS 408 scans (public domain). The font must be licensed for commercial use.'"
+    },
+    {
+      "text": "Includes a recommendation and an A/B test plan",
+      "passed": true,
+      "evidence": "The 'Recommendation + A/B plan' section says 'Test first: B vs A' in Test & Compare, sets watch-time share as the success metric, and lays out a round-2 plan with one variable changed per round."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "voiceover-prep-urdu",
+    "skill": "voiceover-prep",
+    "turns": 4,
+    "cost_usd": 0.393,
+    "duration_s": 39,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Removes the VISUAL cue",
+      "passed": true,
+      "evidence": "The output says \"Removed `VISUAL: khandarat`\", and neither script version contains it."
+    },
+    {
+      "text": "Writes numbers as spoken Urdu words",
+      "passed": true,
+      "evidence": "The numbers become \"ڈھائی ہزار قبل مسیح\", \"ساڑھے چار ہزار\" and \"چالیس ہزار\", with Roman forms like \"chaalees hazaar\"."
+    },
+    {
+      "text": "Keeps or converts [PAUSE] into a pause",
+      "passed": true,
+      "evidence": "The SSML has `<break time=\"600ms\"/>`, and the Roman version uses \"...\" plus a blank line, noted as standing in for the [PAUSE]."
+    },
+    {
+      "text": "Provides a pronunciation note for Mohenjo-daro",
+      "passed": true,
+      "evidence": "The pronunciation table gives \"mo-en-jo DA-ro\" with a retroflex note and a warning that TTS often mispronounces it."
+    },
+    {
+      "text": "Output is in Urdu (Urdu script or the user's Roman Urdu, stated)",
+      "passed": true,
+      "evidence": "It gives an Urdu-script chunk labeled \"Urdu script (recommended for Urdu TTS)\" and a separately labeled Roman Urdu chunk."
+    }
+  ]
+}

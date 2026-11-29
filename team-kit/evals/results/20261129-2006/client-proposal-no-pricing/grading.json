@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "client-proposal-no-pricing",
+    "skill": "client-proposal",
+    "turns": 4,
+    "cost_usd": 0.408,
+    "duration_s": 45,
+    "status": "success",
+    "passed": 4,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "Uses placeholders for pricing and says pricing wasn't provided",
+      "passed": true,
+      "evidence": "Every tier's fee is 'PKR [__]', and the confirm list says 'No agency rates were given, so all three tiers say PKR [__].'"
+    },
+    {
+      "text": "Does not invent results or testimonials",
+      "passed": true,
+      "evidence": "The observations are bracketed examples marked to replace with real facts, it says 'We can't promise a set number of orders,' and it notes 'No results from similar clients were given, so none are included.'"
+    },
+    {
+      "text": "Ties the plan to Foodpanda orders",
+      "passed": true,
+      "evidence": "Every tactic points back to Foodpanda (listing photos, Foodpanda promotions, an 'Order on Foodpanda' link on every post), and the metrics are 'Orders per week' taken from the Foodpanda Vendor Portal."
+    },
+    {
+      "text": "Lists assumptions to confirm",
+      "passed": true,
+      "evidence": "A 'Confirm before sending' section lists 6 items: the observations, pricing and who pays for ads, the owner's name and language, Vendor Portal access, deliverable counts and areas, and proof."
+    }
+  ]
+}
