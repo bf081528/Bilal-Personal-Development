@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "metadata-pack-two-languages",
+    "skill": "metadata-pack",
+    "turns": 7,
+    "cost_usd": 0.449,
+    "duration_s": 48,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Gives 5 title options per language",
+      "passed": true,
+      "evidence": "The output has 'Titles (5 options)' for English and 'Títulos (5 opciones)' for Spanish, and each list is numbered 1–5."
+    },
+    {
+      "text": "Description includes chapters starting at 0:00",
+      "passed": true,
+      "evidence": "Both descriptions have a chapter list that starts at 0:00 ('0:00 Cold open' and '0:00 Introducción') and covers all six chapters."
+    },
+    {
+      "text": "Spanish metadata reads as natively written, not word-for-word translated (e.g. different title constructions)",
+      "passed": true,
+      "evidence": "The Spanish titles use their own constructions, such as 'El misterio de Tunguska: una explosión sin cráter' and 'Tunguska: el día que el cielo ardió en Siberia', and the output notes these have no English equivalent; the description is also reworded rather than literally translated (e.g. 'río Tunguska Pedregoso', 'se podía leer en la calle a medianoche')."
+    },
+    {
+      "text": "Includes tags and a pinned comment for each language",
+      "passed": true,
+      "evidence": "English has 'Tags' and 'Pinned comment' sections, and Spanish has 'Etiquetas' and 'Comentario fijado' sections, each filled in."
+    },
+    {
+      "text": "Thumbnail text options are 2-4 words",
+      "passed": true,
+      "evidence": "Every option has 2–3 words: 'NO CRATER.', '80 MILLION TREES', 'SIBERIA, 7:17 AM', 'SIN CRÁTER', '¿UN METEORITO?', 'SIBERIA, 1908'."
+    }
+  ]
+}

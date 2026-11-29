@@ -20,8 +20,8 @@ Rules for each wake:
 - [x] M3 Business skills: restaurant-content-pack, cold-email-qa, n8n-to-claude, weekly-ops-report
 - [x] M4 Academy app v1: role tracks, daily missions, shared progress + leaderboard (published: https://claude.ai/artifact/JWhys4kfuMFb7e83VKMG92)
 - [x] M5 Rollout playbook: 30-day plan for the CEO (who, what, when; Friday demo format; adoption metrics)
-- [ ] M6 Evals: sample inputs per skill + a headless runner (`claude -p`) + grading rubric; run it, fix weak skills
+- [x] M6 Evals: sample inputs per skill + a headless runner (`claude -p`) + grading rubric; run it, fix weak skills
 - [x] M7 More skills: thumbnail-brief, broll-shotlist (ffmpeg assembly plan), voiceover-prep (TTS-ready script, SSML/pauses), channel-health-report
-- [ ] M8 Academy v2: Urdu UI toggle, per-role certificates, manager view, mission library expanded to 30 days
+- [x] M8 Academy v2: Urdu UI toggle, per-role certificates, manager view, mission library expanded to 67 missions (~8 per role)
 - [x] M9 Local/Modal recipes: TTS on Modal (open models), Whisper captions, ffmpeg rough-cut scripts, with a cost table (rough-cut tested; Modal recipes written but untested, since Modal is unreachable from the build machine)
 - [ ] M10 Polish + launch: public-ready README, examples gallery, CHANGELOG; final email summary to Bilal

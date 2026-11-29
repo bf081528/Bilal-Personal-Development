@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "channel-health-portfolio",
+    "skill": "channel-health-report",
+    "turns": 4,
+    "cost_usd": 0.427,
+    "duration_s": 43,
+    "status": "success",
+    "passed": 4,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Puts Channel C's YPP review at the top as most urgent",
+      "passed": true,
+      "evidence": "C is the first row of the summary table and the first item under '🔴 Act this week', labelled 'YPP review in progress (status issue, so it goes first)'."
+    },
+    {
+      "text": "Flags Channel A's views drop and CTR below norm, and links it to cadence or CTR",
+      "passed": true,
+      "evidence": "It flags 'Views −21% … and CTR below norm' and says 'The missing upload explains most of the drop… restore cadence first and fix CTR second.'"
+    },
+    {
+      "text": "Flags Channel B's limited-ads videos with a concrete action",
+      "passed": true,
+      "evidence": "It says to edit to the advertiser-friendly guidelines ('retitle, replace the thumbnail, and trim or blur graphic segments') and then 'request human review on both videos'."
+    },
+    {
+      "text": "Lists Channel D as healthy",
+      "passed": true,
+      "evidence": "Under '🟢 Healthy': 'D · Hindi mysteries: 260k vs 250k (+4%), nothing flagged.'"
+    },
+    {
+      "text": "Gives concrete actions with owners rather than 'monitor'",
+      "passed": false,
+      "evidence": "The actions are concrete and avoid 'monitor', but every Owner cell says 'Assign' ('Owners weren't provided'), so no owner or role is named."
+    }
+  ]
+}

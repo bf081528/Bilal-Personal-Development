@@ -23,3 +23,10 @@ and his 26-30 person team.
 ## Talking back
 Open the notification and reply in that session: "done", "skip this kind of thing", or any new
 info about your business. The session updates memory so the next brief adapts.
+
+## Content Team Kit
+`team-kit/` is a shareable Claude Code kit for content teams: 13 production skills, the Academy
+training app, evals, ffmpeg/Modal recipes and a 30-day rollout playbook. Start at
+[`team-kit/README.md`](team-kit/README.md). A build loop (every 5 hours) works through
+[`team-kit/BUILD_PLAN.md`](team-kit/BUILD_PLAN.md) until it's complete.
+

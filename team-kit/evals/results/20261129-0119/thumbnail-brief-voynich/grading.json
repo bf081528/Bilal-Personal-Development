@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "thumbnail-brief-voynich",
+    "skill": "thumbnail-brief",
+    "turns": 4,
+    "cost_usd": 0.449,
+    "duration_s": 54,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Gives 3 concepts that differ in kind (not just color variants)",
+      "passed": true,
+      "evidence": "Concept A is an object/mystery close-up of the script, B is a 'Hype vs. Lab' split-screen contrast, and C is a 'human / emotion' figure taken from the bathing section, so the three are different kinds of approach."
+    },
+    {
+      "text": "Each concept has 2-4 words of thumbnail text that differ from the title",
+      "passed": true,
+      "evidence": "The texts are A: \"NOBODY CAN READ\" (3 words), B: \"ALIENS? HOAX?\" (2 words) and C: \"WHO WROTE THIS?\" (3 words), and none of them repeats the title's \"What We Actually Know\"."
+    },
+    {
+      "text": "Specifies a focal subject, colors and emotion per concept",
+      "passed": true,
+      "evidence": "Every concept has explicit 'Focal subject', 'Colors' and 'Emotion in 0.5 s' bullets, for example A: 'curiosity', B: 'intrigue plus a ... sense of payoff' and C: 'uncanny curiosity'."
+    },
+    {
+      "text": "Notes the license/source of the visual elements",
+      "passed": true,
+      "evidence": "Every concept has a 'Sources' line, for example 'manuscript scan, Beinecke MS 408, public domain. Magnifier ring and text are original.'"
+    },
+    {
+      "text": "Includes a recommendation and an A/B test plan",
+      "passed": true,
+      "evidence": "The 'Recommendation + A/B plan' section says 'Test first: Concept A vs. Concept B' using Test & Compare or a 48–72 h swap, and gives round-2 steps that change one variable at a time."
+    }
+  ]
+}

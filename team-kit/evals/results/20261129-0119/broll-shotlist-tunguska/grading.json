@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "broll-shotlist-tunguska",
+    "skill": "broll-shotlist",
+    "turns": 4,
+    "cost_usd": 0.461,
+    "duration_s": 52,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Has a table with times, shots, search keywords and sources",
+      "passed": true,
+      "evidence": "The table has Time, Shot, Search keywords and Source columns, e.g. row 6 runs '0:16.5–0:18.5', with keyword \"Leonid Kulik\" and source 'Wikimedia Commons'."
+    },
+    {
+      "text": "Changes the visual every few seconds (several shots for this ~25-second passage)",
+      "passed": true,
+      "evidence": "There are 10 shots of 1.5–4.0 s each, and the output says 'the visual changes every 2.5–4 s'."
+    },
+    {
+      "text": "Names public domain or licensed sources for archive material",
+      "passed": true,
+      "evidence": "Archive photos come from 'Wikimedia Commons' marked 'PD (check tag)', base maps from 'Natural Earth = PD; OSM = ODbL', and stock from 'Pexels/Pixabay license'."
+    },
+    {
+      "text": "Flags gaps and proposes substitutes such as maps or animation",
+      "passed": true,
+      "evidence": "The 'Gaps and substitutes' section says the fireball has no footage and should be an original animation, and that the butterfly survey map should be redrawn as an animation; maps also stand in for shots 2–3."
+    },
+    {
+      "text": "Durations roughly add up to the narration length",
+      "passed": true,
+      "evidence": "The shot durations add up to 29.0 s, which matches the stated '~27 s of speech, plus ~2 s held' and the ~25-second passage."
+    }
+  ]
+}

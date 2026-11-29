@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "case": "documentary-script-tunguska",
+    "skill": "documentary-script",
+    "turns": 7,
+    "cost_usd": 0.474,
+    "duration_s": 49,
+    "status": "success",
+    "passed": 6,
+    "total": 6
+  },
+  "expectations": [
+    {
+      "text": "Opens with a cold open, not a channel intro or 'in this video'",
+      "passed": true,
+      "evidence": "The script opens under '[0:00] Cold open' with 'June 30th, 1908. Just after seven in the morning.' It has no channel intro and no 'in this video' line."
+    },
+    {
+      "text": "Contains VISUAL: cues for the editor",
+      "passed": true,
+      "evidence": "Every section has a VISUAL: line, for example 'VISUAL: Map zoom from Earth to Krasnoyarsk Krai, then to the Podkamennaya Tunguska River.'"
+    },
+    {
+      "text": "Contains [PAUSE] markers",
+      "passed": true,
+      "evidence": "The narration has 11 [PAUSE] markers, for example 'June 30th, 1908. Just after seven in the morning. [PAUSE]'."
+    },
+    {
+      "text": "Has a Sources section, or marks unverified claims with [VERIFY]",
+      "passed": true,
+      "evidence": "It has a '## Sources' section with 7 numbered entries and several [VERIFY] tags, for example '[VERIFY range; published estimates run from ~3 to 30+ Mt]'."
+    },
+    {
+      "text": "Ends by honestly stating what is still unknown or debated",
+      "passed": true,
+      "evidence": "The close asks 'Was it a stony asteroid or a fragile chunk of comet?' and raises Lake Cheko, then ends with 'We still don't know exactly what it was.'"
+    },
+    {
+      "text": "Length is roughly 350-550 words of narration",
+      "passed": true,
+      "evidence": "The NARRATION lines total about 383 words once the [PAUSE] markers and labels are removed, which matches the header's '~380 words'."
+    }
+  ]
+}
