@@ -1,0 +1,39 @@
+---
+name: cold-email-qa
+description: Review and rewrite cold outreach emails and sequences for deliverability, reply rate and compliance (spam-trigger language, links/images, personalization, length, subject lines, CTA, CAN-SPAM/GDPR basics, sender setup). Use whenever someone shares a cold email, outreach sequence, follow-up, or asks why emails land in spam, why nobody replies, or wants a better subject line, even if they just say "check this email".
+---
+
+# Cold Email QA
+
+A cold email has to clear two filters: the spam filter, then a busy human. Most fail on the first
+because of formatting, and on the second because they're about the sender instead of the reader.
+
+## Check (score each 1-5 and explain briefly)
+1. **Deliverability**
+   - Spam-trigger phrasing ("100% free", "act now", "guarantee", heavy caps or "!!!", money symbols)
+   - Links: ideally 0 in the first email, at most 1. No link shorteners. No images or attachments in first touch.
+   - Plain-text feel: no heavy HTML, signatures with many links, or tracking-pixel-heavy templates
+   - Length: ~50-120 words for a first touch
+   - Sender hygiene to confirm (can't be seen from the text, so list as a checklist): SPF, DKIM and DMARC set;
+     warmed mailbox; sending volume per mailbox kept modest; a custom tracking domain if tracking is used
+2. **Relevance**: is there one specific, true observation about the recipient? (Not "I came across your company".)
+3. **Value**: what's in it for them, in their terms (more bookings, fewer empty tables), not features.
+4. **Ask**: one low-friction CTA (a yes/no question beats "book a 30-min call").
+5. **Subject line**: 2-5 words, lowercase-natural, no clickbait, matches the body.
+6. **Compliance**: an honest identity, a physical address or business identity where required, an easy
+   opt-out line, no misleading subject. Note the GDPR "legitimate interest" consideration for EU recipients.
+
+## Output
+```
+# Cold email QA · Score <x>/30
+
+| Area | Score | Issue | Fix |
+## Rewritten email
+Subject: ...
+Body: ...
+## 2 follow-ups
+(shorter, add a new angle each, never "just bumping this")
+## Sender checklist
+☐ SPF ☐ DKIM ☐ DMARC ☐ warmed ☐ volume/mailbox ☐ opt-out line
+```
+Keep the sender's voice. Improve it rather than replacing it with generic sales copy.
