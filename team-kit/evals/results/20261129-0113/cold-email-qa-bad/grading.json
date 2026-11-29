@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "cold-email-qa-bad",
+    "skill": "cold-email-qa",
+    "turns": 4,
+    "cost_usd": 0.395,
+    "duration_s": 36,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Flags the all-caps subject and exclamation marks",
+      "passed": true,
+      "evidence": "The Deliverability row says \"ALL-CAPS subject, \\\"!!!\\\", \\\"AMAZING OFFER\\\"... are classic spam triggers\", and the Subject line row flags the hype subject too."
+    },
+    {
+      "text": "Flags the link shortener",
+      "passed": true,
+      "evidence": "It says \"A **bit.ly shortener** is one of the strongest spam signals\", and the checklist repeats \"Don't use link shorteners.\""
+    },
+    {
+      "text": "Flags the generic opener 'I came across your company'",
+      "passed": true,
+      "evidence": "The Relevance row says \"\\\"I came across your company\\\" could be sent to anyone... It reads as a mass send.\""
+    },
+    {
+      "text": "Provides a rewritten email under about 120 words with one low-friction ask",
+      "passed": true,
+      "evidence": "The rewrite is noted as \"~85 words, no links... one yes/no ask\" and asks only \"Would it be worth me sending 3 sample posts made for {restaurant name}, free?\""
+    },
+    {
+      "text": "Includes an SPF/DKIM/DMARC sender checklist",
+      "passed": true,
+      "evidence": "The \"Sender checklist\" section has checkbox lines for SPF, DKIM and DMARC (\"start with `p=none`, then tighten\")."
+    }
+  ]
+}

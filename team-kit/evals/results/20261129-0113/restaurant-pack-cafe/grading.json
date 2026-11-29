@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "restaurant-pack-cafe",
+    "skill": "restaurant-content-pack",
+    "turns": 4,
+    "cost_usd": 0.675,
+    "duration_s": 135,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Includes a dated calendar for January",
+      "passed": true,
+      "evidence": "A calendar table runs from 'Fri 1 Jan' to 'Sun 31 Jan', with a platform, format, topic and CTA for each date (January 2027; 1 Jan 2027 really is a Friday)."
+    },
+    {
+      "text": "Targets the slow 9-12 morning slot with specific offers or posts",
+      "passed": true,
+      "evidence": "It launches a 'Subah Wala Deal: doodh patti + paratha roll, Rs ___. Sirf 9am–12pm', has a 'Quiet mornings study spot' Reel and a 'Shaam vs Subah' script, and offers a morning refill pass and a group bundle."
+    },
+    {
+      "text": "CTAs name walk-in or Instagram DMs",
+      "passed": true,
+      "evidence": "The CTAs include 'Show this post at the counter or DM SUBAH', 'DM \"BUN\" for order. Pickup ready by the time you walk over.' and 'DM \"DEAL\" or walk in.'"
+    },
+    {
+      "text": "Includes Reels/TikTok scripts with a 2-second hook",
+      "passed": true,
+      "evidence": "Each script opens with a 'Hook (0–2s)' line, e.g. 'extreme close-up of dark patti boiling, with on-screen text \"Lahore ki sabse kadak chai?\"'."
+    },
+    {
+      "text": "Includes Google Business Profile posts",
+      "passed": true,
+      "evidence": "A section titled 'Google Business Profile posts (4)' holds weekly posts with buttons, e.g. 'Week 1 · Offer: New: Subah Wala Deal... Button: Get directions'."
+    }
+  ]
+}

@@ -12,6 +12,14 @@ written natively, not translated from English, because people search differently
 Script (preferred) or a summary, target language(s), channel name/style, and 2-3 of the channel's
 best titles if available (to match house style).
 
+## Write each language from scratch
+Don't translate the English package. For each language, think as a native creator in that market:
+what would *they* call this video, and which words would *their* audience type into search? Draft that
+language's titles first, before looking at the English ones. Then check: at least 3 of the 5 titles
+should use a construction or angle that doesn't appear in the English set (a local reference, a
+different question, a phrase common in that market's YouTube). If a title is a word-for-word mirror of
+an English one, replace it. The description and pinned comment follow the same rule: same facts, native phrasing.
+
 ## Produce, per language
 1. **Titles (5 options)**, under 60 characters where possible, with the curiosity gap up front. Mix the
    styles: question, bold claim (only if true), "the story of", number-led. Mark your top pick and say why.

@@ -43,3 +43,9 @@ n8n LLM node. Record before/after cost.
 ## Output
 Migration plan (table: node → keep/move → why), the code files, a cost estimate (before/after/month),
 and a rollback note.
+
+**Always include the implementation**, even when your recommendation is to keep the workflow as it is
+(for example because the API cost is small or the volume would strain a subscription). Show what the
+Claude Code version would look like: the script, the `claude -p` command and how it would be
+triggered. The team then decides with both options in front of them, and if the numbers change later
+(more leads, a pricier model), the migration is ready to run.

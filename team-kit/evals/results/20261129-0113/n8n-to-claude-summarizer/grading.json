@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "n8n-to-claude-summarizer",
+    "skill": "n8n-to-claude",
+    "turns": 5,
+    "cost_usd": 0.462,
+    "duration_s": 52,
+    "status": "success",
+    "passed": 4,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Gives a keep-vs-move decision per node",
+      "passed": true,
+      "evidence": "The 'Migration plan (node by node)' table marks Cron 'Keep', HTTP 'Keep', OpenAI 'Change' and Google Sheets 'Keep', and adds an IF/error branch."
+    },
+    {
+      "text": "Proposes a concrete Claude Code implementation (e.g. a claude -p script) with code or commands",
+      "passed": false,
+      "evidence": "The output says 'Don't move this one to Claude Code'. Its only Claude Code idea is a skill name, `/draft-openers`, with no claude -p script, code or commands."
+    },
+    {
+      "text": "Includes a before/after cost comparison",
+      "passed": true,
+      "evidence": "The 'Before / after' table shows 'Est. cost/month | ~$40 | ~$2–6', and a separate table gives costs per model tier."
+    },
+    {
+      "text": "Mentions running old and new side by side before switching",
+      "passed": true,
+      "evidence": "Rollout step 2 says 'Run both for 3–5 days on the same rows', writing the new version to a `first_line_v2` column."
+    },
+    {
+      "text": "Notes subscription usage limits or when to keep it on the API",
+      "passed": true,
+      "evidence": "It says the job 'belongs on the API, and running it on someone's seat would also use up their own usage limits', and that 'An unattended cron job... should stay on the API.'"
+    }
+  ]
+}

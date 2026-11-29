@@ -25,7 +25,11 @@ facts loses trust and invites misinformation strikes.
    Use them sparingly enough that they stay honest. The payoff must be real.
 5. **Resolution**: answer the opening question as fully as the evidence allows, including what's
    still unknown. Honest uncertainty reads as credible; fake certainty doesn't.
-6. **Close**: one reflective line, plus a natural bridge to a related video.
+6. **Close**: one reflective line that lands on the resolution, then a natural bridge to a related video.
+   The last thing the viewer hears should settle the question the cold open raised (what we know, and
+   what remains open). Don't end on a new scare or teaser. A fresh cliffhanger at the end makes the
+   video feel unfinished and reads as clickbait. Do a final check: does the closing narration explicitly
+   name what is still unknown or debated?
 
 ## Format
 ```
