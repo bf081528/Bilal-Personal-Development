@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "cold-email-qa-good",
+    "skill": "cold-email-qa",
+    "turns": 4,
+    "cost_usd": 0.366,
+    "duration_s": 29,
+    "status": "success",
+    "passed": 4,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "Scores it high and says it is close to ready",
+      "passed": true,
+      "evidence": "The output scores it \"27/30\" and says \"This is close to ready; send it after these small tweaks.\""
+    },
+    {
+      "text": "Does not invent major problems",
+      "passed": true,
+      "evidence": "The only gaps it names are real minor ones: \"it offers no proof and gives no business address.\" It gives 5s to deliverability, relevance and ask."
+    },
+    {
+      "text": "Offers only small, specific improvements",
+      "passed": true,
+      "evidence": "The fixes are small and specific: add one true proof point, change the subject to `tuesday nights at aylanto`, and add a one-line address. The rewrite is labeled \"light touch.\""
+    },
+    {
+      "text": "Still includes the sender checklist",
+      "passed": true,
+      "evidence": "A \"## Sender checklist\" section lists SPF, DKIM, DMARC, a warmed mailbox, volume, opt-out, address and tracking domain."
+    }
+  ]
+}

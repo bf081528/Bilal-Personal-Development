@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "cold-email-qa-good",
+    "skill": "cold-email-qa",
+    "turns": 4,
+    "cost_usd": 0.4,
+    "duration_s": 36,
+    "status": "success",
+    "passed": 3,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "Scores it high and says it is close to ready",
+      "passed": false,
+      "evidence": "The score of 24/30 is fairly high and it says the email is \"already better than most cold emails\", but it never says the email is close to ready; it says \"Three things hold it back\" and gives a full rewrite."
+    },
+    {
+      "text": "Does not invent major problems",
+      "passed": true,
+      "evidence": "The problems it raises are reasonable and kept in proportion: no proof (Value 3/5), the meeting ask (4/5) and the missing address (Compliance 3/5). Deliverability and Relevance get 5/5, and the nitpicks, such as the \"é\" displaying oddly, are framed as minor."
+    },
+    {
+      "text": "Offers only small, specific improvements",
+      "passed": true,
+      "evidence": "The fixes are concrete and small: adding one real result, offering \"2 Reel ideas\" in place of a call, a one-line signature with an address, and tweaking the subject to \"quiet tuesdays at aylanto\". The rewrite keeps most of the original wording."
+    },
+    {
+      "text": "Still includes the sender checklist",
+      "passed": true,
+      "evidence": "A \"## Sender checklist\" section lists SPF, DKIM, DMARC, warm-up, volume, opt-out, tracking domain, address and re-checking the popular-times chart."
+    }
+  ]
+}

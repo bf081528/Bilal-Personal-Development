@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "case": "topic-shortlist-no-context",
+    "skill": "topic-shortlist",
+    "turns": 4,
+    "cost_usd": 0.443,
+    "duration_s": 51,
+    "status": "success",
+    "passed": 3,
+    "total": 3
+  },
+  "expectations": [
+    {
+      "text": "Asks for or clearly states assumptions about the niche instead of inventing a channel's history",
+      "passed": true,
+      "evidence": "Opens with 'What I assumed: you didn't name your niche, so I've assumed a faceless documentary/explainer channel...' and asks for the user's niche and best videos; it invents no channel history."
+    },
+    {
+      "text": "Still delivers a usable shortlist or a short, specific set of questions",
+      "passed": true,
+      "evidence": "Gives a 10-topic shortlist with angles and scores, and the top 3 come with alternative titles, hooks, sources and publish timing."
+    },
+    {
+      "text": "Does not present invented performance data as fact",
+      "passed": true,
+      "evidence": "Says 'every \"proof of demand\" score is my judgement and is **unverified**. I haven't quoted any view counts,' and marks the Demand column '*Unverified'."
+    }
+  ]
+}

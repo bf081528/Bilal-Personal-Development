@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "metadata-pack-urdu",
+    "skill": "metadata-pack",
+    "turns": 5,
+    "cost_usd": 0.442,
+    "duration_s": 46,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Writes titles and description in Urdu",
+      "passed": true,
+      "evidence": "All 5 titles are in Urdu script with Roman Urdu alongside, e.g. 'دنیا کی وہ کتاب جسے آج تک کوئی نہیں پڑھ سکا', and the description is written in Urdu."
+    },
+    {
+      "text": "Includes chapters starting at 0:00",
+      "passed": true,
+      "evidence": "The description's chapter list starts with '0:00 تعارف' and then covers all five requested chapters up to '7:30 آج تک کیا پتا ہے'."
+    },
+    {
+      "text": "Gives 5 title options",
+      "passed": true,
+      "evidence": "Section '1. ٹائٹل (5 آپشن)' has a table with exactly 5 numbered titles."
+    },
+    {
+      "text": "Includes tags mixing Urdu and common English search terms",
+      "passed": true,
+      "evidence": "The 15 tags mix Urdu ('دنیا کی پراسرار کتاب', 'نامعلوم زبان') with English search terms ('Voynich manuscript explained', 'unsolved mysteries in Urdu')."
+    },
+    {
+      "text": "Titles do not promise an answer the video doesn't give (e.g. 'raaz khul gaya')",
+      "passed": true,
+      "evidence": "No title claims the mystery was solved. Title 1 says the opposite ('آج تک کوئی نہیں پڑھ سکا'), title 3 is an open question, and the output notes that no decoding has been accepted by scholars. The tag 'Voynich manuscript decoded' is a tag, not a title."
+    }
+  ]
+}

@@ -47,5 +47,7 @@ and a rollback note.
 **Always include the implementation**, even when your recommendation is to keep the workflow as it is
 (for example because the API cost is small or the volume would strain a subscription). Show what the
 Claude Code version would look like: the script, the `claude -p` command and how it would be
-triggered. The team then decides with both options in front of them, and if the numbers change later
+triggered, written as real code or commands in fenced blocks, not described in prose. This also applies when
+Claude Code only fits part of the job (e.g. a nightly batch analysis next to a real-time bot): show that
+part's script. The team then decides with both options in front of them, and if the numbers change later
 (more leads, a pricier model), the migration is ready to run.

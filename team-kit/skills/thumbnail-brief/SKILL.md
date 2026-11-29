@@ -27,7 +27,10 @@ assets available (archive photos, maps, generated art, presenter shots).
 - **Source** of each visual element and its license status (public domain, licensed stock, original, AI-generated)
 
 ## Honesty check
-The thumbnail must show something that's actually in the video. Shocking images of things that
+The thumbnail must show something that's actually in the video. If a concept uses realistic
+AI-generated imagery of a real person, place or event, say so explicitly: the uploader must tick
+YouTube's "altered or synthetic content" disclosure, and fake reactions or quotes from real people
+should be dropped entirely. Shocking images of things that
 never appear count as misleading metadata and hurt the channel. Flag any concept that relies on that.
 
 ## Output

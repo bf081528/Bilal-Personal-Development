@@ -36,4 +36,7 @@ Body: ...
 ## Sender checklist
 ☐ SPF ☐ DKIM ☐ DMARC ☐ warmed ☐ volume/mailbox ☐ opt-out line
 ```
+If the email is already strong (score 24+), say so plainly at the top: "This is close to ready; send it
+after these small tweaks." Then keep the rewrite light. Don't manufacture problems to justify a full rewrite.
+
 Keep the sender's voice. Improve it rather than replacing it with generic sales copy.

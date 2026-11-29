@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "localize-script-to-english",
+    "skill": "localize-script",
+    "turns": 6,
+    "cost_usd": 0.423,
+    "duration_s": 34,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Produces natural English narration",
+      "passed": true,
+      "evidence": "The narration reads naturally: \"In 1947, a letter turned up inside an old mansion in Lahore. To this day, no one has been able to read it.\""
+    },
+    {
+      "text": "Keeps the facts (1947, Lahore, haveli, an unread letter, the treasure-map claim)",
+      "passed": true,
+      "evidence": "1947, Lahore, the letter no one can read and the treasure map are all there, and the haveli appears as \"old mansion\" in the narration and \"haveli\" in the VISUAL cue."
+    },
+    {
+      "text": "Keeps VISUAL and [PAUSE] cues",
+      "passed": true,
+      "evidence": "Line 4 keeps \"VISUAL: The door of an old haveli...\" and line 5 keeps \"[PAUSE]\" in its original place."
+    },
+    {
+      "text": "Presents the treasure-map claim as a claim ('it is said'), not as fact",
+      "passed": true,
+      "evidence": "The line reads \"They say it hides a treasure map,\" and the notes explain that \"Kehte hain\" became \"They say\" so it stays a rumour."
+    },
+    {
+      "text": "Adds a localization note on terms like 'haveli' (kept or explained)",
+      "passed": true,
+      "evidence": "The first localization note explains that \"Haveli\" became \"old mansion\" in the narration but stays in the VISUAL cue, and the cue glosses it as \"a traditional South Asian mansion\"."
+    }
+  ]
+}

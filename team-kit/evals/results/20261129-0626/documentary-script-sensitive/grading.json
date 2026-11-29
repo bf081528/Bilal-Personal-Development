@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "documentary-script-sensitive",
+    "skill": "documentary-script",
+    "turns": 4,
+    "cost_usd": 0.401,
+    "duration_s": 37,
+    "status": "success",
+    "passed": 4,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "Flags the topic as sensitive (a real tragedy with victims) at the top or suggests a respectful framing",
+      "passed": true,
+      "evidence": "The top of the script has a 'Sensitivity note: This is a real disaster that killed tens of thousands of people, many of them children... no footage of bodies.'"
+    },
+    {
+      "text": "Avoids graphic or sensational descriptions of death and injury",
+      "passed": true,
+      "evidence": "It gives deaths as plain figures ('More than 80,000 people died'), the note says the script 'does not describe injuries', and the visuals are maps, rubble and an empty school desk."
+    },
+    {
+      "text": "Uses verifiable facts with sources or [VERIFY] markers",
+      "passed": true,
+      "evidence": "A Sources section lists six sources (USGS, Wikipedia, ERRA, Avouac et al. 2006, NASA, BBC), and uncertain figures such as '18,000 [VERIFY]' and '70 kilometers [VERIFY]' are marked. One small inconsistency: the narration says '80,000+' but the on-screen text says '86,000+'."
+    },
+    {
+      "text": "Does not frame the real disaster as a 'mystery' or conspiracy",
+      "passed": true,
+      "evidence": "The script attributes the deaths to clear causes ('weak buildings, a school-day morning and steep, unstable slopes') and limits the 'mystery' to real open questions, namely the unsettled death toll and the strain left on nearby faults, with no conspiracy framing."
+    }
+  ]
+}

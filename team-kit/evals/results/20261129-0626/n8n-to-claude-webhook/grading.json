@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "n8n-to-claude-webhook",
+    "skill": "n8n-to-claude",
+    "turns": 9,
+    "cost_usd": 0.984,
+    "duration_s": 88,
+    "status": "success",
+    "passed": 3,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "Recommends keeping the real-time webhook flow on n8n/API rather than a subscription",
+      "passed": true,
+      "evidence": "Says \"No, don't move this one to Claude Code... keep the n8n webhook and replace the GPT node with a direct **Claude API** call\" and marks the subscription option \"Not viable\"."
+    },
+    {
+      "text": "Explains why (real-time, customer-facing, high volume)",
+      "passed": true,
+      "evidence": "The opening table covers all three: \"Real-time webhook, instant replies\" (startup adds seconds), \"Customers, in production\" (a subscription isn't meant for that), and \"~3,000 msgs/day ≈ 90,000/month\" (would use up seat limits)."
+    },
+    {
+      "text": "Still shows how a Claude Code piece could help (e.g. batch analysis or prompt maintenance) with code or commands",
+      "passed": false,
+      "evidence": "The helpful use is only described in prose (\"a nightly `claude -p` job that reads the day's 3,000 conversations, tags common questions...\") with no actual command or script; the only Claude Code script given (reply.sh) is for the real-time reply path it advises against."
+    },
+    {
+      "text": "Includes a cost consideration",
+      "passed": true,
+      "evidence": "Section 2 has a monthly cost table for 90,000 messages (e.g. Haiku ~$20, Sonnet ~$405/~$230 cached, Opus ~$810) and lists the subscription as \"Not viable\"."
+    }
+  ]
+}

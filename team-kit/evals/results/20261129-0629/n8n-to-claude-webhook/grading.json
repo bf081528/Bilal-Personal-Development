@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "case": "n8n-to-claude-webhook",
+    "skill": "n8n-to-claude",
+    "turns": 20,
+    "cost_usd": 1.344,
+    "duration_s": 158,
+    "status": "success",
+    "passed": 4,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "Recommends keeping the real-time webhook flow on n8n/API rather than a subscription",
+      "passed": true,
+      "evidence": "\"No, not the real-time replies\"... \"Keep n8n for the WhatsApp webhook\" and swap to the \"Claude API using claude-haiku-5-5\"; the table lists the subscription for real-time use as \"Not a valid option\"."
+    },
+    {
+      "text": "Explains why (real-time, customer-facing, high volume)",
+      "passed": true,
+      "evidence": "It says the bot \"replies to customers in real time, around 3,000 times a day, is a customer-facing production workload\" and backs this with points on terms, limits, latency and reliability."
+    },
+    {
+      "text": "Still shows how a Claude Code piece could help (e.g. batch analysis or prompt maintenance) with code or commands",
+      "passed": true,
+      "evidence": "Option B gives a nightly review job using `claude -p \"$(cat prompts/review.md)\" --output-format json ...` plus a cron line, and it proposes diffs to system.md."
+    },
+    {
+      "text": "Includes a cost consideration",
+      "passed": true,
+      "evidence": "Section 2 has a monthly cost table, e.g. \"Claude API, Haiku 5.5 ... ~$25 uncached, ~$13 with prompt caching\", and compares it with GPT and Sonnet."
+    }
+  ]
+}

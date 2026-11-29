@@ -19,4 +19,4 @@ Run it after changing a skill, and monthly as models change. A full run of 34 ca
 |---|---|---|
 | 2026-11-29 | 42/45 (93%) on 9 cases | Fixed: script endings, Spanish metadata too literal, n8n skill skipping the implementation when advising "keep" |
 | 2026-11-29 | 13/13 cases fully passing | Re-ran the 3 fixed skills + 4 new skills; fixed channel-health leaving owners blank |
-| 2026-11-29 | 34 cases (17 skills × 2), 124/124 checks on latest runs | Added edge cases; fixed weekly-ops-report (decision last, no backup-channel advice) and Ramadan timing in restaurant packs |
+| 2026-11-29 | 34 cases (17 skills × 2), 157/157 checks on latest runs | Added edge cases; fixed weekly-ops-report (decision last, no backup-channel advice), Ramadan timing, n8n code-not-prose, thumbnail AI disclosure, cold-email 'already good' handling |
