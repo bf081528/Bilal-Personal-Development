@@ -28,6 +28,10 @@ adoption actually happens.
 | `cold-email-qa` | Outreach | Checks a cold email for deliverability, clarity and compliance |
 | `n8n-to-claude` | Devs / AI champion | Turns an n8n workflow export into a Claude Code script or skill |
 | `weekly-ops-report` | Team leads | Weekly report from raw notes/metrics, with one decision for the CEO |
+| `thumbnail-brief` | Editors / designers | Three distinct thumbnail concepts with a designer brief and A/B plan |
+| `broll-shotlist` | Editors | Timed shot list with sources, licenses and an ffmpeg rough-cut plan |
+| `voiceover-prep` | Voice / editors | TTS-ready script: spoken numbers, pronunciation guide, pauses, SSML, chunks |
+| `channel-health-report` | Channel managers | Multi-channel weekly health check ranked by what needs action |
 
 More skills land as the build plan progresses (see `BUILD_PLAN.md`).
 

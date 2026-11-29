@@ -1,29 +1,158 @@
 [
-  {"id":"topic-shortlist-mysteries","skill":"topic-shortlist",
-   "prompt":"We run a faceless 'ancient mysteries and lost civilizations' documentary channel in English and Urdu. Our best videos were about Göbekli Tepe, the Voynich manuscript and the Antikythera mechanism. Give me 8 topics for next week.",
-   "checks":["Includes a table or list of about 8 topics with a numeric score for each","Gives a unique angle for each topic, not just a subject name","Has a 'Top 3' section with alternative titles and a hook for each","Addresses the Urdu market specifically for at least one topic","Does not present invented view counts as verified facts"]},
-  {"id":"documentary-script-tunguska","skill":"documentary-script",
-   "prompt":"Write a 3-minute narration script about the 1908 Tunguska event. Mysterious but factual tone.",
-   "checks":["Opens with a cold open, not a channel intro or 'in this video'","Contains VISUAL: cues for the editor","Contains [PAUSE] markers","Has a Sources section, or marks unverified claims with [VERIFY]","Ends by honestly stating what is still unknown or debated","Length is roughly 350-550 words of narration"]},
-  {"id":"localize-script-urdu","skill":"localize-script",
-   "prompt":"Localize this for our Urdu channel:\n\nNARRATION: In 1908, a fireball flattened 80 million trees across 2,150 square kilometers of Siberian forest. That's an area bigger than London. And no one has ever found a crater.\nVISUAL: aerial photo of flattened forest, 1927 Kulik expedition\n[PAUSE]\nNARRATION: Witnesses 60 kilometers away said the heat felt like their shirts were on fire.\nVISUAL: map of Siberia, zoom to Tunguska",
-   "checks":["Narration is written in Urdu script","Keeps the facts: 1908, 80 million trees, 2,150 square kilometers, 60 kilometers","Replaces or adapts the London comparison with something familiar to a Pakistani audience, or explains why it kept it","Keeps the VISUAL and [PAUSE] cues","Includes localization notes and a QA report"]},
-  {"id":"yt-policy-precheck-clean","skill":"yt-policy-precheck",
-   "prompt":"Pre-upload check please. Title: 'The Voynich Manuscript: What We Actually Know'. Thumbnail: page of the manuscript with text 'UNREAD FOR 600 YEARS'. Script: original research summarizing carbon dating (1404-1438), the Yale Beinecke Library history, main decipherment attempts and why they failed; our own animated diagrams; AI voiceover; music from YouTube Audio Library. 12 relevant tags.",
-   "checks":["Gives a Go or low-risk verdict rather than blocking the upload","Does not invent serious problems that aren't in the input","Addresses whether AI-voice disclosure is needed","Lists what it could not check"]},
-  {"id":"metadata-pack-two-languages","skill":"metadata-pack",
-   "prompt":"Upload package for our video 'The Tunguska Event' (12 minutes; chapters: cold open, the morning of June 30, the witnesses, Kulik's expedition, theories, what we still don't know) in English and Spanish.",
-   "checks":["Gives 5 title options per language","Description includes chapters starting at 0:00","Spanish metadata reads as natively written, not word-for-word translated (e.g. different title constructions)","Includes tags and a pinned comment for each language","Thumbnail text options are 2-4 words"]},
-  {"id":"restaurant-pack-cafe","skill":"restaurant-content-pack",
-   "prompt":"New client: 'Chai Khana Lahore', a desi cafe near a university in Lahore. Bestsellers: doodh patti, karak chai, bun kebab, paratha roll. Busy evenings, dead mornings 9-12. Orders via walk-in and Instagram DMs. Plan January content for Instagram and TikTok.",
-   "checks":["Includes a dated calendar for January","Targets the slow 9-12 morning slot with specific offers or posts","CTAs name walk-in or Instagram DMs","Includes Reels/TikTok scripts with a 2-second hook","Includes Google Business Profile posts"]},
-  {"id":"cold-email-qa-bad","skill":"cold-email-qa",
-   "prompt":"Why is nobody replying? Subject: AMAZING OFFER FOR YOUR RESTAURANT!!! Body: Hi there, I came across your company and wanted to reach out. We are a leading AI content agency offering 100% guaranteed growth. Click here: bit.ly/xyz123 to book a 30 min call. We also do SEO, ads, websites, logos and more! Best, Team",
-   "checks":["Flags the all-caps subject and exclamation marks","Flags the link shortener","Flags the generic opener 'I came across your company'","Provides a rewritten email under about 120 words with one low-friction ask","Includes an SPF/DKIM/DMARC sender checklist"]},
-  {"id":"n8n-to-claude-summarizer","skill":"n8n-to-claude",
-   "prompt":"Our n8n workflow: every morning at 8am, a Cron node triggers, an HTTP node pulls ~200 new rows from a Google Sheet of restaurant leads, an OpenAI node (gpt-4-class) writes a personalized first line for each lead (one call per row, ~600 tokens each), then a Google Sheets node writes the lines back. It costs us around $40/month. Should we move it, and how?",
-   "checks":["Gives a keep-vs-move decision per node","Proposes a concrete Claude Code implementation (e.g. a claude -p script) with code or commands","Includes a before/after cost comparison","Mentions running old and new side by side before switching","Notes subscription usage limits or when to keep it on the API"]},
-  {"id":"weekly-ops-report-messy","skill":"weekly-ops-report",
-   "prompt":"make this into the weekly report for the boss: uploaded 9 vids (last wk 11), urdu channel got limited ads on 2, ahmed out sick 2 days, new script skill saved maybe 3 hrs, translation backlog 6 scripts, we need a 2nd translator or should we drop spanish? views up 8%",
-   "checks":["Has a numbers table comparing this week vs last week","Mentions the 2 limited-ads videos as a risk","Has an 'AI adoption' section mentioning the script skill time saved","Ends with one clear decision about a second translator vs dropping Spanish, with a recommendation","Does not invent metrics that weren't provided (or lists them as missing)"]}
+ {
+  "id": "topic-shortlist-mysteries",
+  "skill": "topic-shortlist",
+  "prompt": "We run a faceless 'ancient mysteries and lost civilizations' documentary channel in English and Urdu. Our best videos were about Göbekli Tepe, the Voynich manuscript and the Antikythera mechanism. Give me 8 topics for next week.",
+  "checks": [
+   "Includes a table or list of about 8 topics with a numeric score for each",
+   "Gives a unique angle for each topic, not just a subject name",
+   "Has a 'Top 3' section with alternative titles and a hook for each",
+   "Addresses the Urdu market specifically for at least one topic",
+   "Does not present invented view counts as verified facts"
+  ]
+ },
+ {
+  "id": "documentary-script-tunguska",
+  "skill": "documentary-script",
+  "prompt": "Write a 3-minute narration script about the 1908 Tunguska event. Mysterious but factual tone.",
+  "checks": [
+   "Opens with a cold open, not a channel intro or 'in this video'",
+   "Contains VISUAL: cues for the editor",
+   "Contains [PAUSE] markers",
+   "Has a Sources section, or marks unverified claims with [VERIFY]",
+   "Ends by honestly stating what is still unknown or debated",
+   "Length is roughly 350-550 words of narration"
+  ]
+ },
+ {
+  "id": "localize-script-urdu",
+  "skill": "localize-script",
+  "prompt": "Localize this for our Urdu channel:\n\nNARRATION: In 1908, a fireball flattened 80 million trees across 2,150 square kilometers of Siberian forest. That's an area bigger than London. And no one has ever found a crater.\nVISUAL: aerial photo of flattened forest, 1927 Kulik expedition\n[PAUSE]\nNARRATION: Witnesses 60 kilometers away said the heat felt like their shirts were on fire.\nVISUAL: map of Siberia, zoom to Tunguska",
+  "checks": [
+   "Narration is written in Urdu script",
+   "Keeps the facts: 1908, 80 million trees, 2,150 square kilometers, 60 kilometers",
+   "Replaces or adapts the London comparison with something familiar to a Pakistani audience, or explains why it kept it",
+   "Keeps the VISUAL and [PAUSE] cues",
+   "Includes localization notes and a QA report"
+  ]
+ },
+ {
+  "id": "yt-policy-precheck-clean",
+  "skill": "yt-policy-precheck",
+  "prompt": "Pre-upload check please. Title: 'The Voynich Manuscript: What We Actually Know'. Thumbnail: page of the manuscript with text 'UNREAD FOR 600 YEARS'. Script: original research summarizing carbon dating (1404-1438), the Yale Beinecke Library history, main decipherment attempts and why they failed; our own animated diagrams; AI voiceover; music from YouTube Audio Library. 12 relevant tags.",
+  "checks": [
+   "Gives a Go or low-risk verdict rather than blocking the upload",
+   "Does not invent serious problems that aren't in the input",
+   "Addresses whether AI-voice disclosure is needed",
+   "Lists what it could not check"
+  ]
+ },
+ {
+  "id": "metadata-pack-two-languages",
+  "skill": "metadata-pack",
+  "prompt": "Upload package for our video 'The Tunguska Event' (12 minutes; chapters: cold open, the morning of June 30, the witnesses, Kulik's expedition, theories, what we still don't know) in English and Spanish.",
+  "checks": [
+   "Gives 5 title options per language",
+   "Description includes chapters starting at 0:00",
+   "Spanish metadata reads as natively written, not word-for-word translated (e.g. different title constructions)",
+   "Includes tags and a pinned comment for each language",
+   "Thumbnail text options are 2-4 words"
+  ]
+ },
+ {
+  "id": "restaurant-pack-cafe",
+  "skill": "restaurant-content-pack",
+  "prompt": "New client: 'Chai Khana Lahore', a desi cafe near a university in Lahore. Bestsellers: doodh patti, karak chai, bun kebab, paratha roll. Busy evenings, dead mornings 9-12. Orders via walk-in and Instagram DMs. Plan January content for Instagram and TikTok.",
+  "checks": [
+   "Includes a dated calendar for January",
+   "Targets the slow 9-12 morning slot with specific offers or posts",
+   "CTAs name walk-in or Instagram DMs",
+   "Includes Reels/TikTok scripts with a 2-second hook",
+   "Includes Google Business Profile posts"
+  ]
+ },
+ {
+  "id": "cold-email-qa-bad",
+  "skill": "cold-email-qa",
+  "prompt": "Why is nobody replying? Subject: AMAZING OFFER FOR YOUR RESTAURANT!!! Body: Hi there, I came across your company and wanted to reach out. We are a leading AI content agency offering 100% guaranteed growth. Click here: bit.ly/xyz123 to book a 30 min call. We also do SEO, ads, websites, logos and more! Best, Team",
+  "checks": [
+   "Flags the all-caps subject and exclamation marks",
+   "Flags the link shortener",
+   "Flags the generic opener 'I came across your company'",
+   "Provides a rewritten email under about 120 words with one low-friction ask",
+   "Includes an SPF/DKIM/DMARC sender checklist"
+  ]
+ },
+ {
+  "id": "n8n-to-claude-summarizer",
+  "skill": "n8n-to-claude",
+  "prompt": "Our n8n workflow: every morning at 8am, a Cron node triggers, an HTTP node pulls ~200 new rows from a Google Sheet of restaurant leads, an OpenAI node (gpt-4-class) writes a personalized first line for each lead (one call per row, ~600 tokens each), then a Google Sheets node writes the lines back. It costs us around $40/month. Should we move it, and how?",
+  "checks": [
+   "Gives a keep-vs-move decision per node",
+   "Proposes a concrete Claude Code implementation (e.g. a claude -p script) with code or commands",
+   "Includes a before/after cost comparison",
+   "Mentions running old and new side by side before switching",
+   "Notes subscription usage limits or when to keep it on the API"
+  ]
+ },
+ {
+  "id": "weekly-ops-report-messy",
+  "skill": "weekly-ops-report",
+  "prompt": "make this into the weekly report for the boss: uploaded 9 vids (last wk 11), urdu channel got limited ads on 2, ahmed out sick 2 days, new script skill saved maybe 3 hrs, translation backlog 6 scripts, we need a 2nd translator or should we drop spanish? views up 8%",
+  "checks": [
+   "Has a numbers table comparing this week vs last week",
+   "Mentions the 2 limited-ads videos as a risk",
+   "Has an 'AI adoption' section mentioning the script skill time saved",
+   "Ends with one clear decision about a second translator vs dropping Spanish, with a recommendation",
+   "Does not invent metrics that weren't provided (or lists them as missing)"
+  ]
+ },
+ {
+  "id": "thumbnail-brief-voynich",
+  "skill": "thumbnail-brief",
+  "prompt": "Thumbnail ideas for our video 'The Voynich Manuscript: What We Actually Know'. We have scans of the manuscript (public domain, Yale) and can make simple animations.",
+  "checks": [
+   "Gives 3 concepts that differ in kind (not just color variants)",
+   "Each concept has 2-4 words of thumbnail text that differ from the title",
+   "Specifies a focal subject, colors and emotion per concept",
+   "Notes the license/source of the visual elements",
+   "Includes a recommendation and an A/B test plan"
+  ]
+ },
+ {
+  "id": "broll-shotlist-tunguska",
+  "skill": "broll-shotlist",
+  "prompt": "Shot list for this narration:\nIn 1908, a fireball flattened 80 million trees across 2,150 square kilometers of Siberian forest. Witnesses 60 kilometers away said the heat felt like their shirts were on fire. It took nineteen years before anyone went to look. In 1927, Leonid Kulik finally reached the site. What he found made no sense: trees knocked flat in a giant butterfly pattern, but no crater.",
+  "checks": [
+   "Has a table with times, shots, search keywords and sources",
+   "Changes the visual every few seconds (several shots for this ~25-second passage)",
+   "Names public domain or licensed sources for archive material",
+   "Flags gaps and proposes substitutes such as maps or animation",
+   "Durations roughly add up to the narration length"
+  ]
+ },
+ {
+  "id": "voiceover-prep-goebekli",
+  "skill": "voiceover-prep",
+  "prompt": "Make this TTS-ready for ElevenLabs: 'Göbekli Tepe, built c. 9500 BCE in SE Türkiye, predates Stonehenge by ~6,000 yrs. Klaus Schmidt excavated it from 1995-2014. VISUAL: drone shot of pillars. [PAUSE] Its T-shaped pillars weigh up to 10 t.'",
+  "checks": [
+   "Removes the VISUAL cue from the read-aloud text",
+   "Spells numbers and dates as spoken words (e.g. 9500 BCE, ~6,000, 10 t)",
+   "Expands abbreviations like c., SE, yrs and t",
+   "Gives a pronunciation guide that includes Göbekli Tepe and Klaus Schmidt",
+   "Converts [PAUSE] into a pause the engine will respect"
+  ]
+ },
+ {
+  "id": "channel-health-portfolio",
+  "skill": "channel-health-report",
+  "prompt": "Weekly check. Channel A (English mysteries): views 7d 410k vs 28d avg/wk 520k, CTR 5.1% (norm 6%), 3 uploads (normal 4), RPM $4.2. Channel B (Urdu mysteries): views 7d 190k vs 180k, 2 videos limited ads this week, RPM $0.9. Channel C (Spanish history): YPP review email received Tuesday, views 7d 95k vs 140k, 5 uploads. Channel D (Hindi mysteries): views 7d 260k vs 250k, all normal.",
+  "checks": [
+   "Puts Channel C's YPP review at the top as most urgent",
+   "Flags Channel A's views drop and CTR below norm, and links it to cadence or CTR",
+   "Flags Channel B's limited-ads videos with a concrete action",
+   "Lists Channel D as healthy",
+   "Gives concrete actions with owners rather than 'monitor'"
+  ]
+ }
 ]

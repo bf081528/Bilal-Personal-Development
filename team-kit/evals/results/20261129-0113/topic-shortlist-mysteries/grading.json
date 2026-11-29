@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "topic-shortlist-mysteries",
+    "skill": "topic-shortlist",
+    "turns": 11,
+    "cost_usd": 0.801,
+    "duration_s": 103,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Includes a table or list of about 8 topics with a numeric score for each",
+      "passed": true,
+      "evidence": "The table lists 8 topics, each with a /25 score, for example \"23/25 (5·4·5·4·5)\" for #1 and \"19/25\" for #8."
+    },
+    {
+      "text": "Gives a unique angle for each topic, not just a subject name",
+      "passed": true,
+      "evidence": "Every row has an Angle column, for example #8 says to tell it as \"the first global systems failure\" and #1 says \"they weren't just temple builders, they lived here.\""
+    },
+    {
+      "text": "Has a 'Top 3' section with alternative titles and a hook for each",
+      "passed": true,
+      "evidence": "The \"## Top 3 recommended\" section gives each of its 3 topics three \"Alt titles\" and a \"Hook (first 15s)\"."
+    },
+    {
+      "text": "Addresses the Urdu market specifically for at least one topic",
+      "passed": true,
+      "evidence": "Each Top 3 topic has an Urdu note, and #3 says: \"Urdu: This is your strongest market-fit topic. Use Harappa and Mohenjo-daro as 'our heritage'.\""
+    },
+    {
+      "text": "Does not present invented view counts as verified facts",
+      "passed": true,
+      "evidence": "The assumptions line says \"I couldn't check outlier view counts from here... No view figures are quoted,\" and none appear anywhere in the output."
+    }
+  ]
+}

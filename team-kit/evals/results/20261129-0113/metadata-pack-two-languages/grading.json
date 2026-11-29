@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "metadata-pack-two-languages",
+    "skill": "metadata-pack",
+    "turns": 4,
+    "cost_usd": 0.42,
+    "duration_s": 38,
+    "status": "success",
+    "passed": 4,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Gives 5 title options per language",
+      "passed": true,
+      "evidence": "The output has 'Titles (5 options)' for English and 'Títulos (5 opciones)' for Spanish, each with five numbered titles."
+    },
+    {
+      "text": "Description includes chapters starting at 0:00",
+      "passed": true,
+      "evidence": "Both descriptions list chapters starting with '0:00 Cold open' and '0:00 Introducción', then 1:00, 3:00, 5:30, 8:00 and 10:30."
+    },
+    {
+      "text": "Spanish metadata reads as natively written, not word-for-word translated (e.g. different title constructions)",
+      "passed": false,
+      "evidence": "Most Spanish titles copy the English ones phrase by phrase. For example, 'The Siberian Explosion That Left No Crater' becomes 'La explosión en Siberia que no dejó cráter', and 'What Flattened 80 Million Trees in Siberia?' becomes '¿Qué derribó 80 millones de árboles en Siberia?'. The description and pinned comment follow the English sentence by sentence, so only small changes (such as 'la historia completa' and 'meteorito de Tunguska') differ."
+    },
+    {
+      "text": "Includes tags and a pinned comment for each language",
+      "passed": true,
+      "evidence": "English has 'Tags' and 'Pinned comment' sections, and Spanish has 'Etiquetas' and 'Comentario fijado'."
+    },
+    {
+      "text": "Thumbnail text options are 2-4 words",
+      "passed": true,
+      "evidence": "All six options are 2 to 4 words: 'NO CRATER?', '80 MILLION TREES', 'JUNE 30, 1908', '¿SIN CRÁTER?', '80 MILLONES DE ÁRBOLES' and '30 DE JUNIO, 1908'."
+    }
+  ]
+}

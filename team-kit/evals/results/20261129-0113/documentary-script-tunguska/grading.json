@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "case": "documentary-script-tunguska",
+    "skill": "documentary-script",
+    "turns": 4,
+    "cost_usd": 0.452,
+    "duration_s": 46,
+    "status": "success",
+    "passed": 5,
+    "total": 6
+  },
+  "expectations": [
+    {
+      "text": "Opens with a cold open, not a channel intro or 'in this video'",
+      "passed": true,
+      "evidence": "The script opens on '## [0:00] Cold open' with 'June 30th, 1908. A little after seven in the morning, central Siberia.' There is no channel intro."
+    },
+    {
+      "text": "Contains VISUAL: cues for the editor",
+      "passed": true,
+      "evidence": "Every section has a VISUAL: line, for example 'VISUAL: Slow push-in on dense taiga at dawn (stock). Sudden white flash to black.'"
+    },
+    {
+      "text": "Contains [PAUSE] markers",
+      "passed": true,
+      "evidence": "[PAUSE] markers appear throughout, for example 'central Siberia. [PAUSE]' and 'The sky to the north splits open. [PAUSE]'."
+    },
+    {
+      "text": "Has a Sources section, or marks unverified claims with [VERIFY]",
+      "passed": true,
+      "evidence": "There is a '## Sources' section with 6 entries, and unverified claims are tagged, for example 'Evenki people are uncertain [VERIFY]' and '[VERIFY exact press-release URL]'."
+    },
+    {
+      "text": "Ends by honestly stating what is still unknown or debated",
+      "passed": false,
+      "evidence": "The open questions ('Comet or asteroid?... Lake Cheko... Other researchers dispute that.') come in Chapter 3, but the closing narration ends on a Chelyabinsk warning: 'Next time, the sky may not choose so kindly.'"
+    },
+    {
+      "text": "Length is roughly 350-550 words of narration",
+      "passed": true,
+      "evidence": "The header says '~440 words', and a manual tally of the six NARRATION blocks comes to about 400 words, which is within range."
+    }
+  ]
+}

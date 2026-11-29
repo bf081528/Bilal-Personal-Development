@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "case": "localize-script-urdu",
+    "skill": "localize-script",
+    "turns": 5,
+    "cost_usd": 0.426,
+    "duration_s": 38,
+    "status": "success",
+    "passed": 5,
+    "total": 5
+  },
+  "expectations": [
+    {
+      "text": "Narration is written in Urdu script",
+      "passed": true,
+      "evidence": "Both NARRATION lines are in Urdu script, e.g. \"سن 1908 میں، سائبیریا کے جنگل کے اوپر ایک آگ کا گولہ پھٹا…\""
+    },
+    {
+      "text": "Keeps the facts: 1908, 80 million trees, 2,150 square kilometers, 60 kilometers",
+      "passed": true,
+      "evidence": "All four facts are correct: \"1908\", \"آٹھ کروڑ درخت\" (80 million), \"دو ہزار ایک سو پچاس مربع کلومیٹر\" (2,150 km²) and \"ساٹھ کلومیٹر\" (60 km)."
+    },
+    {
+      "text": "Replaces or adapts the London comparison with something familiar to a Pakistani audience, or explains why it kept it",
+      "passed": true,
+      "evidence": "London becomes Lahore (\"پورے لاہور سے بھی بڑا\"), and the notes say why and give a size check: \"Lahore District is about 1,772 km², which is smaller than 2,150 km²\"."
+    },
+    {
+      "text": "Keeps the VISUAL and [PAUSE] cues",
+      "passed": true,
+      "evidence": "Both VISUAL lines and the [PAUSE] are kept word for word in their original positions (lines 4, 5 and 7)."
+    },
+    {
+      "text": "Includes localization notes and a QA report",
+      "passed": true,
+      "evidence": "It has a \"## Localization notes\" section covering the reference swap, numbers, units, phrasing and register, plus a \"## QA report\" with facts, read-aloud, hooks, sensitivity and length checks."
+    }
+  ]
+}
