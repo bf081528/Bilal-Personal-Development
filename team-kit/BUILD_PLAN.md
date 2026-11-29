@@ -18,7 +18,7 @@ Rules for each wake:
 - [x] M1 Kit skeleton: README, install script (copies skills into ~/.claude/skills or a project), validator script
 - [x] M2 Core YouTube skills: topic-shortlist, documentary-script, localize-script, yt-policy-precheck, metadata-pack
 - [x] M3 Business skills: restaurant-content-pack, cold-email-qa, n8n-to-claude, weekly-ops-report
-- [ ] M4 Academy app v1: role tracks, daily missions, shared progress + leaderboard (published artifact)
+- [x] M4 Academy app v1: role tracks, daily missions, shared progress + leaderboard (published: https://claude.ai/artifact/JWhys4kfuMFb7e83VKMG92)
 - [ ] M5 Rollout playbook: 30-day plan for the CEO (who, what, when; Friday demo format; adoption metrics)
 - [ ] M6 Evals: sample inputs per skill + a headless runner (`claude -p`) + grading rubric; run it, fix weak skills
 - [ ] M7 More skills: thumbnail-brief, broll-shotlist (ffmpeg assembly plan), voiceover-prep (TTS-ready script, SSML/pauses), channel-health-report
