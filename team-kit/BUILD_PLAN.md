@@ -35,7 +35,7 @@ Rules for each wake:
 - [x] M13 Agency skills: `directory-listing-optimizer` (AEO/GEO for local business listings), `gbp-optimizer`, `client-proposal` (one-page proposal for a restaurant lead)
 - [x] M14 Second eval case per skill (edge cases: missing inputs, non-English input, sensitive topics); run the full suite, fix regressions
 - [x] M15 Trigger tuning: description eval sets for the 5 most-used skills; improve descriptions where triggering is weak
-- [ ] M16 Academy v3: "Friday demo" presentation mode for the team board, weekly team challenge, missions for the new skills (English + Urdu)
+- [x] M16 Academy v3: "Friday demo" presentation mode for the team board, weekly team challenge, missions for the new skills (English + Urdu)
 - [x] M17 Kit landing page (published: https://claude.ai/artifact/BuzLT8XrMRTY7vMLbJoTAh)
 - [ ] M18 Phase 2 wrap-up: changelog 0.2.0, full eval run, summary email to Bilal, then disable the loop
 
