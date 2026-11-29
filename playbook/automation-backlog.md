@@ -37,3 +37,8 @@ top, refine items, and add new ones. Status: 🔲 not started · 🟡 in progres
     short-form content, and Social Loom needs exactly that at scale. *Owner: Bilal + Ross.*
 12. 🔲 **Productize the outreach engine.** The 45-mailbox multi-agent outreach system is itself
     sellable as a done-for-you service. *Owner: Bilal.*
+13. 🔲 **Entry offer: Google profile tune-up for restaurants.** One-time fee, delivered with the kit's
+    `gbp-optimizer` + `client-proposal` skills (~1 hr/client), upsells to the monthly content pack.
+    *Owner: Social Loom ops; Bilal sets the price.*
+14. 🔲 **Fewer, stronger channels with multi-language audio** instead of one channel per language.
+    Test with YouTube auto-dub vs own localization first. *Owner: content lead + best translator.*

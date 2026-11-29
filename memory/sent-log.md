@@ -6,3 +6,7 @@ Format: `YYYY-MM-DD | slot | topic in ≤8 words | url`. Append-only.
 2026-11-29 | morning | Claude Code 2.1.330 loops run 30 days | https://code.claude.com/docs/en/changelog
 2026-11-29 | morning | ZONOS3-Mini open TTS 21 languages | https://studio.aifilms.ai/blog/zonos3-mini-tiny-voca-open-source-voice-cloning-tts
 2026-11-29 | morning | YouTube July inauthentic-content policy still current | https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/
+2026-11-29 | weekly | API price tiers: Qwen4-Max cheap, Gemini intro ends | https://tecadmin.net/november-2026-ai-model-releases/
+2026-11-29 | weekly | YouTube auto-dubbing expansion, channel-per-language strategy | https://blog.youtube/news-and-events/youtube-auto-dubbing-expressive-speech/
+2026-11-29 | weekly | Content Team Kit + Academy built, rollout decision | https://claude.ai/artifact/JWhys4kfuMFb7e83VKMG92
+2026-11-29 | weekly | Entry offer: GBP tune-up for restaurants | team-kit/skills/gbp-optimizer
