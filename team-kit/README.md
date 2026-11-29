@@ -36,6 +36,13 @@ adoption actually happens.
 More skills land as the build plan progresses (see `BUILD_PLAN.md`).
 
 ## Install
+**As a plugin (recommended, Claude Code 2.1.275+):** in Claude Code run
+```
+/plugin install content-team-kit --marketplace bf081528/Bilal-Personal-Development
+```
+Everyone gets every skill and updates with `claude plugin update content-team-kit`.
+
+**Or copy the skills directly:**
 ```bash
 git clone <this repo> && cd <repo>/team-kit
 ./scripts/install.sh            # installs every skill into ~/.claude/skills (personal)

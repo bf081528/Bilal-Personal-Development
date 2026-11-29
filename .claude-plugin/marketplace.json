@@ -1,0 +1,15 @@
+{
+  "name": "content-team-kit",
+  "owner": {
+    "name": "Content Team Kit contributors"
+  },
+  "description": "Claude Code skills and training for small content teams: YouTube networks and local-business content agencies.",
+  "plugins": [
+    {
+      "name": "content-team-kit",
+      "source": "./team-kit",
+      "description": "13 Claude Code skills for YouTube content teams and local-business content agencies.",
+      "version": "0.1.0"
+    }
+  ]
+}
