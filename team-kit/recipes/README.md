@@ -42,3 +42,13 @@ Time one real episode and multiply. Don't trust anyone's table, this one include
 **Urdu voiceover:** the open models that support Urdu well are mostly non-commercial. For monetized channels,
 use a commercial TTS with an Urdu voice, or a human voice actor, and use the `voiceover-prep` skill either way.
 Check newer open releases. The morning AI Radar briefings flag them when they appear.
+
+## Shorts
+```bash
+python3 shorts/make_short.py long.mp4 --start 00:03:12.5 --end 00:03:52 --srt long.srt \
+  --title "Where is the crater?" --crop blur --out short_01.mp4
+```
+Cuts a 9:16 Short from a 16:9 video, keeps only the captions inside the clip (re-timed to 0), burns them in,
+shows a hook title for the first 3 seconds and normalizes loudness. `--crop center` for centered
+subjects, `--crop blur` for wide shots and maps. **Tested** on generated video and subtitles (both crop modes).
+Use the `shorts-cutter` skill to pick the moments.

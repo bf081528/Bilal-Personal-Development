@@ -32,6 +32,7 @@ adoption actually happens.
 | `broll-shotlist` | Editors | Timed shot list with sources, licenses and an ffmpeg rough-cut plan |
 | `voiceover-prep` | Voice / editors | TTS-ready script: spoken numbers, pronunciation guide, pauses, SSML, chunks |
 | `channel-health-report` | Channel managers | Multi-channel weekly health check ranked by what needs action |
+| `shorts-cutter` | Editors / upload | Best 30-60s moments from a long video, with exact cut commands |
 
 More skills land as the build plan progresses (see `BUILD_PLAN.md`).
 

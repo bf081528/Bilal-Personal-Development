@@ -154,5 +154,17 @@
    "Lists Channel D as healthy",
    "Gives concrete actions with owners rather than 'monitor'"
   ]
+ },
+ {
+  "id": "shorts-cutter-srt",
+  "skill": "shorts-cutter",
+  "prompt": "Find 2 Shorts in this video (long.mp4, 'The Tunguska Event'). Subtitles:\n1\n00:00:00,000 --> 00:00:04,000\nOn June 30th, 1908, something exploded over Siberia.\n\n2\n00:00:04,100 --> 00:00:09,000\nIt flattened 80 million trees across 2,150 square kilometers.\n\n3\n00:00:09,100 --> 00:00:14,000\nThat's an area bigger than London, and no one has ever found a crater.\n\n4\n00:00:14,100 --> 00:00:20,000\nIn the nearby village of Vanavara, a man named Semenov was sitting on his porch.\n\n5\n00:00:20,100 --> 00:00:27,000\nHe said the sky split in two, and the heat was so strong his shirt felt like it was on fire.\n\n6\n00:00:27,100 --> 00:00:33,000\nThen a shockwave threw him off the porch, several meters through the air.\n\n7\n00:00:33,100 --> 00:00:40,000\nIt would take nineteen years before a scientist, Leonid Kulik, reached the site.\n\n8\n00:00:40,100 --> 00:00:48,000\nWhat he found made no sense: trees knocked flat in a butterfly pattern, and at the center, trees still standing.\n\n9\n00:00:48,100 --> 00:00:55,000\nThe answer to that puzzle took another fifty years to find.",
+  "checks": [
+   "Gives exactly 2 Shorts with start and end timestamps",
+   "Every start time matches the start of a subtitle line and every end time matches the end of one",
+   "Each Short has a hook line and an on-screen title of 6 words or fewer",
+   "Each Short has a title and a description that point to the full video",
+   "Includes a make_short.py or ffmpeg command for each clip"
+  ]
  }
 ]

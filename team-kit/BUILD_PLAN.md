@@ -31,7 +31,7 @@ Rules for each wake:
 
 ## Phase 2: from team kit to product
 - [x] M11 Package the kit as a Claude Code plugin (plugin manifest + marketplace file) so a team installs everything with one command; test install in a clean project
-- [ ] M12 Shorts pipeline: `shorts-cutter` skill (pick 3 moments from a long script/transcript) + tested ffmpeg recipe that crops 16:9→9:16 and burns captions
+- [x] M12 Shorts pipeline: `shorts-cutter` skill (pick 3 moments from a long script/transcript) + tested ffmpeg recipe that crops 16:9→9:16 and burns captions
 - [ ] M13 Agency skills: `directory-listing-optimizer` (AEO/GEO for local business listings), `gbp-optimizer`, `client-proposal` (one-page proposal for a restaurant lead)
 - [ ] M14 Second eval case per skill (edge cases: missing inputs, non-English input, sensitive topics); run the full suite, fix regressions
 - [ ] M15 Trigger tuning: description eval sets for the 5 most-used skills; improve descriptions where triggering is weak
