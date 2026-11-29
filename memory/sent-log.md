@@ -10,3 +10,4 @@ Format: `YYYY-MM-DD | slot | topic in ≤8 words | url`. Append-only.
 2026-11-29 | weekly | YouTube auto-dubbing expansion, channel-per-language strategy | https://blog.youtube/news-and-events/youtube-auto-dubbing-expressive-speech/
 2026-11-29 | weekly | Content Team Kit + Academy built, rollout decision | https://claude.ai/artifact/JWhys4kfuMFb7e83VKMG92
 2026-11-29 | weekly | Entry offer: GBP tune-up for restaurants | team-kit/skills/gbp-optimizer
+2026-11-29 | midday | Plugins + marketplace: one-command team skill install | team-kit/.claude-plugin

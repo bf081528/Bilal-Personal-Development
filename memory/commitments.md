@@ -8,3 +8,4 @@ Format: `- [ ] YYYY-MM-DD: <action> · owner: <role>`. Mark done as `- [x]` + do
 - [ ] 2026-11-29: Install kit plugin + walk 3 people through Academy F1-F3 · owner: AI champion
 - [ ] 2026-11-29: Localized vs YouTube auto-dub comparison on 1 video · owner: best translator
 - [ ] 2026-11-29: yt-policy-precheck on last 5 uploads of last-terminated channel → 1 team rule · owner: upload manager
+- [ ] 2026-11-29: Install content-team-kit plugin on 2 machines + run documentary-script once · owner: AI champion
