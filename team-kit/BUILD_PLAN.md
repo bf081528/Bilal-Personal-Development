@@ -1,0 +1,27 @@
+# Content Team Kit: Build Plan
+
+A Claude Code kit that makes a 26-30 person content company AI-native: production skills for real
+workflows, plus an Academy app that trains each role and shows the CEO who's adopting.
+Built to be useful to any small content team, not just Bilal's.
+
+**Build loop:** a scheduled task wakes the main session every 5 hours. Each wake picks the first
+unchecked milestone, builds it, checks it off, commits and pushes. When everything is checked, the
+loop disables itself and emails Bilal a "kit complete" summary.
+
+Rules for each wake:
+- Work on ONE milestone per wake (two if small). Commit after each.
+- Verify what you build (validate skill frontmatter, run evals headless where possible, preview pages).
+- Never put Bilal's private business numbers in `team-kit/`. It's meant to be shareable.
+- If a usage limit interrupts, the next wake resumes from the first unchecked box.
+
+## Milestones
+- [ ] M1 Kit skeleton: README, install script (copies skills into ~/.claude/skills or a project), validator script
+- [ ] M2 Core YouTube skills: topic-shortlist, documentary-script, localize-script, yt-policy-precheck, metadata-pack
+- [ ] M3 Business skills: restaurant-content-pack, cold-email-qa, n8n-to-claude, weekly-ops-report
+- [ ] M4 Academy app v1: role tracks, daily missions, shared progress + leaderboard (published artifact)
+- [ ] M5 Rollout playbook: 30-day plan for the CEO (who, what, when; Friday demo format; adoption metrics)
+- [ ] M6 Evals: sample inputs per skill + a headless runner (`claude -p`) + grading rubric; run it, fix weak skills
+- [ ] M7 More skills: thumbnail-brief, broll-shotlist (ffmpeg assembly plan), voiceover-prep (TTS-ready script, SSML/pauses), channel-health-report
+- [ ] M8 Academy v2: Urdu UI toggle, per-role certificates, manager view, mission library expanded to 30 days
+- [ ] M9 Local/Modal recipes: TTS on Modal (open models), Whisper captions, ffmpeg rough-cut scripts, with a cost table
+- [ ] M10 Polish + launch: public-ready README, examples gallery, CHANGELOG; final email summary to Bilal
