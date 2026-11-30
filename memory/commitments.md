@@ -12,3 +12,4 @@ Format: `- [ ] YYYY-MM-DD: <action> · owner: <role>`. Mark done as `- [x]` + do
 - [ ] 2026-11-29: Name the AI champion (reply to any brief) · owner: Bilal
 - [ ] 2026-11-29: Topic shortlist on a daily schedule on an office PC; 3 mornings approved without Bilal · owner: AI champion + content lead
 - [ ] 2026-11-30: Draft claude -p replacement for the most expensive n8n LLM node (n8n-to-claude skill) · owner: AI champion
+- [ ] 2026-11-30: yt-policy-precheck required (✅ Go) on every upload for a week · owner: upload manager + content lead

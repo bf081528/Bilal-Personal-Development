@@ -26,7 +26,7 @@ top, refine items, and add new ones. Status: 🔲 not started · 🟡 in progres
 8. 🔲 **Channel health monitor.** A daily report of each channel's status, policy warnings, and
    performance anomalies, so problems are seen early. Stay within policy: this is about catching
    issues, not evading enforcement. *Owner: channel manager.*
-9. 🔲 **Policy-risk pre-check.** Before upload, a Claude pass flags reused-content / misleading-
+9. 🟡 **Policy-risk pre-check.** Before upload, a Claude pass flags reused-content / misleading-
    metadata / AI-disclosure risks against current YouTube policy. Fewer terminations is cheaper than
    reopening. *Owner: upload manager.*
 
