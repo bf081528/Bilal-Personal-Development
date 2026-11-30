@@ -13,3 +13,4 @@ Format: `YYYY-MM-DD | slot | topic in ≤8 words | url`. Append-only.
 2026-11-29 | midday | Plugins + marketplace: one-command team skill install | team-kit/.claude-plugin
 2026-11-29 | evening | Kill CEO topic-picking: topic-shortlist on a daily loop | team-kit/skills/topic-shortlist
 2026-11-30 | morning | Plugin marketplaces auto-update from Nov 30 (managed) | https://code.claude.com/docs/en/changelog
+2026-11-30 | midday | Headless claude -p replacing n8n LLM nodes | https://code.claude.com/docs/en/changelog
