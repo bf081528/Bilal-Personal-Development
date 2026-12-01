@@ -18,3 +18,4 @@ Format: `YYYY-MM-DD | slot | topic in ≤8 words | url`. Append-only.
 2026-12-01 | morning | OpenAI old gpt-5/o3 snapshots retire Dec 11 | https://daily.rclabs.in/day/2026-12-01
 2026-12-01 | morning | Gemini 2.5 Pro rerouted; Gemini 4 intro prices ended | https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4
 2026-12-01 | morning | Claude Projects default-on Team Dec 9 (no limit change) | https://fourweekmba.com/ai-claude-projects-reach-team-plans-on-by-default-from-dec-9/
+2026-12-01 | midday | Hooks: team safety hook blocks secrets + rm -rf | team-kit/recipes/safety-hook

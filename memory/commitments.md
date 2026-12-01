@@ -14,3 +14,4 @@ Format: `- [ ] YYYY-MM-DD: <action> · owner: <role>`. Mark done as `- [x]` + do
 - [ ] 2026-11-30: Draft claude -p replacement for the most expensive n8n LLM node (n8n-to-claude skill) · owner: AI champion
 - [ ] 2026-11-30: yt-policy-precheck required (✅ Go) on every upload for a week · owner: upload manager + content lead
 - [ ] 2026-12-01: List every n8n LLM node: provider, model ID, monthly cost (fix anything on gpt-5/o3 snapshots before Dec 11) · owner: AI champion
+- [ ] 2026-12-01: Add safety hook to the team's shared Claude Code settings before rollout · owner: AI champion
