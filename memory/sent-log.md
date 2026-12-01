@@ -15,3 +15,6 @@ Format: `YYYY-MM-DD | slot | topic in ≤8 words | url`. Append-only.
 2026-11-30 | morning | Plugin marketplaces auto-update from Nov 30 (managed) | https://code.claude.com/docs/en/changelog
 2026-11-30 | midday | Headless claude -p replacing n8n LLM nodes | https://code.claude.com/docs/en/changelog
 2026-11-30 | evening | Gate every upload on yt-policy-precheck | team-kit/skills/yt-policy-precheck
+2026-12-01 | morning | OpenAI old gpt-5/o3 snapshots retire Dec 11 | https://daily.rclabs.in/day/2026-12-01
+2026-12-01 | morning | Gemini 2.5 Pro rerouted; Gemini 4 intro prices ended | https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4
+2026-12-01 | morning | Claude Projects default-on Team Dec 9 (no limit change) | https://fourweekmba.com/ai-claude-projects-reach-team-plans-on-by-default-from-dec-9/
