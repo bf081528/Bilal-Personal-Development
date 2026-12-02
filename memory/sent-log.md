@@ -19,3 +19,4 @@ Format: `YYYY-MM-DD | slot | topic in ≤8 words | url`. Append-only.
 2026-12-01 | morning | Gemini 2.5 Pro rerouted; Gemini 4 intro prices ended | https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4
 2026-12-01 | morning | Claude Projects default-on Team Dec 9 (no limit change) | https://fourweekmba.com/ai-claude-projects-reach-team-plans-on-by-default-from-dec-9/
 2026-12-01 | midday | Hooks: team safety hook blocks secrets + rm -rf | team-kit/recipes/safety-hook
+2026-12-02 | morning | CORRECTION: claude -p billing uncertain, pilot + /usage first | https://the-decoder.com/claude-subscriptions-get-separate-budgets-for-programmatic-use-billed-at-full-api-prices/

@@ -36,6 +36,12 @@ Pick the simplest pattern that works:
 Write the actual files: the script, the prompt, and a README with how to run it. Put prompts in their own files so
 non-devs can edit them.
 
+## Check how headless runs are billed first
+How Anthropic bills `claude -p` and the Agent SDK has changed during 2026. A planned move to separate credits at API
+rates was announced, then paused, and newer reports say some plans include API credits for it. Before moving real
+volume, run a small pilot (10-20 items), then check `/usage` and the account's billing page to see what the run counted
+against. Put that number, not an assumption, in the cost comparison.
+
 ## Step 4: Verify and switch
 Run old and new side by side for a few days on the same inputs, compare outputs, then switch off the
 n8n LLM node. Record before/after cost.

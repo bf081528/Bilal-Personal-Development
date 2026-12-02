@@ -21,5 +21,6 @@ reads the output file and continues (send email, update sheet).
 Package the prompt as a skill in the team skills repo; people run it from Claude Code with `/skill-name`.
 
 ## Cost note
+How headless (`claude -p`) runs are billed has changed during 2026. Pilot first and read `/usage` before trusting any estimate.
 Compare: (API cost per run × runs/month) vs. using existing seats. Watch subscription usage limits;
 if a job would exhaust a person's weekly limit, keep it on the API or split it across off-peak hours.
