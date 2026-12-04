@@ -21,3 +21,4 @@ Format: `YYYY-MM-DD | slot | topic in ≤8 words | url`. Append-only.
 2026-12-01 | midday | Hooks: team safety hook blocks secrets + rm -rf | team-kit/recipes/safety-hook
 2026-12-02 | morning | CORRECTION: claude -p billing uncertain, pilot + /usage first | https://the-decoder.com/claude-subscriptions-get-separate-budgets-for-programmatic-use-billed-at-full-api-prices/
 2026-12-03 | morning | Quiet day; Dec 11 OpenAI retirement countdown | https://daily.rclabs.in/day/2026-12-01
+2026-12-04 | morning | Claude Design standalone closes Dec 14 (moves into app) | https://aienews.org/digest/2026-12-04/
