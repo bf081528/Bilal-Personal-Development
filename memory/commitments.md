@@ -16,3 +16,4 @@ Format: `- [ ] YYYY-MM-DD: <action> · owner: <role>`. Mark done as `- [x]` + do
 - [ ] 2026-12-01: List every n8n LLM node: provider, model ID, monthly cost (fix anything on gpt-5/o3 snapshots before Dec 11) · owner: AI champion
 - [ ] 2026-12-01: Add safety hook to the team's shared Claude Code settings before rollout · owner: AI champion
 - [ ] 2026-12-02: 10-lead claude -p pilot; record /usage before/after to get real headless cost · owner: AI champion
+- [ ] 2026-12-06: DECISION: forward R&D memo to AI champion ("Run this. Show me results Friday.") · owner: Bilal
