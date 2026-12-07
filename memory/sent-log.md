@@ -24,3 +24,4 @@ Format: `YYYY-MM-DD | slot | topic in ≤8 words | url`. Append-only.
 2026-12-04 | morning | Claude Design standalone closes Dec 14 (moves into app) | https://aienews.org/digest/2026-12-04/
 2026-12-05 | morning | YouTube demonetizing fully AI-generated music | https://daily.rclabs.in/day/2026-12-05
 2026-12-06 | weekly | Delegate AI adoption: forward memo to AI champion | team-kit/docs/rollout-playbook.md
+2026-12-07 | morning | CONFIRMED: exact OpenAI IDs removed Dec 11 | https://developers.openai.com/api/docs/deprecations
