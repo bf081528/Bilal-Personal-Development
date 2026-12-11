@@ -5,12 +5,15 @@ action-first brief to Bilal's phone. Each brief is tied to his YouTube network, 
 and his 26-30 person team.
 
 ## Schedule (Asia/Karachi)
-| When | Slot | What you get |
+**Since 2026-12-12: Sunday memo only** (no replies yet). Reply "go" to any `[AI Brief]` email to turn the daily slots back on.
+
+| When | Slot | Status |
 |---|---|---|
-| Daily ~08:40 | AI Radar | Anthropic/AI platform alerts (limits, pricing, models) + 2-3 AI changes that matter to *your* business + today's one move |
-| Daily ~13:40 | Claude Code Dojo | One Claude Code technique applied to your pipeline + a team exercise |
-| Daily ~18:20 | Automation Nudge | Commitment scoreboard + the next process to kill, with owner & steps |
-| Sunday ~11:15 | R&D Sunday | Weekly CEO memo: boat-change check, team experiments, one decision |
+| Sunday ~11:15 | R&D Sunday: weekly CEO memo | ✅ on |
+| Mon-Sat ~08:40 | Platform alert watch: emails only on ⚠️ Anthropic limit/pricing changes or hard deadlines | ✅ on (silent) |
+| Daily ~08:40 | AI Radar: AI changes that matter + today's one move | ⏸ paused |
+| Daily ~13:40 | Claude Code Dojo: one technique + team exercise | ⏸ paused |
+| Daily ~18:20 | Automation Nudge: commitment scoreboard + next process to kill | ⏸ paused |
 
 ## How it works
 - `CLAUDE.md`: rules every briefing session follows (audience, format, boundaries, archiving).

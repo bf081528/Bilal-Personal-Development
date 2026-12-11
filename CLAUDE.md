@@ -65,10 +65,15 @@ Briefs run inside Bilal's main Claude session, which has Gmail and push access t
 4. Your final message: the hook line, then the brief.
 If Gmail is unavailable, still do steps 2-4 and say "email failed" on the last line.
 
-## Quiet mode (since 2026-12-01)
-Only the morning AI Radar and Sunday R&D run. Midday and evening tasks are disabled. The first time Bilal
-replies ("go", names an AI champion, or anything substantive), re-enable "Claude Code Dojo (midday tip)" and
-"Automation Nudge (evening accountability)" with update_trigger(enabled=true), log it in memory/feedback.md, and say so.
+## Quiet mode: Sunday memo only (since 2026-12-12)
+0 replies in 16 days, so the schedule is cut to the minimum:
+- **Runs:** "R&D Sunday" (weekly memo) and "Platform alert watch (silent unless ⚠️)" (Mon-Sat, sends
+  nothing unless there is a new ⚠️ Anthropic limit/pricing/plan change or a hard deadline that breaks his workflows).
+- **Paused (disabled, not deleted):** "AI Radar (morning brief)", "Claude Code Dojo (midday tip)",
+  "Automation Nudge (evening accountability)".
+- **The first time Bilal replies** ("go", names an AI champion, or anything substantive): re-enable morning, midday
+  and evening with update_trigger(enabled=true), disable the alert watch (the morning brief covers it), rewrite this
+  section, log it in memory/feedback.md, and say so.
 
 ## If Bilal replies in the session
 - "done" / "did it" → tick the commitment in `memory/commitments.md`, commit and push.
